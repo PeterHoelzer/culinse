@@ -737,7 +737,8 @@
         "indian": "India",
         "french": "Francesa",
         "chinese": "China",
-        "spanish": "Española"
+        "spanish": "Española",
+        "austrian": "Austriaca"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzos",
         "basilicata": "Basilicata",
         "aosta-valley": "Valle de Aosta",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Viena",
+        "lower-austria": "Baja Austria",
+        "styria": "Estiria",
+        "burgenland": "Burgenland",
+        "tyrol": "Tirol",
+        "upper-austria": "Alta Austria",
+        "salzburg": "Salzburgo",
+        "carinthia": "Carintia",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Plato principal",
@@ -899,7 +909,8 @@
           "indian": "Recetas indias",
           "french": "Recetas francesas",
           "chinese": "Recetas chinas",
-          "spanish": "Recetas españolas"
+          "spanish": "Recetas españolas",
+          "austrian": "Recetas austriacas"
         },
         "course": {
           "main": "Platos principales",

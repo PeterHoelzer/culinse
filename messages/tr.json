@@ -737,7 +737,8 @@
         "indian": "Hint",
         "french": "Fransız",
         "chinese": "Çin",
-        "spanish": "İspanyol"
+        "spanish": "İspanyol",
+        "austrian": "Avusturya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzzo",
         "basilicata": "Basilicata",
         "aosta-valley": "Aosta Vadisi",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Viyana",
+        "lower-austria": "Aşağı Avusturya",
+        "styria": "Steiermark",
+        "burgenland": "Burgenland",
+        "tyrol": "Tirol",
+        "upper-austria": "Yukarı Avusturya",
+        "salzburg": "Salzburg",
+        "carinthia": "Karintiya",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Ana yemek",
@@ -899,7 +909,8 @@
           "indian": "Hint tarifleri",
           "french": "Fransız tarifleri",
           "chinese": "Çin tarifleri",
-          "spanish": "İspanyol tarifleri"
+          "spanish": "İspanyol tarifleri",
+          "austrian": "Avusturya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -737,7 +737,8 @@
         "indian": "Indiaas",
         "french": "Frans",
         "chinese": "Chinees",
-        "spanish": "Spaans"
+        "spanish": "Spaans",
+        "austrian": "Oostenrijks"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzzen",
         "basilicata": "Basilicata",
         "aosta-valley": "Valle d'Aosta",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Wenen",
+        "lower-austria": "Neder-Oostenrijk",
+        "styria": "Stiermarken",
+        "burgenland": "Burgenland",
+        "tyrol": "Tirol",
+        "upper-austria": "Opper-Oostenrijk",
+        "salzburg": "Salzburg",
+        "carinthia": "Karinthië",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -899,7 +909,8 @@
           "indian": "Indiase recepten",
           "french": "Franse recepten",
           "chinese": "Chinese recepten",
-          "spanish": "Spaanse recepten"
+          "spanish": "Spaanse recepten",
+          "austrian": "Oostenrijkse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -737,7 +737,8 @@
         "indian": "India",
         "french": "Prancis",
         "chinese": "Tiongkok",
-        "spanish": "Spanyol"
+        "spanish": "Spanyol",
+        "austrian": "Austria"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzzo",
         "basilicata": "Basilicata",
         "aosta-valley": "Lembah Aosta",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Wina",
+        "lower-austria": "Austria Hilir",
+        "styria": "Steiermark",
+        "burgenland": "Burgenland",
+        "tyrol": "Tirol",
+        "upper-austria": "Austria Hulu",
+        "salzburg": "Salzburg",
+        "carinthia": "Kärnten",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Hidangan utama",
@@ -899,7 +909,8 @@
           "indian": "Resep masakan India",
           "french": "Resep masakan Prancis",
           "chinese": "Resep masakan Tiongkok",
-          "spanish": "Resep masakan Spanyol"
+          "spanish": "Resep masakan Spanyol",
+          "austrian": "Resep masakan Austria"
         },
         "course": {
           "main": "Hidangan utama",

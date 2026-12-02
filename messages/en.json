@@ -737,7 +737,8 @@
         "indian": "Indian",
         "french": "French",
         "chinese": "Chinese",
-        "spanish": "Spanish"
+        "spanish": "Spanish",
+        "austrian": "Austrian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzzo",
         "basilicata": "Basilicata",
         "aosta-valley": "Aosta Valley",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Vienna",
+        "lower-austria": "Lower Austria",
+        "styria": "Styria",
+        "burgenland": "Burgenland",
+        "tyrol": "Tyrol",
+        "upper-austria": "Upper Austria",
+        "salzburg": "Salzburg",
+        "carinthia": "Carinthia",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Main course",
@@ -899,7 +909,8 @@
           "indian": "Indian recipes",
           "french": "French recipes",
           "chinese": "Chinese recipes",
-          "spanish": "Spanish recipes"
+          "spanish": "Spanish recipes",
+          "austrian": "Austrian recipes"
         },
         "course": {
           "main": "Main courses",

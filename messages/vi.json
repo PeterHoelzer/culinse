@@ -737,7 +737,8 @@
         "indian": "Ấn Độ",
         "french": "Pháp",
         "chinese": "Trung Quốc",
-        "spanish": "Tây Ban Nha"
+        "spanish": "Tây Ban Nha",
+        "austrian": "Áo"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzzo",
         "basilicata": "Basilicata",
         "aosta-valley": "Thung lũng Aosta",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Viên",
+        "lower-austria": "Hạ Áo",
+        "styria": "Steiermark",
+        "burgenland": "Burgenland",
+        "tyrol": "Tirol",
+        "upper-austria": "Thượng Áo",
+        "salzburg": "Salzburg",
+        "carinthia": "Kärnten",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Món chính",
@@ -899,7 +909,8 @@
           "indian": "Công thức món Ấn Độ",
           "french": "Công thức món Pháp",
           "chinese": "Công thức món Trung Quốc",
-          "spanish": "Công thức món Tây Ban Nha"
+          "spanish": "Công thức món Tây Ban Nha",
+          "austrian": "Công thức món Áo"
         },
         "course": {
           "main": "Món chính",

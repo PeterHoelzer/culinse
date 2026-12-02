@@ -737,7 +737,8 @@
         "indian": "インド料理",
         "french": "フランス料理",
         "chinese": "中国料理",
-        "spanish": "スペイン料理"
+        "spanish": "スペイン料理",
+        "austrian": "オーストリア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -830,7 +831,16 @@
         "abruzzo": "アブルッツォ",
         "basilicata": "バジリカータ",
         "aosta-valley": "ヴァッレ・ダオスタ",
-        "molise": "モリーゼ"
+        "molise": "モリーゼ",
+        "vienna": "ウィーン",
+        "lower-austria": "ニーダーエスターライヒ",
+        "styria": "シュタイアーマルク",
+        "burgenland": "ブルゲンラント",
+        "tyrol": "チロル",
+        "upper-austria": "オーバーエスターライヒ",
+        "salzburg": "ザルツブルク",
+        "carinthia": "ケルンテン",
+        "vorarlberg": "フォアアールベルク"
       },
       "course": {
         "main": "メイン",
@@ -899,7 +909,8 @@
           "indian": "インド料理レシピ",
           "french": "フランス料理レシピ",
           "chinese": "中国料理レシピ",
-          "spanish": "スペイン料理レシピ"
+          "spanish": "スペイン料理レシピ",
+          "austrian": "オーストリア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

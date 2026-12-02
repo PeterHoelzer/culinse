@@ -737,7 +737,8 @@
         "indian": "Indyjska",
         "french": "Francuska",
         "chinese": "Chińska",
-        "spanish": "Hiszpańska"
+        "spanish": "Hiszpańska",
+        "austrian": "Austriacka"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -830,7 +831,16 @@
         "abruzzo": "Abruzja",
         "basilicata": "Basilicata",
         "aosta-valley": "Dolina Aosty",
-        "molise": "Molise"
+        "molise": "Molise",
+        "vienna": "Wiedeń",
+        "lower-austria": "Dolna Austria",
+        "styria": "Styria",
+        "burgenland": "Burgenland",
+        "tyrol": "Tyrol",
+        "upper-austria": "Górna Austria",
+        "salzburg": "Salzburg",
+        "carinthia": "Karyntia",
+        "vorarlberg": "Vorarlberg"
       },
       "course": {
         "main": "Danie główne",
@@ -899,7 +909,8 @@
           "indian": "Kuchnia indyjska",
           "french": "Kuchnia francuska",
           "chinese": "Kuchnia chińska",
-          "spanish": "Kuchnia hiszpańska"
+          "spanish": "Kuchnia hiszpańska",
+          "austrian": "Kuchnia austriacka"
         },
         "course": {
           "main": "Dania główne",

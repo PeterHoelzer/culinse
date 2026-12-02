@@ -737,7 +737,8 @@
         "indian": "印度菜",
         "french": "法国菜",
         "chinese": "中国菜",
-        "spanish": "西班牙菜"
+        "spanish": "西班牙菜",
+        "austrian": "奥地利菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -830,7 +831,16 @@
         "abruzzo": "阿布鲁佐",
         "basilicata": "巴西利卡塔",
         "aosta-valley": "瓦莱达奥斯塔",
-        "molise": "莫利塞"
+        "molise": "莫利塞",
+        "vienna": "维也纳",
+        "lower-austria": "下奥地利",
+        "styria": "施泰尔马克",
+        "burgenland": "布尔根兰",
+        "tyrol": "蒂罗尔",
+        "upper-austria": "上奥地利",
+        "salzburg": "萨尔茨堡",
+        "carinthia": "克恩顿",
+        "vorarlberg": "福拉尔贝格"
       },
       "course": {
         "main": "主菜",
@@ -899,7 +909,8 @@
           "indian": "印度食谱",
           "french": "法国食谱",
           "chinese": "中国食谱",
-          "spanish": "西班牙食谱"
+          "spanish": "西班牙食谱",
+          "austrian": "奥地利食谱"
         },
         "course": {
           "main": "主菜食谱",
