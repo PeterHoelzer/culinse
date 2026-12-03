@@ -738,7 +738,8 @@
         "french": "Francesa",
         "chinese": "Chinesa",
         "spanish": "Espanhola",
-        "austrian": "Austríaca"
+        "austrian": "Austríaca",
+        "polish": "Polaca"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -840,7 +841,18 @@
         "upper-austria": "Alta Áustria",
         "salzburg": "Salzburgo",
         "carinthia": "Caríntia",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pomerânia e Cassúbia",
+        "greater-poland": "Grande Polónia",
+        "silesia": "Silésia",
+        "podlachia": "Podláquia",
+        "lublin": "Lublin",
+        "lesser-poland": "Pequena Polónia",
+        "kuyavia": "Cujávia, Toruń e Łódź",
+        "podhale": "Podhale e Tatras",
+        "warmia-masuria": "Vármia e Masúria",
+        "masovia": "Mazóvia",
+        "subcarpathia": "Subcarpácia"
       },
       "course": {
         "main": "Prato principal",
@@ -910,7 +922,8 @@
           "french": "Receitas francesas",
           "chinese": "Receitas chinesas",
           "spanish": "Receitas espanholas",
-          "austrian": "Receitas austríacas"
+          "austrian": "Receitas austríacas",
+          "polish": "Receitas polacas"
         },
         "course": {
           "main": "Pratos principais",

@@ -738,7 +738,8 @@
         "french": "フランス料理",
         "chinese": "中国料理",
         "spanish": "スペイン料理",
-        "austrian": "オーストリア料理"
+        "austrian": "オーストリア料理",
+        "polish": "ポーランド料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -840,7 +841,18 @@
         "upper-austria": "オーバーエスターライヒ",
         "salzburg": "ザルツブルク",
         "carinthia": "ケルンテン",
-        "vorarlberg": "フォアアールベルク"
+        "vorarlberg": "フォアアールベルク",
+        "pomerania": "ポメラニア・カシューブ",
+        "greater-poland": "ヴィエルコポルスカ",
+        "silesia": "シレジア",
+        "podlachia": "ポドラシェ",
+        "lublin": "ルブリン",
+        "lesser-poland": "マウォポルスカ",
+        "kuyavia": "クヤヴィ・トルン・ウッチ",
+        "podhale": "ポドハレ・タトラ",
+        "warmia-masuria": "ヴァルミア・マズーリ",
+        "masovia": "マゾフシェ",
+        "subcarpathia": "ポトカルパチェ"
       },
       "course": {
         "main": "メイン",
@@ -910,7 +922,8 @@
           "french": "フランス料理レシピ",
           "chinese": "中国料理レシピ",
           "spanish": "スペイン料理レシピ",
-          "austrian": "オーストリア料理レシピ"
+          "austrian": "オーストリア料理レシピ",
+          "polish": "ポーランド料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

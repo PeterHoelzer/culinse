@@ -738,7 +738,8 @@
         "french": "Francuska",
         "chinese": "Chińska",
         "spanish": "Hiszpańska",
-        "austrian": "Austriacka"
+        "austrian": "Austriacka",
+        "polish": "Polska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -840,7 +841,18 @@
         "upper-austria": "Górna Austria",
         "salzburg": "Salzburg",
         "carinthia": "Karyntia",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pomorze i Kaszuby",
+        "greater-poland": "Wielkopolska",
+        "silesia": "Śląsk",
+        "podlachia": "Podlasie",
+        "lublin": "Lubelszczyzna",
+        "lesser-poland": "Małopolska",
+        "kuyavia": "Kujawy, Toruń i Łódź",
+        "podhale": "Podhale i Tatry",
+        "warmia-masuria": "Warmia i Mazury",
+        "masovia": "Mazowsze",
+        "subcarpathia": "Podkarpacie"
       },
       "course": {
         "main": "Danie główne",
@@ -910,7 +922,8 @@
           "french": "Kuchnia francuska",
           "chinese": "Kuchnia chińska",
           "spanish": "Kuchnia hiszpańska",
-          "austrian": "Kuchnia austriacka"
+          "austrian": "Kuchnia austriacka",
+          "polish": "Kuchnia polska"
         },
         "course": {
           "main": "Dania główne",

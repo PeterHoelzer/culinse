@@ -738,7 +738,8 @@
         "french": "法国菜",
         "chinese": "中国菜",
         "spanish": "西班牙菜",
-        "austrian": "奥地利菜"
+        "austrian": "奥地利菜",
+        "polish": "波兰菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -840,7 +841,18 @@
         "upper-austria": "上奥地利",
         "salzburg": "萨尔茨堡",
         "carinthia": "克恩顿",
-        "vorarlberg": "福拉尔贝格"
+        "vorarlberg": "福拉尔贝格",
+        "pomerania": "波美拉尼亚和卡舒比",
+        "greater-poland": "大波兰",
+        "silesia": "西里西亚",
+        "podlachia": "波德拉谢",
+        "lublin": "卢布林",
+        "lesser-poland": "小波兰",
+        "kuyavia": "库亚维、托伦和罗兹",
+        "podhale": "波德哈莱和塔特拉山",
+        "warmia-masuria": "瓦尔米亚和马祖里",
+        "masovia": "马佐夫舍",
+        "subcarpathia": "喀尔巴阡山麓"
       },
       "course": {
         "main": "主菜",
@@ -910,7 +922,8 @@
           "french": "法国食谱",
           "chinese": "中国食谱",
           "spanish": "西班牙食谱",
-          "austrian": "奥地利食谱"
+          "austrian": "奥地利食谱",
+          "polish": "波兰食谱"
         },
         "course": {
           "main": "主菜食谱",

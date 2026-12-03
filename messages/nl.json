@@ -738,7 +738,8 @@
         "french": "Frans",
         "chinese": "Chinees",
         "spanish": "Spaans",
-        "austrian": "Oostenrijks"
+        "austrian": "Oostenrijks",
+        "polish": "Pools"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -840,7 +841,18 @@
         "upper-austria": "Opper-Oostenrijk",
         "salzburg": "Salzburg",
         "carinthia": "Karinthië",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pommeren en Kasjoebië",
+        "greater-poland": "Groot-Polen",
+        "silesia": "Silezië",
+        "podlachia": "Podlachië",
+        "lublin": "Lublin",
+        "lesser-poland": "Klein-Polen",
+        "kuyavia": "Koejavië, Toruń en Łódź",
+        "podhale": "Podhale en Tatra",
+        "warmia-masuria": "Ermland en Mazurië",
+        "masovia": "Mazovië",
+        "subcarpathia": "Subkarpaten"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -910,7 +922,8 @@
           "french": "Franse recepten",
           "chinese": "Chinese recepten",
           "spanish": "Spaanse recepten",
-          "austrian": "Oostenrijkse recepten"
+          "austrian": "Oostenrijkse recepten",
+          "polish": "Poolse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

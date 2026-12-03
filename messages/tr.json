@@ -738,7 +738,8 @@
         "french": "Fransız",
         "chinese": "Çin",
         "spanish": "İspanyol",
-        "austrian": "Avusturya"
+        "austrian": "Avusturya",
+        "polish": "Polonya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -840,7 +841,18 @@
         "upper-austria": "Yukarı Avusturya",
         "salzburg": "Salzburg",
         "carinthia": "Karintiya",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pomeranya ve Kaşubya",
+        "greater-poland": "Büyük Polonya",
+        "silesia": "Silezya",
+        "podlachia": "Podlasie",
+        "lublin": "Lublin",
+        "lesser-poland": "Küçük Polonya",
+        "kuyavia": "Kuyavya, Toruń ve Łódź",
+        "podhale": "Podhale ve Tatralar",
+        "warmia-masuria": "Varmiya ve Mazurya",
+        "masovia": "Mazovya",
+        "subcarpathia": "Podkarpacie"
       },
       "course": {
         "main": "Ana yemek",
@@ -910,7 +922,8 @@
           "french": "Fransız tarifleri",
           "chinese": "Çin tarifleri",
           "spanish": "İspanyol tarifleri",
-          "austrian": "Avusturya tarifleri"
+          "austrian": "Avusturya tarifleri",
+          "polish": "Polonya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

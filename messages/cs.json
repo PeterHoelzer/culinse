@@ -738,7 +738,8 @@
         "french": "Francouzská",
         "chinese": "Čínská",
         "spanish": "Španělská",
-        "austrian": "Rakouská"
+        "austrian": "Rakouská",
+        "polish": "Polská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -840,7 +841,18 @@
         "upper-austria": "Horní Rakousy",
         "salzburg": "Salcbursko",
         "carinthia": "Korutany",
-        "vorarlberg": "Vorarlbersko"
+        "vorarlberg": "Vorarlbersko",
+        "pomerania": "Pomořansko a Kašubsko",
+        "greater-poland": "Velkopolsko",
+        "silesia": "Slezsko",
+        "podlachia": "Podlesí",
+        "lublin": "Lublinsko",
+        "lesser-poland": "Malopolsko",
+        "kuyavia": "Kujavsko, Toruň a Lodž",
+        "podhale": "Podhalí a Tatry",
+        "warmia-masuria": "Varmie a Mazury",
+        "masovia": "Mazovsko",
+        "subcarpathia": "Podkarpatsko"
       },
       "course": {
         "main": "Hlavní chod",
@@ -910,7 +922,8 @@
           "french": "Francouzská kuchyně",
           "chinese": "Čínská kuchyně",
           "spanish": "Španělská kuchyně",
-          "austrian": "Rakouská kuchyně"
+          "austrian": "Rakouská kuchyně",
+          "polish": "Polská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

@@ -738,7 +738,8 @@
         "french": "Pháp",
         "chinese": "Trung Quốc",
         "spanish": "Tây Ban Nha",
-        "austrian": "Áo"
+        "austrian": "Áo",
+        "polish": "Ba Lan"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -840,7 +841,18 @@
         "upper-austria": "Thượng Áo",
         "salzburg": "Salzburg",
         "carinthia": "Kärnten",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pomerania và Kashubia",
+        "greater-poland": "Đại Ba Lan",
+        "silesia": "Silesia",
+        "podlachia": "Podlasie",
+        "lublin": "Lublin",
+        "lesser-poland": "Tiểu Ba Lan",
+        "kuyavia": "Kujawy, Toruń và Łódź",
+        "podhale": "Podhale và dãy Tatra",
+        "warmia-masuria": "Warmia và Masuria",
+        "masovia": "Mazowsze",
+        "subcarpathia": "Podkarpacie"
       },
       "course": {
         "main": "Món chính",
@@ -910,7 +922,8 @@
           "french": "Công thức món Pháp",
           "chinese": "Công thức món Trung Quốc",
           "spanish": "Công thức món Tây Ban Nha",
-          "austrian": "Công thức món Áo"
+          "austrian": "Công thức món Áo",
+          "polish": "Công thức món Ba Lan"
         },
         "course": {
           "main": "Món chính",

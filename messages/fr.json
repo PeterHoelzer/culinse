@@ -738,7 +738,8 @@
         "french": "Française",
         "chinese": "Chinoise",
         "spanish": "Espagnole",
-        "austrian": "Autrichienne"
+        "austrian": "Autrichienne",
+        "polish": "Polonaise"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -840,7 +841,18 @@
         "upper-austria": "Haute-Autriche",
         "salzburg": "Salzbourg",
         "carinthia": "Carinthie",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Poméranie et Cachoubie",
+        "greater-poland": "Grande-Pologne",
+        "silesia": "Silésie",
+        "podlachia": "Podlachie",
+        "lublin": "Lublin",
+        "lesser-poland": "Petite-Pologne",
+        "kuyavia": "Cujavie, Toruń et Łódź",
+        "podhale": "Podhale et Tatras",
+        "warmia-masuria": "Varmie et Mazurie",
+        "masovia": "Mazovie",
+        "subcarpathia": "Basses-Carpates"
       },
       "course": {
         "main": "Plat principal",
@@ -910,7 +922,8 @@
           "french": "Recettes françaises",
           "chinese": "Recettes chinoises",
           "spanish": "Recettes espagnoles",
-          "austrian": "Recettes autrichiennes"
+          "austrian": "Recettes autrichiennes",
+          "polish": "Recettes polonaises"
         },
         "course": {
           "main": "Plats principaux",

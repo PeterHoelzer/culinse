@@ -738,7 +738,8 @@
         "french": "Prancis",
         "chinese": "Tiongkok",
         "spanish": "Spanyol",
-        "austrian": "Austria"
+        "austrian": "Austria",
+        "polish": "Polandia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -840,7 +841,18 @@
         "upper-austria": "Austria Hulu",
         "salzburg": "Salzburg",
         "carinthia": "Kärnten",
-        "vorarlberg": "Vorarlberg"
+        "vorarlberg": "Vorarlberg",
+        "pomerania": "Pomerania dan Kashubia",
+        "greater-poland": "Polandia Besar",
+        "silesia": "Silesia",
+        "podlachia": "Podlasie",
+        "lublin": "Lublin",
+        "lesser-poland": "Polandia Kecil",
+        "kuyavia": "Kuyavia, Toruń, dan Łódź",
+        "podhale": "Podhale dan Tatra",
+        "warmia-masuria": "Warmia dan Masuria",
+        "masovia": "Masovia",
+        "subcarpathia": "Subkarpatia"
       },
       "course": {
         "main": "Hidangan utama",
@@ -910,7 +922,8 @@
           "french": "Resep masakan Prancis",
           "chinese": "Resep masakan Tiongkok",
           "spanish": "Resep masakan Spanyol",
-          "austrian": "Resep masakan Austria"
+          "austrian": "Resep masakan Austria",
+          "polish": "Resep masakan Polandia"
         },
         "course": {
           "main": "Hidangan utama",
