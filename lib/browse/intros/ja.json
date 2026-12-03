@@ -170,5 +170,17 @@
   "upper-austria": "オーバーエスターライヒは団子の国で、リンツからはこの国で最も有名なタルトのひとつが生まれました。Bratl in der Rein をオーブンに入れ、生地にベーコンをたっぷり入れた Innviertler Speckknödel を丸め、レッドカラントジャムで Linzer Torte を焼きましょう。",
   "salzburg": "ザルツブルクは街とアルムの間で料理し、マウンテンチーズ、野生のきのこ、湖の魚を使います。Salzburger Nockerl を泡立て、Pinzgauer Kasnocken にマウンテンチーズをのせて焼き、Bosna にソーセージと玉ねぎを詰めましょう。",
   "carinthia": "ケルンテンは麺の国で、生地の袋に具を詰め、縁を手で折り込んで閉じます。Kärntner Kasnudeln にクワルクとミントを詰め、Kärntner Ritschert を押し麦で煮て、Kärntner Reindling を焼きましょう。",
-  "vorarlberg": "フォアアールベルクの料理はアレマン風で、Bregenzerwald の風味の強いマウンテンチーズを使います。Bregenzerwälder Käsknöpfle を生地から削って湯に落とし、とうもろこしの粗挽き粉で作る Vorarlberger Riebel をフライパンで炒り焼きにし、Bregenzerwälder Käsesuppe を煮ましょう。"
+  "vorarlberg": "フォアアールベルクの料理はアレマン風で、Bregenzerwald の風味の強いマウンテンチーズを使います。Bregenzerwälder Käsknöpfle を生地から削って湯に落とし、とうもろこしの粗挽き粉で作る Vorarlberger Riebel をフライパンで炒り焼きにし、Bregenzerwälder Käsesuppe を煮ましょう。",
+  "polish": "ポーランド料理は食べごたえがあり、酸味のある味が多く、ザワークラウト、塩漬けのきゅうり、きのこ、サワークリーム、たっぷりのディルが欠かせません。じゃがいもとクワルク（フレッシュチーズのようなもの）を Pierogi ruskie に詰め、ザワークラウトと肉で Bigos を煮込み、ポーランドの白ソーセージと卵で Żurek を作りましょう。",
+  "pomerania": "バルト海沿岸ではタラやニシンなどの魚が食卓に並び、カシューブ地方では甘いイースト菓子も食べられます。タラとディルで Zupa rybna po kaszubsku を煮て、トマトと玉ねぎのソースを重ねて Śledź po kaszubsku を仕込み、厚い糖衣をかけた Szneki z glancem を焼きましょう。",
+  "greater-poland": "ポズナンを中心とするヴィエルコポルスカはじゃがいもの国で、地元ではじゃがいもを Pyra と呼びます。冷たいクワルク、チャイブ、ラディッシュを添えて Pyry z gzikiem を出し、白いけしの実を詰めた Rogale świętomarcińskie を焼き、カリカリのベーコンを散らした Szare kluski を作りましょう。",
+  "silesia": "シレジアの日曜日には、ロール肉、赤キャベツ、じゃがいもの団子が欠かせません。Kluski śląskie の真ん中にソース用のくぼみをつけ、ベーコンと塩漬けきゅうりで Rolada śląska を煮込み、クワルクとシュトロイゼルをのせた Kołocz śląski を焼きましょう。",
+  "podlachia": "北東部のポドラシェはじゃがいも料理が多く、リトアニア料理と共通する点もあります。Kartacze に挽き肉を詰めて成形し、燻製ベーコン入りの Babka ziemniaczana を焼き、ビーツとサワーミルクで冷たい Chłodnik litewski を混ぜ合わせましょう。",
+  "lublin": "東部のルブリン周辺では、そば、クワルク、玉ねぎをよく使います。玉ねぎとけしの実をのせた Cebularz lubelski を焼き、そばとじゃがいもで作った Pieróg biłgorajski をオーブンに入れ、塩漬けきゅうり入りの Lubelski forszmak を煮込みましょう。",
+  "lesser-poland": "マウォポルスカはクラクフの料理で、イーストの輪っかパンや菓子店の名物があります。焼く前に Obwarzanek krakowski を熱湯でゆで、Sernik krakowski の上に生地の格子をのせ、バニラクリームを重ねて Kremówka を作りましょう。",
+  "kuyavia": "クヤヴィ、トルン、ウッチは、蜂蜜入りのスパイスケーキと、素朴で満足感のあるスープで知られます。蜂蜜入りの生地から Pierniczki toruńskie を型抜きし、じゃがいもとライ麦のサワー種（発酵させたライ麦粉の種）で Zalewajka を煮て、けしの実、蜂蜜、レーズンで Kluski z makiem を和えましょう。",
+  "podhale": "タトラ山のふもとのポドハレでは、ゴラル人（タトラ山地の人々）がザワークラウト、燻製の羊のチーズ、羊肉を使って料理します。燻製のスペアリブで Kwaśnica を煮て、油を使わずフライパンで Moskole を焼き、Oscypek z grilla z żurawiną をグリルから熱々で出しましょう。",
+  "warmia-masuria": "湖と森の国ヴァルミア・マズーリでは、そば、じゃがいも、蜂蜜を使います。そばとベーコンを Dzyndzałki z hreczką に詰め、ラードで Farszynki をカリッと焼き、小さな生地玉で Brukowiec mazurski を焼きましょう。",
+  "masovia": "マゾフシェはワルシャワの料理で、昔ながらの食堂から菓子店までさまざまです。パン粉と玉ねぎの詰め物で Zrazy po warszawsku を煮込み、肉を詰めた Pyzy z mięsem を茹で、ココアのスポンジと生クリームを重ねて Wuzetka を作りましょう。",
+  "subcarpathia": "南東部のポトカルパチェは素朴で酸味のある料理で、ザワークラウト、バターミルク、オーツ麦を使います。ザワークラウトで作った Fuczki を焼いてきのこソースを添え、重曹入りの Proziaki を乾いたフライパンで焼き、Kisełycia のためにオーツ麦のサワー種を仕込みましょう。"
 }

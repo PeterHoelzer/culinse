@@ -170,5 +170,17 @@
   "upper-austria": "上奥地利是团子之乡，林茨出了这个国家最有名的蛋糕之一。把 Bratl in der Rein 送进烤箱，往面团里多放培根做 Innviertler Speckknödel，或者用红醋栗果酱烤一个 Linzer Torte。",
   "salzburg": "萨尔茨堡的烹饪介于城市与高山牧场之间，有山地奶酪、野生蘑菇和湖里的鱼。打发 Salzburger Nockerl，把山地奶酪铺在 Pinzgauer Kasnocken 上焗烤，或者在 Bosna 里夹上烤香肠和洋葱。",
   "carinthia": "克恩顿是面食之乡：面皮包上馅，边缘用手捏出花边。用夸克奶酪和薄荷包 Kärntner Kasnudeln，用珍珠麦煮一锅 Kärntner Ritschert，或者烤一个 Kärntner Reindling。",
-  "vorarlberg": "福拉尔贝格的烹饪是阿莱曼尼风格，用 Bregenzerwald 浓香的山地奶酪。把 Bregenzerwälder Käsknöpfle 刮进水里，在平底锅里煎一份玉米粗粉做的 Vorarlberger Riebel，或者煮一份 Bregenzerwälder Käsesuppe。"
+  "vorarlberg": "福拉尔贝格的烹饪是阿莱曼尼风格，用 Bregenzerwald 浓香的山地奶酪。把 Bregenzerwälder Käsknöpfle 刮进水里，在平底锅里煎一份玉米粗粉做的 Vorarlberger Riebel，或者煮一份 Bregenzerwälder Käsesuppe。",
+  "polish": "波兰菜口味浓郁，常带酸味，离不开酸菜、盐渍黄瓜、蘑菇、酸奶油和大量莳萝。用土豆和夸克奶酪（一种类似新鲜奶酪的凝乳）做馅包 Pierogi ruskie，用酸菜和肉炖一锅 Bigos，或者用波兰白香肠和鸡蛋煮一碗 Żurek。",
+  "pomerania": "波罗的海沿岸的餐桌上少不了鱼，尤其是鳕鱼和鲱鱼，卡舒比一带还有甜的酵母点心。用鳕鱼和莳萝煮一锅 Zupa rybna po kaszubsku，把 Śledź po kaszubsku 配上番茄洋葱酱一层层码好，或者烤 Szneki z glancem，淋上厚厚的糖霜。",
+  "greater-poland": "以波兹南为中心的大波兰是土豆之乡，当地人把土豆叫作 Pyra。把 Pyry z gzikiem 配上清凉的夸克奶酪、细香葱和小萝卜端上桌，烤 Rogale świętomarcińskie，内馅用白罂粟籽，或者煮 Szare kluski，撒上煎得酥脆的培根丁。",
+  "silesia": "在西里西亚，周日的餐桌上少不了肉卷、红甘蓝和土豆团子。在 Kluski śląskie 中间按出一个小窝来盛酱汁，用培根和盐渍黄瓜焖一道 Rolada śląska，或者烤 Kołocz śląski，加夸克奶酪和酥粒。",
+  "podlachia": "东北部的波德拉谢大量用土豆做菜，有不少地方和立陶宛菜相通。把 Kartacze 捏成形，包上肉馅，用熏培根烤 Babka ziemniaczana，或者用甜菜根和酸牛奶拌一碗冷的 Chłodnik litewski。",
+  "lublin": "东部卢布林一带的菜用荞麦、夸克奶酪和洋葱。烤 Cebularz lubelski，加洋葱和罂粟籽，把用荞麦和土豆做的 Pieróg biłgorajski 送进烤箱，或者用盐渍黄瓜炖 Lubelski forszmak。",
+  "lesser-poland": "小波兰就是克拉科夫的饮食，有酵母面包圈，还有糕点店里的名点。把 Obwarzanek krakowski 烤之前先放进热水里烫一下，在 Sernik krakowski 上摆一层面团格子，或者用香草奶油一层层叠 Kremówka。",
+  "kuyavia": "库亚维以及托伦和罗兹，以蜂蜜香料蛋糕和简单管饱的汤闻名。用蜂蜜面团压出 Pierniczki toruńskie，用土豆和黑麦酸面糊（发酵的黑麦粉糊）煮 Zalewajka，或者把 Kluski z makiem 拌上罂粟籽、蜂蜜和葡萄干。",
+  "podhale": "在塔特拉山脚下的波德哈莱，戈拉尔人（塔特拉山区的山民）用酸菜、熏羊奶酪和羊肉做菜。用熏排骨煮 Kwaśnica，不放油在平底锅里烙 Moskole，或者把 Oscypek z grilla z żurawiną 趁热从烤架上端上桌。",
+  "warmia-masuria": "瓦尔米亚和马祖里是湖泊与森林之乡，菜里有荞麦、土豆和蜂蜜。把荞麦和培根填进 Dzyndzałki z hreczką，用猪油把 Farszynki 煎得香脆，或者用小面团球烤 Brukowiec mazurski。",
+  "masovia": "马佐夫舍是华沙的饮食，从老馆子一直到糕点店。用面包屑洋葱馅炖 Zrazy po warszawsku，煮带肉馅的 Pyzy z mięsem，或者用可可海绵蛋糕和鲜奶油叠一块 Wuzetka。",
+  "subcarpathia": "东南部的喀尔巴阡山麓菜做法简单，带酸味，用酸菜、酪乳和燕麦。把酸菜做成 Fuczki 煎香，配蘑菇酱端上桌，用小苏打在干锅里烙 Proziaki，或者为 Kisełycia 先发好燕麦酸面糊。"
 }
