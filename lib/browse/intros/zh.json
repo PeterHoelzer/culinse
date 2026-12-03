@@ -182,5 +182,21 @@
   "podhale": "在塔特拉山脚下的波德哈莱，戈拉尔人（塔特拉山区的山民）用酸菜、熏羊奶酪和羊肉做菜。用熏排骨煮 Kwaśnica，不放油在平底锅里烙 Moskole，或者把 Oscypek z grilla z żurawiną 趁热从烤架上端上桌。",
   "warmia-masuria": "瓦尔米亚和马祖里是湖泊与森林之乡，菜里有荞麦、土豆和蜂蜜。把荞麦和培根填进 Dzyndzałki z hreczką，用猪油把 Farszynki 煎得香脆，或者用小面团球烤 Brukowiec mazurski。",
   "masovia": "马佐夫舍是华沙的饮食，从老馆子一直到糕点店。用面包屑洋葱馅炖 Zrazy po warszawsku，煮带肉馅的 Pyzy z mięsem，或者用可可海绵蛋糕和鲜奶油叠一块 Wuzetka。",
-  "subcarpathia": "东南部的喀尔巴阡山麓菜做法简单，带酸味，用酸菜、酪乳和燕麦。把酸菜做成 Fuczki 煎香，配蘑菇酱端上桌，用小苏打在干锅里烙 Proziaki，或者为 Kisełycia 先发好燕麦酸面糊。"
+  "subcarpathia": "东南部的喀尔巴阡山麓菜做法简单，带酸味，用酸菜、酪乳和燕麦。把酸菜做成 Fuczki 煎香，配蘑菇酱端上桌，用小苏打在干锅里烙 Proziaki，或者为 Kisełycia 先发好燕麦酸面糊。",
+  "indian": "印度菜以扁豆、米饭、饼和现炒的香料为基础，北部多用酸奶和奶油，南部多用椰子和罗望子。用番茄、黄油和奶油的酱汁炖 Murgh Makhani，在 Masala Dosa 里填上金黄的土豆馅，或者在 Dal Tadka 上淋一勺加了蒜的热 ghee（澄清黄油）。",
+  "punjab": "旁遮普的饭菜浓郁扎实，少不了黄油、Paneer、豆类和刚出炉的烤饼。把芥菜叶和菠菜慢慢煮软，做成 Sarson ka Saag；用小火把 Dal Makhani 煨上近三个小时；或者把 Tandoori Chicken 腌两次，再送进烤炉。",
+  "tamil-nadu": "在泰米尔纳德，大米和扁豆发酵成微酸的面糊，搭配罗望子、咖喱叶和椰子。把 Idli 蒸成松软的小饼，用木豆、蔬菜和罗望子煮一锅 Sambar，或者用炒香的香料和椰子慢炖 Chicken Chettinad。",
+  "delhi-uttar-pradesh": "德里和北方邦继承了莫卧儿菜，有烤肉串、慢炖羊肉和熬浓的牛奶做的甜点。把打得极细的羊肉末煎成 Galouti Kebab，用小火慢炖 Nihari 好几个小时，或者把熬得浓稠的牛奶淋在 Shahi Tukda 上。",
+  "maharashtra": "在马哈拉施特拉，孟买人在街头边走边吃，家里则吃扁豆、豆芽和饼。做 Vada Pav 时，把炸土豆丸夹进小面包里；把 Pav Bhaji 放进平底锅，加大量黄油压碎；或者烙 Puran Poli，填上甜甜的扁豆馅。",
+  "west-bengal": "在西孟加拉邦，鱼、芥末和米饭是一家，最后还有用新鲜奶酪做的甜点。用辛辣的芥末籽酱煮 Shorshe Maach，把 Kosha Mangsho 炖到羊肉呈深褐色，或者把 Rasgulla 放进稀糖浆里煮。",
+  "kerala": "在喀拉拉，椰子以各种形式入菜，有椰油、椰丝和椰奶，再配上咖喱叶、鱼和米饭。做 Avial 时，把蔬菜条放进椰子和酸奶里煮；做 Meen Moilee 时，让鱼在温和的椰奶里慢慢入味；Palappam 要烙得边缘酥脆、中间柔软。",
+  "karnataka": "卡纳塔克既有芒格洛尔一带盛产椰子和鱼的海岸，也有以米饭、扁豆和 ghee 为主的高原。用米饭、木豆和罗望子煮 Bisi Bele Bath，用流动的米浆煎出薄如纸的 Neer Dosa，或者用鹰嘴豆粉、糖和大量 ghee 熬成 Mysore Pak。",
+  "andhra-telangana": "安得拉邦和特伦甘纳邦的菜辣而酸，用辣椒、罗望子和花生，海得拉巴更以 Biryani 闻名。把腌过的鸡肉和藏红花饭一层层铺好，做成 Hyderabadi Chicken Biryani；把不太辣的辣椒炖在花生芝麻酱里，做成 Mirchi ka Salan；或者用磨碎的绿豆煎 Pesarattu。",
+  "gujarat": "古吉拉特菜多以素食为主，甜、酸、辣同时入味，很多菜是蒸的而不是煎的。把鹰嘴豆粉蒸成松软金黄的 Khaman，把冬季蔬菜一层层炖成 Undhiyu，或者加新鲜葫芦巴叶，在平底锅里烙 Thepla。",
+  "rajasthan": "拉贾斯坦土地干旱，所以做菜多用豆类、鹰嘴豆粉、酸奶和大量 ghee。做 Dal Baati 时，把结实的小麦面团放进烤炉烤熟，再蘸上 ghee；用很多红辣椒炖 Laal Maas；做 Gatte ki Sabzi 时，把鹰嘴豆粉卷放进酸奶酱里煮。",
+  "kashmir-himalaya": "在克什米尔和喜马拉雅，茴香籽、干姜和温和的红辣椒是主要调味，常常完全不用洋葱和番茄。把 Rogan Josh 炖在深红的酸奶酱里，炸小土豆做 Kashmiri Dum Aloo，或者用绿茶、藏红花和小豆蔻煮 Kahwa。",
+  "goa": "果阿沿海做菜离不开鱼、椰子和醋，葡萄牙统治时期还留下了猪肉和千层糕。让 Pork Vindaloo 在辣椒醋酱里腌一夜，用椰子和罗望子煮 Goan Fish Curry，或者在烤炉的上火下一层一层烤 Bebinca。",
+  "northeast-india": "在印度东北部，阿萨姆和喜马拉雅之间，菜清淡少香料，常带酸味，多是蒸的或做成汤。用番茄和柠檬煮 Masor Tenga，把包好蔬菜或鸡肉馅的 Momos 折好蒸熟，或者把 Thukpa 做成热腾腾的汤面。",
+  "bihar-jharkhand": "在比哈尔邦和贾坎德邦，炒香的鹰嘴豆粉是许多菜的基础，还会用到芥末和大蒜。做 Litti Chokha 时，把带馅的面团放进烤炉烤，再配上茄泥；用洋葱和整头大蒜在锅里煮 Champaran Mutton；或者用全麦粉、椰子和茴香籽炸 Thekua。",
+  "odisha": "东海岸的奥里萨菜口味温和，用扁豆、蔬菜、芥末和鱼，还会把新鲜奶酪烤成蛋糕。用木豆和蔬菜煮 Dalma，完全不放洋葱和大蒜；在芥末籽酱里煮鱼，做成 Machha Besara；或者烤 Chhena Poda，直到表面呈焦糖色。"
 }
