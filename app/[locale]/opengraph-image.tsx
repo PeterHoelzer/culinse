@@ -35,7 +35,7 @@ export default function OGImage() {
         </div>
 
         <div style={{ fontSize: 28, color: "#5C564E", fontWeight: 400 }}>
-          5,000+ recipes · Free to use · With nutrition facts
+          6,000+ recipes · Free to use · With nutrition facts
         </div>
       </div>
     ),
