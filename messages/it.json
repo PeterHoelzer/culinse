@@ -740,7 +740,8 @@
         "spanish": "Spagnola",
         "austrian": "Austriaca",
         "polish": "Polacca",
-        "american": "Americana"
+        "american": "Americana",
+        "british": "Britannica"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Montagne Rocciose",
         "great-plains": "Grandi Pianure",
         "pacific-northwest": "Nord-ovest Pacifico",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "Scozia",
+        "north-west-england": "Nord-ovest dell'Inghilterra",
+        "midlands": "Midlands",
+        "south-west-england": "Sud-ovest dell'Inghilterra",
+        "wales": "Galles",
+        "yorkshire": "Yorkshire",
+        "london": "Londra",
+        "north-east-england": "Nord-est dell'Inghilterra",
+        "southern-england": "Sud e sud-est dell'Inghilterra",
+        "east-anglia": "Anglia orientale"
       },
       "course": {
         "main": "Piatto principale",
@@ -953,7 +964,8 @@
           "spanish": "Ricette spagnole",
           "austrian": "Ricette austriache",
           "polish": "Ricette polacche",
-          "american": "Ricette americane"
+          "american": "Ricette americane",
+          "british": "Ricette britanniche"
         },
         "course": {
           "main": "Piatti principali",

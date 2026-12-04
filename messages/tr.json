@@ -740,7 +740,8 @@
         "spanish": "İspanyol",
         "austrian": "Avusturya",
         "polish": "Polonya",
-        "american": "Amerikan"
+        "american": "Amerikan",
+        "british": "Britanya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Rocky Dağları",
         "great-plains": "Büyük Ovalar",
         "pacific-northwest": "Pasifik Kuzeybatısı",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "İskoçya",
+        "north-west-england": "Kuzeybatı İngiltere",
+        "midlands": "Midlands",
+        "south-west-england": "Güneybatı İngiltere",
+        "wales": "Galler",
+        "yorkshire": "Yorkshire",
+        "london": "Londra",
+        "north-east-england": "Kuzeydoğu İngiltere",
+        "southern-england": "Güney ve Güneydoğu İngiltere",
+        "east-anglia": "Doğu Anglia"
       },
       "course": {
         "main": "Ana yemek",
@@ -953,7 +964,8 @@
           "spanish": "İspanyol tarifleri",
           "austrian": "Avusturya tarifleri",
           "polish": "Polonya tarifleri",
-          "american": "Amerikan tarifleri"
+          "american": "Amerikan tarifleri",
+          "british": "Britanya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

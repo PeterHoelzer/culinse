@@ -740,7 +740,8 @@
         "spanish": "西班牙菜",
         "austrian": "奥地利菜",
         "polish": "波兰菜",
-        "american": "美国菜"
+        "american": "美国菜",
+        "british": "英国菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -881,7 +882,17 @@
         "rocky-mountains": "落基山脉",
         "great-plains": "大平原",
         "pacific-northwest": "太平洋西北地区",
-        "alaska": "阿拉斯加"
+        "alaska": "阿拉斯加",
+        "scotland": "苏格兰",
+        "north-west-england": "英格兰西北部",
+        "midlands": "英格兰中部",
+        "south-west-england": "英格兰西南部",
+        "wales": "威尔士",
+        "yorkshire": "约克郡",
+        "london": "伦敦",
+        "north-east-england": "英格兰东北部",
+        "southern-england": "英格兰南部和东南部",
+        "east-anglia": "东安格利亚"
       },
       "course": {
         "main": "主菜",
@@ -953,7 +964,8 @@
           "spanish": "西班牙食谱",
           "austrian": "奥地利食谱",
           "polish": "波兰食谱",
-          "american": "美国食谱"
+          "american": "美国食谱",
+          "british": "英国食谱"
         },
         "course": {
           "main": "主菜食谱",

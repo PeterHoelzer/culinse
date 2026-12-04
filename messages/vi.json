@@ -740,7 +740,8 @@
         "spanish": "Tây Ban Nha",
         "austrian": "Áo",
         "polish": "Ba Lan",
-        "american": "Mỹ"
+        "american": "Mỹ",
+        "british": "Anh"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Dãy núi Rocky",
         "great-plains": "Đại Bình nguyên",
         "pacific-northwest": "Tây Bắc Thái Bình Dương",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "Scotland",
+        "north-west-england": "Tây Bắc nước Anh",
+        "midlands": "Midlands",
+        "south-west-england": "Tây Nam nước Anh",
+        "wales": "Xứ Wales",
+        "yorkshire": "Yorkshire",
+        "london": "Luân Đôn",
+        "north-east-england": "Đông Bắc nước Anh",
+        "southern-england": "Nam và Đông Nam nước Anh",
+        "east-anglia": "East Anglia"
       },
       "course": {
         "main": "Món chính",
@@ -953,7 +964,8 @@
           "spanish": "Công thức món Tây Ban Nha",
           "austrian": "Công thức món Áo",
           "polish": "Công thức món Ba Lan",
-          "american": "Công thức món Mỹ"
+          "american": "Công thức món Mỹ",
+          "british": "Công thức món Anh"
         },
         "course": {
           "main": "Món chính",

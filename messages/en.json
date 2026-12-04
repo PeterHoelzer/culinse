@@ -740,7 +740,8 @@
         "spanish": "Spanish",
         "austrian": "Austrian",
         "polish": "Polish",
-        "american": "American"
+        "american": "American",
+        "british": "British"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Rocky Mountains",
         "great-plains": "Great Plains",
         "pacific-northwest": "Pacific Northwest",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "Scotland",
+        "north-west-england": "North West England",
+        "midlands": "Midlands",
+        "south-west-england": "South West England",
+        "wales": "Wales",
+        "yorkshire": "Yorkshire",
+        "london": "London",
+        "north-east-england": "North East England",
+        "southern-england": "South and South East England",
+        "east-anglia": "East Anglia"
       },
       "course": {
         "main": "Main course",
@@ -953,7 +964,8 @@
           "spanish": "Spanish recipes",
           "austrian": "Austrian recipes",
           "polish": "Polish recipes",
-          "american": "American recipes"
+          "american": "American recipes",
+          "british": "British recipes"
         },
         "course": {
           "main": "Main courses",

@@ -740,7 +740,8 @@
         "spanish": "Spanyol",
         "austrian": "Austria",
         "polish": "Polandia",
-        "american": "Amerika"
+        "american": "Amerika",
+        "british": "Inggris"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Pegunungan Rocky",
         "great-plains": "Great Plains",
         "pacific-northwest": "Pasifik Barat Laut",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "Skotlandia",
+        "north-west-england": "Inggris Barat Laut",
+        "midlands": "Midlands",
+        "south-west-england": "Inggris Barat Daya",
+        "wales": "Wales",
+        "yorkshire": "Yorkshire",
+        "london": "London",
+        "north-east-england": "Inggris Timur Laut",
+        "southern-england": "Inggris Selatan dan Tenggara",
+        "east-anglia": "East Anglia"
       },
       "course": {
         "main": "Hidangan utama",
@@ -953,7 +964,8 @@
           "spanish": "Resep masakan Spanyol",
           "austrian": "Resep masakan Austria",
           "polish": "Resep masakan Polandia",
-          "american": "Resep masakan Amerika"
+          "american": "Resep masakan Amerika",
+          "british": "Resep masakan Inggris"
         },
         "course": {
           "main": "Hidangan utama",

@@ -740,7 +740,8 @@
         "spanish": "Spaans",
         "austrian": "Oostenrijks",
         "polish": "Pools",
-        "american": "Amerikaans"
+        "american": "Amerikaans",
+        "british": "Brits"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Rocky Mountains",
         "great-plains": "Great Plains",
         "pacific-northwest": "Pacific Northwest",
-        "alaska": "Alaska"
+        "alaska": "Alaska",
+        "scotland": "Schotland",
+        "north-west-england": "Noordwest-Engeland",
+        "midlands": "Midlands",
+        "south-west-england": "Zuidwest-Engeland",
+        "wales": "Wales",
+        "yorkshire": "Yorkshire",
+        "london": "Londen",
+        "north-east-england": "Noordoost-Engeland",
+        "southern-england": "Zuid- en Zuidoost-Engeland",
+        "east-anglia": "East Anglia"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -953,7 +964,8 @@
           "spanish": "Spaanse recepten",
           "austrian": "Oostenrijkse recepten",
           "polish": "Poolse recepten",
-          "american": "Amerikaanse recepten"
+          "american": "Amerikaanse recepten",
+          "british": "Britse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

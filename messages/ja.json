@@ -740,7 +740,8 @@
         "spanish": "スペイン料理",
         "austrian": "オーストリア料理",
         "polish": "ポーランド料理",
-        "american": "アメリカ料理"
+        "american": "アメリカ料理",
+        "british": "イギリス料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -881,7 +882,17 @@
         "rocky-mountains": "ロッキー山脈",
         "great-plains": "グレートプレーンズ",
         "pacific-northwest": "太平洋岸北西部",
-        "alaska": "アラスカ"
+        "alaska": "アラスカ",
+        "scotland": "スコットランド",
+        "north-west-england": "イングランド北西部",
+        "midlands": "ミッドランズ",
+        "south-west-england": "イングランド南西部",
+        "wales": "ウェールズ",
+        "yorkshire": "ヨークシャー",
+        "london": "ロンドン",
+        "north-east-england": "イングランド北東部",
+        "southern-england": "イングランド南部・南東部",
+        "east-anglia": "イースト・アングリア"
       },
       "course": {
         "main": "メイン",
@@ -953,7 +964,8 @@
           "spanish": "スペイン料理レシピ",
           "austrian": "オーストリア料理レシピ",
           "polish": "ポーランド料理レシピ",
-          "american": "アメリカ料理レシピ"
+          "american": "アメリカ料理レシピ",
+          "british": "イギリス料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

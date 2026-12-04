@@ -740,7 +740,8 @@
         "spanish": "Španělská",
         "austrian": "Rakouská",
         "polish": "Polská",
-        "american": "Americká"
+        "american": "Americká",
+        "british": "Britská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -881,7 +882,17 @@
         "rocky-mountains": "Skalnaté hory",
         "great-plains": "Velké planiny",
         "pacific-northwest": "Pacifický severozápad",
-        "alaska": "Aljaška"
+        "alaska": "Aljaška",
+        "scotland": "Skotsko",
+        "north-west-england": "Severozápadní Anglie",
+        "midlands": "Midlands",
+        "south-west-england": "Jihozápadní Anglie",
+        "wales": "Wales",
+        "yorkshire": "Yorkshire",
+        "london": "Londýn",
+        "north-east-england": "Severovýchodní Anglie",
+        "southern-england": "Jižní a jihovýchodní Anglie",
+        "east-anglia": "Východní Anglie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -953,7 +964,8 @@
           "spanish": "Španělská kuchyně",
           "austrian": "Rakouská kuchyně",
           "polish": "Polská kuchyně",
-          "american": "Americká kuchyně"
+          "american": "Americká kuchyně",
+          "british": "Britská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

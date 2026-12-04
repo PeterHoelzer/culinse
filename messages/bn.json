@@ -740,7 +740,8 @@
         "spanish": "স্প্যানিশ",
         "austrian": "অস্ট্রীয়",
         "polish": "পোলিশ",
-        "american": "আমেরিকান"
+        "american": "আমেরিকান",
+        "british": "ব্রিটিশ"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -881,7 +882,17 @@
         "rocky-mountains": "রকি পর্বতমালা",
         "great-plains": "গ্রেট প্লেইনস",
         "pacific-northwest": "প্রশান্ত মহাসাগরীয় উত্তর-পশ্চিমাঞ্চল",
-        "alaska": "আলাস্কা"
+        "alaska": "আলাস্কা",
+        "scotland": "স্কটল্যান্ড",
+        "north-west-england": "উত্তর-পশ্চিম ইংল্যান্ড",
+        "midlands": "মিডল্যান্ডস",
+        "south-west-england": "দক্ষিণ-পশ্চিম ইংল্যান্ড",
+        "wales": "ওয়েলস",
+        "yorkshire": "ইয়র্কশায়ার",
+        "london": "লন্ডন",
+        "north-east-england": "উত্তর-পূর্ব ইংল্যান্ড",
+        "southern-england": "দক্ষিণ ও দক্ষিণ-পূর্ব ইংল্যান্ড",
+        "east-anglia": "ইস্ট অ্যাংলিয়া"
       },
       "course": {
         "main": "মূল খাবার",
@@ -953,7 +964,8 @@
           "spanish": "স্প্যানিশ রেসিপি",
           "austrian": "অস্ট্রীয় রেসিপি",
           "polish": "পোলিশ রেসিপি",
-          "american": "আমেরিকান রেসিপি"
+          "american": "আমেরিকান রেসিপি",
+          "british": "ব্রিটিশ রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",
