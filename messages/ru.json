@@ -739,7 +739,8 @@
         "chinese": "Китайская",
         "spanish": "Испанская",
         "austrian": "Австрийская",
-        "polish": "Польская"
+        "polish": "Польская",
+        "american": "Американская"
       },
       "region": {
         "macedonia": "Македония",
@@ -867,7 +868,20 @@
         "goa": "Гоа",
         "northeast-india": "Северо-Восточная Индия",
         "bihar-jharkhand": "Бихар и Джаркханд",
-        "odisha": "Одиша"
+        "odisha": "Одиша",
+        "american-south": "Юг США",
+        "mid-atlantic": "Нью-Йорк и Средняя Атлантика",
+        "midwest": "Средний Запад",
+        "new-england": "Новая Англия",
+        "louisiana": "Луизиана",
+        "texas": "Техас",
+        "american-southwest": "Юго-Запад США",
+        "california": "Калифорния",
+        "hawaii": "Гавайи",
+        "rocky-mountains": "Скалистые горы",
+        "great-plains": "Великие равнины",
+        "pacific-northwest": "Тихоокеанский Северо-Запад",
+        "alaska": "Аляска"
       },
       "course": {
         "main": "Основное блюдо",
@@ -938,7 +952,8 @@
           "chinese": "Китайские рецепты",
           "spanish": "Испанские рецепты",
           "austrian": "Австрийские рецепты",
-          "polish": "Польские рецепты"
+          "polish": "Польские рецепты",
+          "american": "Американские рецепты"
         },
         "course": {
           "main": "Основные блюда",

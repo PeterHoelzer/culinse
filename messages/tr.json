@@ -739,7 +739,8 @@
         "chinese": "Çin",
         "spanish": "İspanyol",
         "austrian": "Avusturya",
-        "polish": "Polonya"
+        "polish": "Polonya",
+        "american": "Amerikan"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Kuzeydoğu Hindistan",
         "bihar-jharkhand": "Bihar ve Carkand",
-        "odisha": "Odişa"
+        "odisha": "Odişa",
+        "american-south": "ABD'nin Güneyi",
+        "mid-atlantic": "New York ve Orta Atlantik",
+        "midwest": "Orta Batı",
+        "new-england": "New England",
+        "louisiana": "Louisiana",
+        "texas": "Teksas",
+        "american-southwest": "ABD'nin Güneybatısı",
+        "california": "Kaliforniya",
+        "hawaii": "Hawaii",
+        "rocky-mountains": "Rocky Dağları",
+        "great-plains": "Büyük Ovalar",
+        "pacific-northwest": "Pasifik Kuzeybatısı",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Ana yemek",
@@ -938,7 +952,8 @@
           "chinese": "Çin tarifleri",
           "spanish": "İspanyol tarifleri",
           "austrian": "Avusturya tarifleri",
-          "polish": "Polonya tarifleri"
+          "polish": "Polonya tarifleri",
+          "american": "Amerikan tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

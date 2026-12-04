@@ -739,7 +739,8 @@
         "chinese": "China",
         "spanish": "Española",
         "austrian": "Austriaca",
-        "polish": "Polaca"
+        "polish": "Polaca",
+        "american": "Estadounidense"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Noreste de la India",
         "bihar-jharkhand": "Bihar y Jharkhand",
-        "odisha": "Odisha"
+        "odisha": "Odisha",
+        "american-south": "Sur de Estados Unidos",
+        "mid-atlantic": "Nueva York y el Atlántico Medio",
+        "midwest": "Medio Oeste",
+        "new-england": "Nueva Inglaterra",
+        "louisiana": "Luisiana",
+        "texas": "Texas",
+        "american-southwest": "Suroeste de Estados Unidos",
+        "california": "California",
+        "hawaii": "Hawái",
+        "rocky-mountains": "Montañas Rocosas",
+        "great-plains": "Grandes Llanuras",
+        "pacific-northwest": "Noroeste del Pacífico",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Plato principal",
@@ -938,7 +952,8 @@
           "chinese": "Recetas chinas",
           "spanish": "Recetas españolas",
           "austrian": "Recetas austriacas",
-          "polish": "Recetas polacas"
+          "polish": "Recetas polacas",
+          "american": "Recetas estadounidenses"
         },
         "course": {
           "main": "Platos principales",

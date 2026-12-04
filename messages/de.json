@@ -739,7 +739,8 @@
         "chinese": "Chinesisch",
         "spanish": "Spanisch",
         "austrian": "Österreichisch",
-        "polish": "Polnisch"
+        "polish": "Polnisch",
+        "american": "Amerikanisch"
       },
       "region": {
         "macedonia": "Makedonien",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Nordostindien",
         "bihar-jharkhand": "Bihar und Jharkhand",
-        "odisha": "Odisha"
+        "odisha": "Odisha",
+        "american-south": "Südstaaten",
+        "mid-atlantic": "New York und Mittelatlantik",
+        "midwest": "Mittlerer Westen",
+        "new-england": "Neuengland",
+        "louisiana": "Louisiana",
+        "texas": "Texas",
+        "american-southwest": "Südwesten der USA",
+        "california": "Kalifornien",
+        "hawaii": "Hawaii",
+        "rocky-mountains": "Rocky Mountains",
+        "great-plains": "Great Plains",
+        "pacific-northwest": "Pazifischer Nordwesten",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Hauptgericht",
@@ -938,7 +952,8 @@
           "chinese": "Chinesische Rezepte",
           "spanish": "Spanische Rezepte",
           "austrian": "Österreichische Rezepte",
-          "polish": "Polnische Rezepte"
+          "polish": "Polnische Rezepte",
+          "american": "Amerikanische Rezepte"
         },
         "course": {
           "main": "Hauptgerichte",

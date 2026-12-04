@@ -739,7 +739,8 @@
         "chinese": "Tiongkok",
         "spanish": "Spanyol",
         "austrian": "Austria",
-        "polish": "Polandia"
+        "polish": "Polandia",
+        "american": "Amerika"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "India Timur Laut",
         "bihar-jharkhand": "Bihar dan Jharkhand",
-        "odisha": "Odisha"
+        "odisha": "Odisha",
+        "american-south": "Amerika Serikat bagian Selatan",
+        "mid-atlantic": "New York dan Atlantik Tengah",
+        "midwest": "Midwest",
+        "new-england": "New England",
+        "louisiana": "Louisiana",
+        "texas": "Texas",
+        "american-southwest": "Amerika Serikat bagian Barat Daya",
+        "california": "California",
+        "hawaii": "Hawaii",
+        "rocky-mountains": "Pegunungan Rocky",
+        "great-plains": "Great Plains",
+        "pacific-northwest": "Pasifik Barat Laut",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Hidangan utama",
@@ -938,7 +952,8 @@
           "chinese": "Resep masakan Tiongkok",
           "spanish": "Resep masakan Spanyol",
           "austrian": "Resep masakan Austria",
-          "polish": "Resep masakan Polandia"
+          "polish": "Resep masakan Polandia",
+          "american": "Resep masakan Amerika"
         },
         "course": {
           "main": "Hidangan utama",

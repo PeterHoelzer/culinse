@@ -739,7 +739,8 @@
         "chinese": "Čínská",
         "spanish": "Španělská",
         "austrian": "Rakouská",
-        "polish": "Polská"
+        "polish": "Polská",
+        "american": "Americká"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Severovýchodní Indie",
         "bihar-jharkhand": "Bihár a Džhárkhand",
-        "odisha": "Urísa"
+        "odisha": "Urísa",
+        "american-south": "Jih USA",
+        "mid-atlantic": "New York a střední Atlantik",
+        "midwest": "Středozápad",
+        "new-england": "Nová Anglie",
+        "louisiana": "Louisiana",
+        "texas": "Texas",
+        "american-southwest": "Jihozápad USA",
+        "california": "Kalifornie",
+        "hawaii": "Havaj",
+        "rocky-mountains": "Skalnaté hory",
+        "great-plains": "Velké planiny",
+        "pacific-northwest": "Pacifický severozápad",
+        "alaska": "Aljaška"
       },
       "course": {
         "main": "Hlavní chod",
@@ -938,7 +952,8 @@
           "chinese": "Čínská kuchyně",
           "spanish": "Španělská kuchyně",
           "austrian": "Rakouská kuchyně",
-          "polish": "Polská kuchyně"
+          "polish": "Polská kuchyně",
+          "american": "Americká kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

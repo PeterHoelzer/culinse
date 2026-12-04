@@ -739,7 +739,8 @@
         "chinese": "中国料理",
         "spanish": "スペイン料理",
         "austrian": "オーストリア料理",
-        "polish": "ポーランド料理"
+        "polish": "ポーランド料理",
+        "american": "アメリカ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -867,7 +868,20 @@
         "goa": "ゴア",
         "northeast-india": "インド北東部",
         "bihar-jharkhand": "ビハール・ジャールカンド",
-        "odisha": "オディシャ"
+        "odisha": "オディシャ",
+        "american-south": "アメリカ南部",
+        "mid-atlantic": "ニューヨーク・中部大西洋岸",
+        "midwest": "アメリカ中西部",
+        "new-england": "ニューイングランド",
+        "louisiana": "ルイジアナ",
+        "texas": "テキサス",
+        "american-southwest": "アメリカ南西部",
+        "california": "カリフォルニア",
+        "hawaii": "ハワイ",
+        "rocky-mountains": "ロッキー山脈",
+        "great-plains": "グレートプレーンズ",
+        "pacific-northwest": "太平洋岸北西部",
+        "alaska": "アラスカ"
       },
       "course": {
         "main": "メイン",
@@ -938,7 +952,8 @@
           "chinese": "中国料理レシピ",
           "spanish": "スペイン料理レシピ",
           "austrian": "オーストリア料理レシピ",
-          "polish": "ポーランド料理レシピ"
+          "polish": "ポーランド料理レシピ",
+          "american": "アメリカ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

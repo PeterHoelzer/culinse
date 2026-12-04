@@ -739,7 +739,8 @@
         "chinese": "Trung Quốc",
         "spanish": "Tây Ban Nha",
         "austrian": "Áo",
-        "polish": "Ba Lan"
+        "polish": "Ba Lan",
+        "american": "Mỹ"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Đông Bắc Ấn Độ",
         "bihar-jharkhand": "Bihar và Jharkhand",
-        "odisha": "Odisha"
+        "odisha": "Odisha",
+        "american-south": "Miền Nam nước Mỹ",
+        "mid-atlantic": "New York và Trung Đại Tây Dương",
+        "midwest": "Trung Tây",
+        "new-england": "New England",
+        "louisiana": "Louisiana",
+        "texas": "Texas",
+        "american-southwest": "Miền Tây Nam nước Mỹ",
+        "california": "California",
+        "hawaii": "Hawaii",
+        "rocky-mountains": "Dãy núi Rocky",
+        "great-plains": "Đại Bình nguyên",
+        "pacific-northwest": "Tây Bắc Thái Bình Dương",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Món chính",
@@ -938,7 +952,8 @@
           "chinese": "Công thức món Trung Quốc",
           "spanish": "Công thức món Tây Ban Nha",
           "austrian": "Công thức món Áo",
-          "polish": "Công thức món Ba Lan"
+          "polish": "Công thức món Ba Lan",
+          "american": "Công thức món Mỹ"
         },
         "course": {
           "main": "Món chính",

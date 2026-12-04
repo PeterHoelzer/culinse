@@ -739,7 +739,8 @@
         "chinese": "中国菜",
         "spanish": "西班牙菜",
         "austrian": "奥地利菜",
-        "polish": "波兰菜"
+        "polish": "波兰菜",
+        "american": "美国菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -867,7 +868,20 @@
         "goa": "果阿",
         "northeast-india": "印度东北部",
         "bihar-jharkhand": "比哈尔邦和贾坎德邦",
-        "odisha": "奥里萨"
+        "odisha": "奥里萨",
+        "american-south": "美国南方",
+        "mid-atlantic": "纽约和大西洋中部",
+        "midwest": "美国中西部",
+        "new-england": "新英格兰",
+        "louisiana": "路易斯安那",
+        "texas": "得克萨斯",
+        "american-southwest": "美国西南部",
+        "california": "加利福尼亚",
+        "hawaii": "夏威夷",
+        "rocky-mountains": "落基山脉",
+        "great-plains": "大平原",
+        "pacific-northwest": "太平洋西北地区",
+        "alaska": "阿拉斯加"
       },
       "course": {
         "main": "主菜",
@@ -938,7 +952,8 @@
           "chinese": "中国食谱",
           "spanish": "西班牙食谱",
           "austrian": "奥地利食谱",
-          "polish": "波兰食谱"
+          "polish": "波兰食谱",
+          "american": "美国食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -739,7 +739,8 @@
         "chinese": "Chinees",
         "spanish": "Spaans",
         "austrian": "Oostenrijks",
-        "polish": "Pools"
+        "polish": "Pools",
+        "american": "Amerikaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -867,7 +868,20 @@
         "goa": "Goa",
         "northeast-india": "Noordoost-India",
         "bihar-jharkhand": "Bihar en Jharkhand",
-        "odisha": "Odisha"
+        "odisha": "Odisha",
+        "american-south": "Zuiden van de VS",
+        "mid-atlantic": "New York en de Mid-Atlantic",
+        "midwest": "Midwesten",
+        "new-england": "New England",
+        "louisiana": "Louisiana",
+        "texas": "Texas",
+        "american-southwest": "Zuidwesten van de VS",
+        "california": "Californië",
+        "hawaii": "Hawaï",
+        "rocky-mountains": "Rocky Mountains",
+        "great-plains": "Great Plains",
+        "pacific-northwest": "Pacific Northwest",
+        "alaska": "Alaska"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -938,7 +952,8 @@
           "chinese": "Chinese recepten",
           "spanish": "Spaanse recepten",
           "austrian": "Oostenrijkse recepten",
-          "polish": "Poolse recepten"
+          "polish": "Poolse recepten",
+          "american": "Amerikaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",
