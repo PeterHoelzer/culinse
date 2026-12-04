@@ -212,5 +212,16 @@
   "rocky-mountains": "在落基山脉，餐桌上有野牛肉、羊肉和鳟鱼，还有山林里的野生浆果。用平底锅煎一个加切达干酪的 Bison Burger，把 Colorado Green Chili 浇在卷饼或炒蛋上，或者在 Huckleberry Pie 里填上野生蓝莓（huckleberries）。",
   "great-plains": "大平原是牛和小麦的家乡，许多食谱来自俄罗斯德裔移民（Germans from Russia）。在 Bierocks 里包上牛绞肉和卷心菜，用土豆和小面疙瘩（dumplings）煮一锅 Knoephla Soup，或者用平底锅煎 Chislic，也就是羊肉块串，再撒上蒜盐调味。",
   "pacific-northwest": "在西雅图和波特兰一带的太平洋西北地区，三文鱼、crab（蟹）和浆果是饮食的主角。把 Cedar Plank Salmon 放在泡过水的雪松木板上用烤箱烤熟，让 Dutch Baby 在烤箱里高高鼓起，或者在 Marionberry Pie 里填上黑莓（blackberries）。",
-  "alaska": "阿拉斯加用寒冷的海洋所赐来做菜，有三文鱼、大比目鱼和帝王蟹，还有淘金者留下的酸面种（sourdough）。把 King Crab Legs 只用蒸汽加热，配上澄清黄油端上桌；用土豆和莳萝煮一锅 Smoked Salmon Chowder；或者用酸面种在平底锅里煎 Sourdough Hotcakes。"
+  "alaska": "阿拉斯加用寒冷的海洋所赐来做菜，有三文鱼、大比目鱼和帝王蟹，还有淘金者留下的酸面种（sourdough）。把 King Crab Legs 只用蒸汽加热，配上澄清黄油端上桌；用土豆和莳萝煮一锅 Smoked Salmon Chowder；或者用酸面种在平底锅里煎 Sourdough Hotcakes。",
+  "british": "英国菜是来自英格兰、苏格兰和威尔士的家常菜，有派、烤肉、蒸布丁，还有许多配茶的烘焙点心。用牛肉末做馅、盖上土豆泥烤一个 Cottage Pie，把鸡蛋牛奶面糊倒在热油里的香肠上做 Toad in the Hole，或者在 Victoria Sponge 里夹上覆盆子果酱和奶油。",
+  "scotland": "苏格兰的厨房离不开燕麦、北海的鱼、羊肉和根茎蔬菜，喝茶时还要配上黄油味的烘焙点心。用熏黑线鳕、土豆和牛奶煮一锅 Cullen Skink，烤 Scotch Pie（用烫面饼皮包羊肉末的小馅饼），或者在杯子里层层叠入覆盆子、奶油、烤燕麦片和蜂蜜，做成 Cranachan。",
+  "north-west-england": "英格兰西北部，从利物浦、曼彻斯特经兰开夏郡到湖区，做的是扎实的炖菜和派，也会烤加了小葡萄干的点心。把羊肉盖上土豆片，放进烤箱烤一份 Lancashire Hotpot；用羊肉、牛肉和土豆在锅里炖 Scouse；或者用酥皮包上小葡萄干做 Eccles Cakes。",
+  "midlands": "位于英格兰中部的米德兰兹是猪肉派、蓝纹奶酪 Stilton 和伯明翰咖喱餐馆的故乡。用烫面饼皮烤一个 Pork Pie，用平底锅加番茄和甜椒煎炒 Balti Chicken，或者给 Bakewell Tart 先抹一层覆盆子果酱，再抹杏仁馅。",
+  "south-west-england": "英格兰西南部有康沃尔、德文、多塞特和萨默塞特，当地靠牛奶和苹果为生，喝茶时配烘焙点心和非常浓稠的奶油。给 Cornish Pasty 填上牛肉、土豆、芜菁甘蓝和洋葱；做 Clotted Cream 时，把奶油放进烤箱，用极低的温度放十二个小时让它凝固；或者用苹果丁和肉桂烤一个 Dorset Apple Cake。",
+  "wales": "威尔士的厨房用羊肉、韭葱和奶酪，小蛋糕喜欢用平底锅而不是烤箱来烘。用羊肩肉、根茎蔬菜和韭葱煮一锅 Cawl，把 Welsh Rarebit（吐司上抹切达奶酪和芥末调成的奶酪酱）放进烤箱焗，或者不放油，用平底锅烘加了小葡萄干的 Welsh Cakes。",
+  "yorkshire": "约克郡的厨房用大黄、燕麦和姜，吃烤肉时配用鸡蛋牛奶面糊烘出来的面点。把面糊倒进滚烫的油里做 Yorkshire Pudding，用燕麦片、姜和黑糖蜜烤 Yorkshire Parkin 并放置两天，或者用夸克奶酪、小葡萄干和多香果填一个 Yorkshire Curd Tart。",
+  "london": "伦敦人向来吃得快、吃得扎实，有派、东区犹太小吃店的腌牛肉，还有甜的酵母面包卷。端上 Pie and Mash（肉馅派配土豆泥和欧芹酱），把炖煮很久的 Salt Beef 配芥末和腌黄瓜夹进贝果，或者卷上小葡萄干和肉桂做 Chelsea Buns。",
+  "north-east-england": "英格兰东北部纽卡斯尔一带，餐桌上是用土豆、豌豆和面包做的实在饭食。把土豆、洋葱和切达奶酪层层码进平底锅，做 Pan Haggerty；烤 Stottie Cake（一种扁平紧实的白面包）；或者把黄色干豌豆瓣煮成稠厚的泥，做 Pease Pudding。",
+  "southern-england": "英格兰南部和东南部，从肯特、苏塞克斯到牛津，以水果、奶油和丰盛的甜点闻名。把整个柠檬裹进牛油面皮，放在碗里隔水蒸一个 Sussex Pond Pudding；把草莓、蛋白霜和奶油拌在一起做 Eton Mess；或者用饼干底、焦糖、香蕉和奶油层层叠一个 Banoffee Pie。",
+  "east-anglia": "东安格利亚包括诺福克和萨福克，就地取材于海岸和田野，从大个的黄道蟹到简单的面团子都有。把 Dressed Crab 连同鸡蛋和欧芹装回蟹壳里端上桌；让酵母面团做的 Norfolk Dumplings 在微沸的水里煮熟；或者用 Golden Syrup、鸡蛋和奶油烤一个 Norfolk Treacle Tart。"
 }
