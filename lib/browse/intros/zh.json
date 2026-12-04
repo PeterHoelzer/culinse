@@ -198,5 +198,19 @@
   "goa": "果阿沿海做菜离不开鱼、椰子和醋，葡萄牙统治时期还留下了猪肉和千层糕。让 Pork Vindaloo 在辣椒醋酱里腌一夜，用椰子和罗望子煮 Goan Fish Curry，或者在烤炉的上火下一层一层烤 Bebinca。",
   "northeast-india": "在印度东北部，阿萨姆和喜马拉雅之间，菜清淡少香料，常带酸味，多是蒸的或做成汤。用番茄和柠檬煮 Masor Tenga，把包好蔬菜或鸡肉馅的 Momos 折好蒸熟，或者把 Thukpa 做成热腾腾的汤面。",
   "bihar-jharkhand": "在比哈尔邦和贾坎德邦，炒香的鹰嘴豆粉是许多菜的基础，还会用到芥末和大蒜。做 Litti Chokha 时，把带馅的面团放进烤炉烤，再配上茄泥；用洋葱和整头大蒜在锅里煮 Champaran Mutton；或者用全麦粉、椰子和茴香籽炸 Thekua。",
-  "odisha": "东海岸的奥里萨菜口味温和，用扁豆、蔬菜、芥末和鱼，还会把新鲜奶酪烤成蛋糕。用木豆和蔬菜煮 Dalma，完全不放洋葱和大蒜；在芥末籽酱里煮鱼，做成 Machha Besara；或者烤 Chhena Poda，直到表面呈焦糖色。"
+  "odisha": "东海岸的奥里萨菜口味温和，用扁豆、蔬菜、芥末和鱼，还会把新鲜奶酪烤成蛋糕。用木豆和蔬菜煮 Dalma，完全不放洋葱和大蒜；在芥末籽酱里煮鱼，做成 Machha Besara；或者烤 Chhena Poda，直到表面呈焦糖色。",
+  "american": "美国菜是移民的菜，每个地方的做法都不一样，从南方的烧烤到新英格兰的蛤蜊浓汤。用平底锅煎 Buttermilk Pancakes，叠起来淋上枫糖浆；把刷了番茄酱糖衣的 Meatloaf 送进烤箱；或者在加了肉桂的 Apple Pie 上盖一层面皮。",
+  "american-south": "在美国南方，鸡肉炸得酥脆，猪肉慢慢烹熟，配上玉米面包、grits（粗磨玉米粥）和 buttermilk biscuits（咸味软面包）。把做 Southern Fried Chicken 的鸡肉用酪乳腌一整夜，把 Shrimp and Grits 盛在加了切达干酪的绵滑 grits 上，或者在 Pecan Pie 里灌满焦糖和山核桃。",
+  "mid-atlantic": "在纽约、费城和切萨皮克湾之间，意大利、东欧和中国移民的菜肴，与马里兰的 crab（蟹肉）和 Pennsylvania Dutch（宾夕法尼亚的德裔移民）的家常菜交汇。把一块 New York-Style Pizza 对折着吃，在 Philly Cheesesteak 里夹上薄切牛肉、洋葱和奶酪，或者用平底锅煎几个几乎全是蟹肉的 Maryland Crab Cakes。",
+  "midwest": "美国中西部的菜朴实而量大，有焗烤菜、五大湖的鱼，还有德国和北欧移民的食谱。给 Chicago Deep-Dish Pizza 先铺奶酪再浇番茄酱汁，把 Kansas City Burnt Ends 的牛胸肉块放进烧烤酱里煮到深色黏稠，或者在 Hotdish 上摆一层 tater tots（小土豆球）。",
+  "new-england": "新英格兰的饮食靠大西洋和秋天，有蛤蜊（clams）、龙虾和黑线鳕，还有枫糖浆、蔓越莓、南瓜和糖蜜。用土豆、培根和奶油煮一锅 New England Clam Chowder，在 Maine Lobster Roll 里填上龙虾肉和少许蛋黄酱，或者把香草奶油和巧克力糖衣一层层叠成 Boston Cream Pie。",
+  "louisiana": "路易斯安那融合了法国、西班牙、非洲和加勒比的影响，形成克里奥尔（Creole）菜和 Cajun 菜，几乎都以洋葱、芹菜和甜椒为调味底料。用鸡肉、熏香肠和 shrimp 煮一锅 Jambalaya，为 Chicken and Andouille Gumbo 慢慢把 roux（面粉在油脂里炒成的糊）炒成深色，或者给热腾腾的 Beignets 撒上厚厚一层糖粉。",
+  "texas": "得克萨斯用牛肉、烟熏和辣椒做菜，在与墨西哥接壤的地方，又发展出有玉米饼、豆子和奶酪的 Tex-Mex 菜。只用盐和粗黑胡椒给 Texas Brisket 调味，再用低温烤好几个小时；用牛肉块和干辣椒炖一锅完全不放豆子的 Texas Red；或者在 Breakfast Tacos 里包上炒蛋、土豆和培根。",
+  "american-southwest": "在美国西南部，尤其是新墨西哥和亚利桑那，一切都围绕着辣椒：青的烤过，红的晒干，再配上玉米、豆子和 Diné（纳瓦霍人）的菜肴。用猪肉、土豆和烤过的青辣椒煮一锅 Green Chile Stew，把 Carne Adovada 的肉放进红辣椒腌料里腌一整夜，或者给炸好的 Sopaipillas 淋上蜂蜜。",
+  "california": "加利福尼亚的菜清淡而多彩，有太平洋的鱼、大量沙拉、墨西哥和中国的影响，还有旧金山的酸面包（sourdough）。用鱼、shrimp 和蛤蜊（clams）在番茄白葡萄酒汤里煮一锅 Cioppino，在 Fish Tacos 里放上炸好的啤酒面糊鱼、卷心菜丝和青柠奶油，或者在烤箱里烤一个外皮酥脆的 Sourdough Bread。",
+  "hawaii": "在夏威夷，岛上的菜与日本和中国移民的菜相遇，几乎顿顿都有米饭。把米饭、hamburger patty（煎牛肉饼）、煎蛋和 brown gravy（褐色肉汁）装盘做成 Loco Moco，用香蕉叶包好 Kalua Pig 放进烤箱烤到肉酥烂，或者把椰奶做的硬布丁 Haupia 切成小方块。",
+  "rocky-mountains": "在落基山脉，餐桌上有野牛肉、羊肉和鳟鱼，还有山林里的野生浆果。用平底锅煎一个加切达干酪的 Bison Burger，把 Colorado Green Chili 浇在卷饼或炒蛋上，或者在 Huckleberry Pie 里填上野生蓝莓（huckleberries）。",
+  "great-plains": "大平原是牛和小麦的家乡，许多食谱来自俄罗斯德裔移民（Germans from Russia）。在 Bierocks 里包上牛绞肉和卷心菜，用土豆和小面疙瘩（dumplings）煮一锅 Knoephla Soup，或者用平底锅煎 Chislic，也就是羊肉块串，再撒上蒜盐调味。",
+  "pacific-northwest": "在西雅图和波特兰一带的太平洋西北地区，三文鱼、crab（蟹）和浆果是饮食的主角。把 Cedar Plank Salmon 放在泡过水的雪松木板上用烤箱烤熟，让 Dutch Baby 在烤箱里高高鼓起，或者在 Marionberry Pie 里填上黑莓（blackberries）。",
+  "alaska": "阿拉斯加用寒冷的海洋所赐来做菜，有三文鱼、大比目鱼和帝王蟹，还有淘金者留下的酸面种（sourdough）。把 King Crab Legs 只用蒸汽加热，配上澄清黄油端上桌；用土豆和莳萝煮一锅 Smoked Salmon Chowder；或者用酸面种在平底锅里煎 Sourdough Hotcakes。"
 }
