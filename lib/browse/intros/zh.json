@@ -235,5 +235,16 @@
   "michoacan": "米却肯的菜用玉米、豆类和猪肉，许多来自普雷佩查人的厨房。做 Carnitas，把猪肩肉放在猪油里，送进烤箱慢慢焖烤；做 Sopa tarasca，用豆子、番茄和辣椒煮汤，配炸玉米饼条；做 Uchepos，把新鲜玉米粒做成的塔马莱用玉米叶包好蒸熟。",
   "chiapas-tabasco": "南部的恰帕斯和塔巴斯科用可可、玉米和猪肉做菜。做 Cochito horneado，把猪肉用辣椒和肉桂调成的香料酱腌好，放进烤箱焖烤；做 Sopa de pan，把面包、大蕉、鸡蛋和蔬菜层层叠好，再浇上藏红花汤；做 Tascalate，把烤玉米粉和可可调成冷饮。",
   "bajio": "巴希奥是瓜纳华托、莱昂和塞拉亚一带的高地，以矿工恩奇拉达和香甜的牛奶焦糖闻名。做 Enchiladas mineras，把玉米饼放进辣椒酱里，填入奶酪和洋葱；做 Guacamayas，在面包卷里夹上酥脆猪皮和番茄莎莎酱；做 Cajeta，把山羊奶慢慢熬成焦糖。",
-  "guerrero-pacific": "格雷罗和阿卡普尔科一带的太平洋沿岸用烤鱼、玉米和南瓜籽做菜。做 Pozole verde，用南瓜籽汤煮鸡肉和猪肉，做成玉米汤；做 Pescado a la talla，把剖开的整鱼抹上红绿两种香料酱，放在烤架上烤；做 Chilate，把烤米和可可调成冷饮。"
+  "guerrero-pacific": "格雷罗和阿卡普尔科一带的太平洋沿岸用烤鱼、玉米和南瓜籽做菜。做 Pozole verde，用南瓜籽汤煮鸡肉和猪肉，做成玉米汤；做 Pescado a la talla，把剖开的整鱼抹上红绿两种香料酱，放在烤架上烤；做 Chilate，把烤米和可可调成冷饮。",
+  "indonesian": "印尼菜用辣椒、姜黄、南姜、椰奶和甜酱油调味，几乎每餐都离不开米饭。来炒一份Nasi goreng，用甜酱油和烘香的虾酱炒米饭；为Gado-gado把煮熟的蔬菜、鸡蛋、豆腐和天贝淋上温热的花生酱；或者煮Klepon，内馅是棕榈糖的糯米团子。",
+  "jakarta-west-java": "在雅加达和西爪哇，包括万隆和茂物，人们常在街边小摊吃饭，从汤、米饭到蒸的小丸子应有尽有。来煮Soto Betawi，一道加了椰奶和牛奶的牛肉汤；为Nasi uduk把米用椰奶和香茅煮熟；或者蒸Siomay Bandung，配花生酱上桌的鱼肉丸子。",
+  "central-java-yogyakarta": "中爪哇和日惹的菜肴口味温和偏甜，大量使用棕榈糖、椰奶和甜酱油。为Gudeg把嫩菠萝蜜放进椰奶和棕榈糖里炖上几个小时；为Tongseng把羊肉、卷心菜和番茄放进椰汤里煮；或者烤Bakpia，用酥皮做的小点心，内馅是绿豆。",
+  "east-java-madura": "东爪哇和马都拉岛以烧烤串、黄色的汤和浓郁的花生酱闻名。来烤Sate ayam Madura，配花生酱的鸡肉串；煮Soto ayam Lamongan，加了粉丝和鸡蛋的黄色鸡汤；或者为Pecel把焯过的蔬菜淋上加了罗望子和卡菲尔青柠叶的花生酱。",
+  "aceh-north-south-sumatra": "亚齐、北苏门答腊和南苏门答腊的菜肴，从北部的咖喱一直到南部巨港的鱼类菜肴。来端上Mie Aceh，配牛肉和香辣咖喱酱的粗面条；炸Pempek kapal selam，用鲭鱼和木薯淀粉做的鱼饼，中间包着一个鸡蛋；或者烤Bika Ambon，来自棉兰、加了椰奶的酵母面团蛋糕。",
+  "west-sumatra": "在西苏门答腊，巴东一带的米南加保人做菜偏辣，大量使用椰奶。为Rendang把牛肉放进椰奶和香料里炖上几个小时，直到几乎收干；把浓稠的黄色香料酱淋在Sate Padang，也就是烤牛肉串上；或者为Dendeng balado在炸过的牛肉片上盖上红辣椒酱。",
+  "sulawesi": "苏拉威西北部的万鸦老一带做菜辛辣并配新鲜香草，南部的望加锡一带则有浓郁的汤和香甜的香蕉菜肴。来煮Coto Makassar，加了磨碎花生的牛肉汤；为Ayam woku把鸡肉与姜黄、香茅和柠檬罗勒一起炖；或者为Pisang epe烤香蕉，再淋上棕榈糖浆。",
+  "bali": "巴厘岛用Base genep调味，这是用南姜、姜黄、辣椒和虾酱做成的香料酱，当地人也吃猪肉。为Ayam betutu把整只鸡连同香料酱用香蕉叶包好，放进烤箱烤熟；烤Sate lilit，把鱼肉末拌椰丝裹在香茅茎上；或者为Sambal matah把生的红葱头和辣椒淋上热椰子油。",
+  "kalimantan": "加里曼丹是婆罗洲上属于印尼的部分，在班贾尔马辛和三马林达，做菜用大量香料和椰奶。来煮Soto Banjar，加了肉桂、丁香和肉豆蔻的鸡汤；为Ayam cincane把鸡肉放进红色椰汁酱里炖，再放进高温烤箱烤至金黄；或者烤Bingka kentang，用土豆、鸡蛋和椰奶做的蛋糕。",
+  "nusa-tenggara": "努沙登加拉是巴厘岛以东的岛链，包括龙目岛和帝汶岛，做菜辛辣，用辣椒和烘香的虾酱。为Ayam taliwang把鸡肉配上辛辣的辣椒酱放在烤架上烤；为Plecing kangkung把焯过的空心菜淋上辛辣的番茄酱；或者煮Jagung bose，用玉米、红芸豆和南瓜加椰奶炖的一锅炖菜。",
+  "maluku-papua": "在印尼东部的马鲁古和巴布亚，鱼很常见，用青柠、辣椒和姜黄调味。为Ikan bakar colo-colo把整条鱼放在烤架上烤，再淋上甜酱油、青柠、番茄和辣椒；为Ikan kuah kuning把鱼块放进黄色的姜黄汤里煮；或者煮Nasi lapola，加了红芸豆和椰丝的米饭。"
 }
