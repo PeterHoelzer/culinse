@@ -223,5 +223,17 @@
   "london": "伦敦人向来吃得快、吃得扎实，有派、东区犹太小吃店的腌牛肉，还有甜的酵母面包卷。端上 Pie and Mash（肉馅派配土豆泥和欧芹酱），把炖煮很久的 Salt Beef 配芥末和腌黄瓜夹进贝果，或者卷上小葡萄干和肉桂做 Chelsea Buns。",
   "north-east-england": "英格兰东北部纽卡斯尔一带，餐桌上是用土豆、豌豆和面包做的实在饭食。把土豆、洋葱和切达奶酪层层码进平底锅，做 Pan Haggerty；烤 Stottie Cake（一种扁平紧实的白面包）；或者把黄色干豌豆瓣煮成稠厚的泥，做 Pease Pudding。",
   "southern-england": "英格兰南部和东南部，从肯特、苏塞克斯到牛津，以水果、奶油和丰盛的甜点闻名。把整个柠檬裹进牛油面皮，放在碗里隔水蒸一个 Sussex Pond Pudding；把草莓、蛋白霜和奶油拌在一起做 Eton Mess；或者用饼干底、焦糖、香蕉和奶油层层叠一个 Banoffee Pie。",
-  "east-anglia": "东安格利亚包括诺福克和萨福克，就地取材于海岸和田野，从大个的黄道蟹到简单的面团子都有。把 Dressed Crab 连同鸡蛋和欧芹装回蟹壳里端上桌；让酵母面团做的 Norfolk Dumplings 在微沸的水里煮熟；或者用 Golden Syrup、鸡蛋和奶油烤一个 Norfolk Treacle Tart。"
+  "east-anglia": "东安格利亚包括诺福克和萨福克，就地取材于海岸和田野，从大个的黄道蟹到简单的面团子都有。把 Dressed Crab 连同鸡蛋和欧芹装回蟹壳里端上桌；让酵母面团做的 Norfolk Dumplings 在微沸的水里煮熟；或者用 Golden Syrup、鸡蛋和奶油烤一个 Norfolk Treacle Tart。",
+  "mexican": "墨西哥菜以玉米、豆类和辣椒为基础，离不开玉米饼、莎莎酱和长时间炖煮的酱汁。做 Guacamole，把牛油果与洋葱、辣椒、香菜和青柠一起压碎；做 Chilaquiles verdes，把炸玉米饼脆片放进热的青酸浆莎莎酱里翻拌；做 Pastel de tres leches，用炼乳和奶油浸润海绵蛋糕。",
+  "mexico-city-central": "墨西哥城和中部周边的高地人爱吃街头小吃：塔可、带馅的厚玉米饼和市集摊位上的汤。做 Tacos al pastor，把猪肉用辣椒和 achiote 红木籽酱腌好，配菠萝上桌；做 Sopa de tortilla，把炸玉米饼条放进番茄辣椒汤里；做 Tlacoyos，在椭圆形的厚玉米饼里填入豆子。",
+  "yucatan": "尤卡坦半岛用 achiote 红木籽酱、苦橙和哈瓦那辣椒调味，这是玛雅人留下的传统。做 Cochinita pibil，把猪肉包在香蕉叶里放进烤箱焖烤；做 Sopa de lima，用鸡肉、青柠和炸玉米饼条煮汤；做 Papadzules，把玉米饼在南瓜籽酱里过一遍，再包入切碎的鸡蛋。",
+  "oaxaca": "瓦哈卡是莫莱酱之乡，那是用烤辣椒、坚果和香料做成的深色酱汁；这里也有大张的玉米饼。做 Mole negro oaxaqueño，把鸡肉放进用辣椒、种子和巧克力做的黑酱里炖煮；做 Tlayudas，在饼上铺煎过的豆泥、奶酪和肉；做 Nicuatole，用玉米粉和肉桂煮成果冻状的甜点。",
+  "northern-mexico": "墨西哥北部和下加利福尼亚半岛以牛肉、小麦饼和海鲜为特色。做 Carne asada，把薄牛排用青柠和大蒜腌好，放在烤架上烤；做 Machacado con huevo，把风干牛肉与番茄、辣椒和鸡蛋一起放进平底锅煎；做 Coyotas，在薄面饼里填入未精制红糖和肉桂。",
+  "puebla-tlaxcala": "普埃布拉和特拉斯卡拉是深色莫莱酱和酿波布拉诺辣椒的故乡。做 Mole poblano，把火鸡肉炖进用辣椒、坚果和巧克力做的深色酱里；做 Chiles en nogada，在辣椒里填入绞肉和水果，再淋上核桃酱；做 Tinga de pollo，把撕碎的鸡肉拌进奇波特雷辣椒番茄酱。",
+  "veracruz-gulf": "韦拉克鲁斯和墨西哥湾沿岸的菜用鱼和海鲜、番茄、橄榄和大蕉。做 Pescado a la veracruzana，把鱼片放进加了橄榄和刺山柑的番茄酱里煮熟；做 Arroz a la tumbada，煮一锅汁水丰富的番茄饭，配鱼、虾和贻贝；做 Plátanos fritos con crema，把大蕉放进平底锅煎，配酸奶油和奶酪。",
+  "jalisco-west": "哈利斯科和墨西哥西部以汤汁浓香的肉菜和瓜达拉哈拉的街头小吃闻名。做 Birria，把羊肉放进干辣椒和香料熬的汤里，送进烤箱焖烤；做 Torta ahogada，把夹了猪肉的面包卷浸进番茄辣椒酱里；做 Jericalla，把香草肉桂奶油羹隔水加热至熟。",
+  "michoacan": "米却肯的菜用玉米、豆类和猪肉，许多来自普雷佩查人的厨房。做 Carnitas，把猪肩肉放在猪油里，送进烤箱慢慢焖烤；做 Sopa tarasca，用豆子、番茄和辣椒煮汤，配炸玉米饼条；做 Uchepos，把新鲜玉米粒做成的塔马莱用玉米叶包好蒸熟。",
+  "chiapas-tabasco": "南部的恰帕斯和塔巴斯科用可可、玉米和猪肉做菜。做 Cochito horneado，把猪肉用辣椒和肉桂调成的香料酱腌好，放进烤箱焖烤；做 Sopa de pan，把面包、大蕉、鸡蛋和蔬菜层层叠好，再浇上藏红花汤；做 Tascalate，把烤玉米粉和可可调成冷饮。",
+  "bajio": "巴希奥是瓜纳华托、莱昂和塞拉亚一带的高地，以矿工恩奇拉达和香甜的牛奶焦糖闻名。做 Enchiladas mineras，把玉米饼放进辣椒酱里，填入奶酪和洋葱；做 Guacamayas，在面包卷里夹上酥脆猪皮和番茄莎莎酱；做 Cajeta，把山羊奶慢慢熬成焦糖。",
+  "guerrero-pacific": "格雷罗和阿卡普尔科一带的太平洋沿岸用烤鱼、玉米和南瓜籽做菜。做 Pozole verde，用南瓜籽汤煮鸡肉和猪肉，做成玉米汤；做 Pescado a la talla，把剖开的整鱼抹上红绿两种香料酱，放在烤架上烤；做 Chilate，把烤米和可可调成冷饮。"
 }
