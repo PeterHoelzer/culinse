@@ -892,7 +892,18 @@
         "london": "লন্ডন",
         "north-east-england": "উত্তর-পূর্ব ইংল্যান্ড",
         "southern-england": "দক্ষিণ ও দক্ষিণ-পূর্ব ইংল্যান্ড",
-        "east-anglia": "ইস্ট অ্যাংলিয়া"
+        "east-anglia": "ইস্ট অ্যাংলিয়া",
+        "mexico-city-central": "মেক্সিকো সিটি ও মধ্য মেক্সিকো",
+        "yucatan": "ইউকাতান",
+        "oaxaca": "ওয়াহাকা",
+        "northern-mexico": "উত্তর মেক্সিকো ও বাহা ক্যালিফোর্নিয়া",
+        "puebla-tlaxcala": "পুয়েবলা ও ত্লাক্সকালা",
+        "veracruz-gulf": "ভেরাক্রুজ ও উপসাগরীয় উপকূল",
+        "jalisco-west": "হালিস্কো ও পশ্চিম মেক্সিকো",
+        "michoacan": "মিচোয়াকান",
+        "chiapas-tabasco": "চিয়াপাস ও তাবাস্কো",
+        "bajio": "বাহিও",
+        "guerrero-pacific": "গেরেরো ও প্রশান্ত মহাসাগরীয় উপকূল"
       },
       "course": {
         "main": "মূল খাবার",

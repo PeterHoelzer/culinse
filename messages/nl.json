@@ -892,7 +892,18 @@
         "london": "Londen",
         "north-east-england": "Noordoost-Engeland",
         "southern-england": "Zuid- en Zuidoost-Engeland",
-        "east-anglia": "East Anglia"
+        "east-anglia": "East Anglia",
+        "mexico-city-central": "Mexico-Stad en Centraal-Mexico",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Noord-Mexico en Baja California",
+        "puebla-tlaxcala": "Puebla en Tlaxcala",
+        "veracruz-gulf": "Veracruz en de Golfkust",
+        "jalisco-west": "Jalisco en West-Mexico",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas en Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero en de Pacifische kust"
       },
       "course": {
         "main": "Hoofdgerecht",

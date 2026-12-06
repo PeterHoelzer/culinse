@@ -892,7 +892,18 @@
         "london": "ロンドン",
         "north-east-england": "イングランド北東部",
         "southern-england": "イングランド南部・南東部",
-        "east-anglia": "イースト・アングリア"
+        "east-anglia": "イースト・アングリア",
+        "mexico-city-central": "メキシコシティと中央部",
+        "yucatan": "ユカタン",
+        "oaxaca": "オアハカ",
+        "northern-mexico": "メキシコ北部とバハ・カリフォルニア",
+        "puebla-tlaxcala": "プエブラとトラスカラ",
+        "veracruz-gulf": "ベラクルスとメキシコ湾岸",
+        "jalisco-west": "ハリスコとメキシコ西部",
+        "michoacan": "ミチョアカン",
+        "chiapas-tabasco": "チアパスとタバスコ",
+        "bajio": "バヒオ",
+        "guerrero-pacific": "ゲレロと太平洋岸"
       },
       "course": {
         "main": "メイン",

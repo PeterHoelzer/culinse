@@ -892,7 +892,18 @@
         "london": "Luân Đôn",
         "north-east-england": "Đông Bắc nước Anh",
         "southern-england": "Nam và Đông Nam nước Anh",
-        "east-anglia": "East Anglia"
+        "east-anglia": "East Anglia",
+        "mexico-city-central": "Thành phố Mexico và miền Trung Mexico",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Miền Bắc Mexico và Baja California",
+        "puebla-tlaxcala": "Puebla và Tlaxcala",
+        "veracruz-gulf": "Veracruz và bờ Vịnh Mexico",
+        "jalisco-west": "Jalisco và miền Tây Mexico",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas và Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero và bờ Thái Bình Dương"
       },
       "course": {
         "main": "Món chính",

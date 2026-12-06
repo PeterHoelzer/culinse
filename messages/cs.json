@@ -892,7 +892,18 @@
         "london": "Londýn",
         "north-east-england": "Severovýchodní Anglie",
         "southern-england": "Jižní a jihovýchodní Anglie",
-        "east-anglia": "Východní Anglie"
+        "east-anglia": "Východní Anglie",
+        "mexico-city-central": "Mexiko City a střední Mexiko",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Severní Mexiko a Baja California",
+        "puebla-tlaxcala": "Puebla a Tlaxcala",
+        "veracruz-gulf": "Veracruz a pobřeží Mexického zálivu",
+        "jalisco-west": "Jalisco a západní Mexiko",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas a Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero a tichomořské pobřeží"
       },
       "course": {
         "main": "Hlavní chod",

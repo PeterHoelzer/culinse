@@ -892,7 +892,18 @@
         "london": "Londra",
         "north-east-england": "Kuzeydoğu İngiltere",
         "southern-england": "Güney ve Güneydoğu İngiltere",
-        "east-anglia": "Doğu Anglia"
+        "east-anglia": "Doğu Anglia",
+        "mexico-city-central": "Meksiko ve Orta Meksika",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Kuzey Meksika ve Baja California",
+        "puebla-tlaxcala": "Puebla ve Tlaxcala",
+        "veracruz-gulf": "Veracruz ve Körfez Kıyısı",
+        "jalisco-west": "Jalisco ve Batı Meksika",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas ve Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero ve Pasifik Kıyısı"
       },
       "course": {
         "main": "Ana yemek",

@@ -892,7 +892,18 @@
         "london": "伦敦",
         "north-east-england": "英格兰东北部",
         "southern-england": "英格兰南部和东南部",
-        "east-anglia": "东安格利亚"
+        "east-anglia": "东安格利亚",
+        "mexico-city-central": "墨西哥城和中部",
+        "yucatan": "尤卡坦",
+        "oaxaca": "瓦哈卡",
+        "northern-mexico": "墨西哥北部和下加利福尼亚",
+        "puebla-tlaxcala": "普埃布拉和特拉斯卡拉",
+        "veracruz-gulf": "韦拉克鲁斯和墨西哥湾沿岸",
+        "jalisco-west": "哈利斯科和墨西哥西部",
+        "michoacan": "米却肯",
+        "chiapas-tabasco": "恰帕斯和塔巴斯科",
+        "bajio": "巴希奥",
+        "guerrero-pacific": "格雷罗和太平洋沿岸"
       },
       "course": {
         "main": "主菜",

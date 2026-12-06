@@ -892,7 +892,18 @@
         "london": "London",
         "north-east-england": "Inggris Timur Laut",
         "southern-england": "Inggris Selatan dan Tenggara",
-        "east-anglia": "East Anglia"
+        "east-anglia": "East Anglia",
+        "mexico-city-central": "Kota Meksiko dan Meksiko Tengah",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Meksiko Utara dan Baja California",
+        "puebla-tlaxcala": "Puebla dan Tlaxcala",
+        "veracruz-gulf": "Veracruz dan Pesisir Teluk",
+        "jalisco-west": "Jalisco dan Meksiko Barat",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas dan Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero dan Pesisir Pasifik"
       },
       "course": {
         "main": "Hidangan utama",

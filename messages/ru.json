@@ -892,7 +892,18 @@
         "london": "Лондон",
         "north-east-england": "Северо-Восточная Англия",
         "southern-england": "Южная и Юго-Восточная Англия",
-        "east-anglia": "Восточная Англия"
+        "east-anglia": "Восточная Англия",
+        "mexico-city-central": "Мехико и Центральная Мексика",
+        "yucatan": "Юкатан",
+        "oaxaca": "Оахака",
+        "northern-mexico": "Северная Мексика и Нижняя Калифорния",
+        "puebla-tlaxcala": "Пуэбла и Тласкала",
+        "veracruz-gulf": "Веракрус и побережье залива",
+        "jalisco-west": "Халиско и Западная Мексика",
+        "michoacan": "Мичоакан",
+        "chiapas-tabasco": "Чьяпас и Табаско",
+        "bajio": "Бахио",
+        "guerrero-pacific": "Герреро и тихоокеанское побережье"
       },
       "course": {
         "main": "Основное блюдо",

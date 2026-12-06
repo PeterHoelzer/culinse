@@ -892,7 +892,18 @@
         "london": "London",
         "north-east-england": "Nordostengland",
         "southern-england": "Süd- und Südostengland",
-        "east-anglia": "East Anglia"
+        "east-anglia": "East Anglia",
+        "mexico-city-central": "Mexiko-Stadt und Zentralmexiko",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Nordmexiko und Baja California",
+        "puebla-tlaxcala": "Puebla und Tlaxcala",
+        "veracruz-gulf": "Veracruz und Golfküste",
+        "jalisco-west": "Jalisco und Westmexiko",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas und Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero und Pazifikküste"
       },
       "course": {
         "main": "Hauptgericht",

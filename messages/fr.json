@@ -892,7 +892,18 @@
         "london": "Londres",
         "north-east-england": "Nord-Est de l'Angleterre",
         "southern-england": "Sud et Sud-Est de l'Angleterre",
-        "east-anglia": "Est-Anglie"
+        "east-anglia": "Est-Anglie",
+        "mexico-city-central": "Mexico et centre du Mexique",
+        "yucatan": "Yucatán",
+        "oaxaca": "Oaxaca",
+        "northern-mexico": "Nord du Mexique et Basse-Californie",
+        "puebla-tlaxcala": "Puebla et Tlaxcala",
+        "veracruz-gulf": "Veracruz et côte du Golfe",
+        "jalisco-west": "Jalisco et ouest du Mexique",
+        "michoacan": "Michoacán",
+        "chiapas-tabasco": "Chiapas et Tabasco",
+        "bajio": "Bajío",
+        "guerrero-pacific": "Guerrero et côte Pacifique"
       },
       "course": {
         "main": "Plat principal",
