@@ -741,7 +741,8 @@
         "austrian": "奥地利菜",
         "polish": "波兰菜",
         "american": "美国菜",
-        "british": "英国菜"
+        "british": "英国菜",
+        "indonesian": "印尼菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -903,7 +904,17 @@
         "michoacan": "米却肯",
         "chiapas-tabasco": "恰帕斯和塔巴斯科",
         "bajio": "巴希奥",
-        "guerrero-pacific": "格雷罗和太平洋沿岸"
+        "guerrero-pacific": "格雷罗和太平洋沿岸",
+        "jakarta-west-java": "雅加达和西爪哇",
+        "central-java-yogyakarta": "中爪哇和日惹",
+        "east-java-madura": "东爪哇和马都拉",
+        "aceh-north-south-sumatra": "亚齐、北苏门答腊和南苏门答腊",
+        "west-sumatra": "西苏门答腊",
+        "sulawesi": "苏拉威西",
+        "bali": "巴厘岛",
+        "kalimantan": "加里曼丹",
+        "nusa-tenggara": "努沙登加拉",
+        "maluku-papua": "马鲁古和巴布亚"
       },
       "course": {
         "main": "主菜",
@@ -976,7 +987,8 @@
           "austrian": "奥地利食谱",
           "polish": "波兰食谱",
           "american": "美国食谱",
-          "british": "英国食谱"
+          "british": "英国食谱",
+          "indonesian": "印尼食谱"
         },
         "course": {
           "main": "主菜食谱",

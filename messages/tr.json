@@ -741,7 +741,8 @@
         "austrian": "Avusturya",
         "polish": "Polonya",
         "american": "Amerikan",
-        "british": "Britanya"
+        "british": "Britanya",
+        "indonesian": "Endonezya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas ve Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero ve Pasifik Kıyısı"
+        "guerrero-pacific": "Guerrero ve Pasifik Kıyısı",
+        "jakarta-west-java": "Cakarta ve Batı Cava",
+        "central-java-yogyakarta": "Orta Cava ve Yogyakarta",
+        "east-java-madura": "Doğu Cava ve Madura",
+        "aceh-north-south-sumatra": "Açe, Kuzey ve Güney Sumatra",
+        "west-sumatra": "Batı Sumatra",
+        "sulawesi": "Sulawesi",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Maluku ve Papua"
       },
       "course": {
         "main": "Ana yemek",
@@ -976,7 +987,8 @@
           "austrian": "Avusturya tarifleri",
           "polish": "Polonya tarifleri",
           "american": "Amerikan tarifleri",
-          "british": "Britanya tarifleri"
+          "british": "Britanya tarifleri",
+          "indonesian": "Endonezya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

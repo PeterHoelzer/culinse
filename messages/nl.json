@@ -741,7 +741,8 @@
         "austrian": "Oostenrijks",
         "polish": "Pools",
         "american": "Amerikaans",
-        "british": "Brits"
+        "british": "Brits",
+        "indonesian": "Indonesisch"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas en Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero en de Pacifische kust"
+        "guerrero-pacific": "Guerrero en de Pacifische kust",
+        "jakarta-west-java": "Jakarta en West-Java",
+        "central-java-yogyakarta": "Midden-Java en Yogyakarta",
+        "east-java-madura": "Oost-Java en Madura",
+        "aceh-north-south-sumatra": "Atjeh, Noord- en Zuid-Sumatra",
+        "west-sumatra": "West-Sumatra",
+        "sulawesi": "Sulawesi",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Molukken en Papoea"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -976,7 +987,8 @@
           "austrian": "Oostenrijkse recepten",
           "polish": "Poolse recepten",
           "american": "Amerikaanse recepten",
-          "british": "Britse recepten"
+          "british": "Britse recepten",
+          "indonesian": "Indonesische recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

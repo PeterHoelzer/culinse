@@ -741,7 +741,8 @@
         "austrian": "Austriaca",
         "polish": "Polacca",
         "american": "Americana",
-        "british": "Britannica"
+        "british": "Britannica",
+        "indonesian": "Indonesiana"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas e Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero e costa del Pacifico"
+        "guerrero-pacific": "Guerrero e costa del Pacifico",
+        "jakarta-west-java": "Giacarta e Giava Occidentale",
+        "central-java-yogyakarta": "Giava Centrale e Yogyakarta",
+        "east-java-madura": "Giava Orientale e Madura",
+        "aceh-north-south-sumatra": "Aceh, Sumatra Settentrionale e Meridionale",
+        "west-sumatra": "Sumatra Occidentale",
+        "sulawesi": "Sulawesi",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Molucche e Papua"
       },
       "course": {
         "main": "Piatto principale",
@@ -976,7 +987,8 @@
           "austrian": "Ricette austriache",
           "polish": "Ricette polacche",
           "american": "Ricette americane",
-          "british": "Ricette britanniche"
+          "british": "Ricette britanniche",
+          "indonesian": "Ricette indonesiane"
         },
         "course": {
           "main": "Piatti principali",

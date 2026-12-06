@@ -741,7 +741,8 @@
         "austrian": "Áo",
         "polish": "Ba Lan",
         "american": "Mỹ",
-        "british": "Anh"
+        "british": "Anh",
+        "indonesian": "Indonesia"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas và Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero và bờ Thái Bình Dương"
+        "guerrero-pacific": "Guerrero và bờ Thái Bình Dương",
+        "jakarta-west-java": "Jakarta và Tây Java",
+        "central-java-yogyakarta": "Trung Java và Yogyakarta",
+        "east-java-madura": "Đông Java và Madura",
+        "aceh-north-south-sumatra": "Aceh, Bắc và Nam Sumatra",
+        "west-sumatra": "Tây Sumatra",
+        "sulawesi": "Sulawesi",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Maluku và Papua"
       },
       "course": {
         "main": "Món chính",
@@ -976,7 +987,8 @@
           "austrian": "Công thức món Áo",
           "polish": "Công thức món Ba Lan",
           "american": "Công thức món Mỹ",
-          "british": "Công thức món Anh"
+          "british": "Công thức món Anh",
+          "indonesian": "Công thức món Indonesia"
         },
         "course": {
           "main": "Món chính",

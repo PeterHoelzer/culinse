@@ -741,7 +741,8 @@
         "austrian": "Austriacka",
         "polish": "Polska",
         "american": "Amerykańska",
-        "british": "Brytyjska"
+        "british": "Brytyjska",
+        "indonesian": "Indonezyjska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas i Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero i wybrzeże Pacyfiku"
+        "guerrero-pacific": "Guerrero i wybrzeże Pacyfiku",
+        "jakarta-west-java": "Dżakarta i Jawa Zachodnia",
+        "central-java-yogyakarta": "Jawa Środkowa i Yogyakarta",
+        "east-java-madura": "Jawa Wschodnia i Madura",
+        "aceh-north-south-sumatra": "Aceh, Sumatra Północna i Południowa",
+        "west-sumatra": "Sumatra Zachodnia",
+        "sulawesi": "Celebes",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Moluki i Papua"
       },
       "course": {
         "main": "Danie główne",
@@ -976,7 +987,8 @@
           "austrian": "Kuchnia austriacka",
           "polish": "Kuchnia polska",
           "american": "Kuchnia amerykańska",
-          "british": "Kuchnia brytyjska"
+          "british": "Kuchnia brytyjska",
+          "indonesian": "Kuchnia indonezyjska"
         },
         "course": {
           "main": "Dania główne",

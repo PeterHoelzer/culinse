@@ -741,7 +741,8 @@
         "austrian": "オーストリア料理",
         "polish": "ポーランド料理",
         "american": "アメリカ料理",
-        "british": "イギリス料理"
+        "british": "イギリス料理",
+        "indonesian": "インドネシア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -903,7 +904,17 @@
         "michoacan": "ミチョアカン",
         "chiapas-tabasco": "チアパスとタバスコ",
         "bajio": "バヒオ",
-        "guerrero-pacific": "ゲレロと太平洋岸"
+        "guerrero-pacific": "ゲレロと太平洋岸",
+        "jakarta-west-java": "ジャカルタ・西ジャワ",
+        "central-java-yogyakarta": "中部ジャワ・ジョグジャカルタ",
+        "east-java-madura": "東ジャワ・マドゥラ",
+        "aceh-north-south-sumatra": "アチェ・北スマトラ・南スマトラ",
+        "west-sumatra": "西スマトラ",
+        "sulawesi": "スラウェシ",
+        "bali": "バリ島",
+        "kalimantan": "カリマンタン",
+        "nusa-tenggara": "ヌサ・トゥンガラ",
+        "maluku-papua": "マルク・パプア"
       },
       "course": {
         "main": "メイン",
@@ -976,7 +987,8 @@
           "austrian": "オーストリア料理レシピ",
           "polish": "ポーランド料理レシピ",
           "american": "アメリカ料理レシピ",
-          "british": "イギリス料理レシピ"
+          "british": "イギリス料理レシピ",
+          "indonesian": "インドネシア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

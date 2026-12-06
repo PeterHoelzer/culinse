@@ -741,7 +741,8 @@
         "austrian": "Austriaca",
         "polish": "Polaca",
         "american": "Estadounidense",
-        "british": "Británica"
+        "british": "Británica",
+        "indonesian": "Indonesia"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas y Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero y costa del Pacífico"
+        "guerrero-pacific": "Guerrero y costa del Pacífico",
+        "jakarta-west-java": "Yakarta y Java Occidental",
+        "central-java-yogyakarta": "Java Central y Yogyakarta",
+        "east-java-madura": "Java Oriental y Madura",
+        "aceh-north-south-sumatra": "Aceh, Sumatra Septentrional y Meridional",
+        "west-sumatra": "Sumatra Occidental",
+        "sulawesi": "Célebes",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Molucas y Papúa"
       },
       "course": {
         "main": "Plato principal",
@@ -976,7 +987,8 @@
           "austrian": "Recetas austriacas",
           "polish": "Recetas polacas",
           "american": "Recetas estadounidenses",
-          "british": "Recetas británicas"
+          "british": "Recetas británicas",
+          "indonesian": "Recetas indonesias"
         },
         "course": {
           "main": "Platos principales",

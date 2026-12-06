@@ -741,7 +741,8 @@
         "austrian": "অস্ট্রীয়",
         "polish": "পোলিশ",
         "american": "আমেরিকান",
-        "british": "ব্রিটিশ"
+        "british": "ব্রিটিশ",
+        "indonesian": "ইন্দোনেশীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -903,7 +904,17 @@
         "michoacan": "মিচোয়াকান",
         "chiapas-tabasco": "চিয়াপাস ও তাবাস্কো",
         "bajio": "বাহিও",
-        "guerrero-pacific": "গেরেরো ও প্রশান্ত মহাসাগরীয় উপকূল"
+        "guerrero-pacific": "গেরেরো ও প্রশান্ত মহাসাগরীয় উপকূল",
+        "jakarta-west-java": "জাকার্তা ও পশ্চিম জাভা",
+        "central-java-yogyakarta": "মধ্য জাভা ও যোগজাকার্তা",
+        "east-java-madura": "পূর্ব জাভা ও মাদুরা",
+        "aceh-north-south-sumatra": "আচেহ, উত্তর ও দক্ষিণ সুমাত্রা",
+        "west-sumatra": "পশ্চিম সুমাত্রা",
+        "sulawesi": "সুলাওয়েসি",
+        "bali": "বালি",
+        "kalimantan": "কালিমান্তান",
+        "nusa-tenggara": "নুসা তেঙ্গারা",
+        "maluku-papua": "মালুকু ও পাপুয়া"
       },
       "course": {
         "main": "মূল খাবার",
@@ -976,7 +987,8 @@
           "austrian": "অস্ট্রীয় রেসিপি",
           "polish": "পোলিশ রেসিপি",
           "american": "আমেরিকান রেসিপি",
-          "british": "ব্রিটিশ রেসিপি"
+          "british": "ব্রিটিশ রেসিপি",
+          "indonesian": "ইন্দোনেশীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

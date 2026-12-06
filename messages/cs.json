@@ -741,7 +741,8 @@
         "austrian": "Rakouská",
         "polish": "Polská",
         "american": "Americká",
-        "british": "Britská"
+        "british": "Britská",
+        "indonesian": "Indonéská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -903,7 +904,17 @@
         "michoacan": "Michoacán",
         "chiapas-tabasco": "Chiapas a Tabasco",
         "bajio": "Bajío",
-        "guerrero-pacific": "Guerrero a tichomořské pobřeží"
+        "guerrero-pacific": "Guerrero a tichomořské pobřeží",
+        "jakarta-west-java": "Jakarta a Západní Jáva",
+        "central-java-yogyakarta": "Střední Jáva a Yogyakarta",
+        "east-java-madura": "Východní Jáva a Madura",
+        "aceh-north-south-sumatra": "Aceh, Severní a Jižní Sumatra",
+        "west-sumatra": "Západní Sumatra",
+        "sulawesi": "Sulawesi",
+        "bali": "Bali",
+        "kalimantan": "Kalimantan",
+        "nusa-tenggara": "Nusa Tenggara",
+        "maluku-papua": "Moluky a Papua"
       },
       "course": {
         "main": "Hlavní chod",
@@ -976,7 +987,8 @@
           "austrian": "Rakouská kuchyně",
           "polish": "Polská kuchyně",
           "american": "Americká kuchyně",
-          "british": "Britská kuchyně"
+          "british": "Britská kuchyně",
+          "indonesian": "Indonéská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",
