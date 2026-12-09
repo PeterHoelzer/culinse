@@ -742,7 +742,8 @@
         "polish": "Polandia",
         "american": "Amerika",
         "british": "Inggris",
-        "indonesian": "Indonesia"
+        "indonesian": "Indonesia",
+        "filipino": "Filipina"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Maluku dan Papua"
+        "maluku-papua": "Maluku dan Papua",
+        "manila-southern-tagalog": "Manila dan Tagalog Selatan",
+        "central-eastern-visayas": "Visayas Tengah dan Timur",
+        "pampanga-central-luzon": "Pampanga, Bulacan, dan Luzon Tengah",
+        "mindanao-sulu": "Mindanao dan Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Cordillera, dan Lembah Cagayan",
+        "bicol": "Bicol",
+        "western-visayas": "Visayas Barat"
       },
       "course": {
         "main": "Hidangan utama",
@@ -988,7 +996,8 @@
           "polish": "Resep masakan Polandia",
           "american": "Resep masakan Amerika",
           "british": "Resep masakan Inggris",
-          "indonesian": "Resep masakan Indonesia"
+          "indonesian": "Resep masakan Indonesia",
+          "filipino": "Resep masakan Filipina"
         },
         "course": {
           "main": "Hidangan utama",

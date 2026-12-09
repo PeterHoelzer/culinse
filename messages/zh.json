@@ -742,7 +742,8 @@
         "polish": "波兰菜",
         "american": "美国菜",
         "british": "英国菜",
-        "indonesian": "印尼菜"
+        "indonesian": "印尼菜",
+        "filipino": "菲律宾菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -914,7 +915,14 @@
         "bali": "巴厘岛",
         "kalimantan": "加里曼丹",
         "nusa-tenggara": "努沙登加拉",
-        "maluku-papua": "马鲁古和巴布亚"
+        "maluku-papua": "马鲁古和巴布亚",
+        "manila-southern-tagalog": "马尼拉和南他加禄",
+        "central-eastern-visayas": "中米沙鄢和东米沙鄢",
+        "pampanga-central-luzon": "邦板牙、布拉干和中吕宋",
+        "mindanao-sulu": "棉兰老和苏禄",
+        "ilocos-cordillera-cagayan": "伊罗戈、科迪勒拉和卡加延河谷",
+        "bicol": "比科尔",
+        "western-visayas": "西米沙鄢"
       },
       "course": {
         "main": "主菜",
@@ -988,7 +996,8 @@
           "polish": "波兰食谱",
           "american": "美国食谱",
           "british": "英国食谱",
-          "indonesian": "印尼食谱"
+          "indonesian": "印尼食谱",
+          "filipino": "菲律宾食谱"
         },
         "course": {
           "main": "主菜食谱",

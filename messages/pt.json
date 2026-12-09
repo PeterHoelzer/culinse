@@ -742,7 +742,8 @@
         "polish": "Polaca",
         "american": "Americana",
         "british": "Britânica",
-        "indonesian": "Indonésia"
+        "indonesian": "Indonésia",
+        "filipino": "Filipina"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Molucas e Papua"
+        "maluku-papua": "Molucas e Papua",
+        "manila-southern-tagalog": "Manila e Tagalog do Sul",
+        "central-eastern-visayas": "Visayas Centrais e Orientais",
+        "pampanga-central-luzon": "Pampanga, Bulacan e Luzon Central",
+        "mindanao-sulu": "Mindanau e Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Cordillera e Vale de Cagayan",
+        "bicol": "Bicol",
+        "western-visayas": "Visayas Ocidentais"
       },
       "course": {
         "main": "Prato principal",
@@ -988,7 +996,8 @@
           "polish": "Receitas polacas",
           "american": "Receitas americanas",
           "british": "Receitas britânicas",
-          "indonesian": "Receitas indonésias"
+          "indonesian": "Receitas indonésias",
+          "filipino": "Receitas filipinas"
         },
         "course": {
           "main": "Pratos principais",

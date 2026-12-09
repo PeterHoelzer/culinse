@@ -742,7 +742,8 @@
         "polish": "Polska",
         "american": "Amerykańska",
         "british": "Brytyjska",
-        "indonesian": "Indonezyjska"
+        "indonesian": "Indonezyjska",
+        "filipino": "Filipińska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Moluki i Papua"
+        "maluku-papua": "Moluki i Papua",
+        "manila-southern-tagalog": "Manila i Południowy Tagalog",
+        "central-eastern-visayas": "Środkowe i Wschodnie Visayas",
+        "pampanga-central-luzon": "Pampanga, Bulacan i Środkowy Luzon",
+        "mindanao-sulu": "Mindanao i Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Kordyliera i Dolina Cagayan",
+        "bicol": "Bicol",
+        "western-visayas": "Zachodnie Visayas"
       },
       "course": {
         "main": "Danie główne",
@@ -988,7 +996,8 @@
           "polish": "Kuchnia polska",
           "american": "Kuchnia amerykańska",
           "british": "Kuchnia brytyjska",
-          "indonesian": "Kuchnia indonezyjska"
+          "indonesian": "Kuchnia indonezyjska",
+          "filipino": "Kuchnia filipińska"
         },
         "course": {
           "main": "Dania główne",

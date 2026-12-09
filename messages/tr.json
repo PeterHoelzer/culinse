@@ -742,7 +742,8 @@
         "polish": "Polonya",
         "american": "Amerikan",
         "british": "Britanya",
-        "indonesian": "Endonezya"
+        "indonesian": "Endonezya",
+        "filipino": "Filipin"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Maluku ve Papua"
+        "maluku-papua": "Maluku ve Papua",
+        "manila-southern-tagalog": "Manila ve Güney Tagalog",
+        "central-eastern-visayas": "Orta ve Doğu Visayas",
+        "pampanga-central-luzon": "Pampanga, Bulacan ve Orta Luzon",
+        "mindanao-sulu": "Mindanao ve Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Cordillera ve Cagayan Vadisi",
+        "bicol": "Bicol",
+        "western-visayas": "Batı Visayas"
       },
       "course": {
         "main": "Ana yemek",
@@ -988,7 +996,8 @@
           "polish": "Polonya tarifleri",
           "american": "Amerikan tarifleri",
           "british": "Britanya tarifleri",
-          "indonesian": "Endonezya tarifleri"
+          "indonesian": "Endonezya tarifleri",
+          "filipino": "Filipin tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

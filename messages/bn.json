@@ -742,7 +742,8 @@
         "polish": "পোলিশ",
         "american": "আমেরিকান",
         "british": "ব্রিটিশ",
-        "indonesian": "ইন্দোনেশীয়"
+        "indonesian": "ইন্দোনেশীয়",
+        "filipino": "ফিলিপিনো"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -914,7 +915,14 @@
         "bali": "বালি",
         "kalimantan": "কালিমান্তান",
         "nusa-tenggara": "নুসা তেঙ্গারা",
-        "maluku-papua": "মালুকু ও পাপুয়া"
+        "maluku-papua": "মালুকু ও পাপুয়া",
+        "manila-southern-tagalog": "ম্যানিলা ও দক্ষিণ তাগালগ",
+        "central-eastern-visayas": "মধ্য ও পূর্ব ভিসায়াস",
+        "pampanga-central-luzon": "পাম্পাঙ্গা, বুলাকান ও মধ্য লুজন",
+        "mindanao-sulu": "মিন্দানাও ও সুলু",
+        "ilocos-cordillera-cagayan": "ইলোকোস, কর্ডিলেরা ও কাগায়ান উপত্যকা",
+        "bicol": "বিকোল",
+        "western-visayas": "পশ্চিম ভিসায়াস"
       },
       "course": {
         "main": "মূল খাবার",
@@ -988,7 +996,8 @@
           "polish": "পোলিশ রেসিপি",
           "american": "আমেরিকান রেসিপি",
           "british": "ব্রিটিশ রেসিপি",
-          "indonesian": "ইন্দোনেশীয় রেসিপি"
+          "indonesian": "ইন্দোনেশীয় রেসিপি",
+          "filipino": "ফিলিপিনো রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

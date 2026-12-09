@@ -742,7 +742,8 @@
         "polish": "Pools",
         "american": "Amerikaans",
         "british": "Brits",
-        "indonesian": "Indonesisch"
+        "indonesian": "Indonesisch",
+        "filipino": "Filipijns"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Molukken en Papoea"
+        "maluku-papua": "Molukken en Papoea",
+        "manila-southern-tagalog": "Manilla en Zuid-Tagalog",
+        "central-eastern-visayas": "Centraal- en Oost-Visayas",
+        "pampanga-central-luzon": "Pampanga, Bulacan en Centraal-Luzon",
+        "mindanao-sulu": "Mindanao en Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Cordillera en Cagayanvallei",
+        "bicol": "Bicol",
+        "western-visayas": "West-Visayas"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -988,7 +996,8 @@
           "polish": "Poolse recepten",
           "american": "Amerikaanse recepten",
           "british": "Britse recepten",
-          "indonesian": "Indonesische recepten"
+          "indonesian": "Indonesische recepten",
+          "filipino": "Filipijnse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

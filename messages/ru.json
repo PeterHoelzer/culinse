@@ -742,7 +742,8 @@
         "polish": "Польская",
         "american": "Американская",
         "british": "Британская",
-        "indonesian": "Индонезийская"
+        "indonesian": "Индонезийская",
+        "filipino": "Филиппинская"
       },
       "region": {
         "macedonia": "Македония",
@@ -914,7 +915,14 @@
         "bali": "Бали",
         "kalimantan": "Калимантан",
         "nusa-tenggara": "Нуса-Тенгара",
-        "maluku-papua": "Молуккские острова и Папуа"
+        "maluku-papua": "Молуккские острова и Папуа",
+        "manila-southern-tagalog": "Манила и Южный Тагалог",
+        "central-eastern-visayas": "Центральные и Восточные Висайи",
+        "pampanga-central-luzon": "Пампанга, Булакан и Центральный Лусон",
+        "mindanao-sulu": "Минданао и Сулу",
+        "ilocos-cordillera-cagayan": "Илокос, Кордильера и долина Кагаян",
+        "bicol": "Бикол",
+        "western-visayas": "Западные Висайи"
       },
       "course": {
         "main": "Основное блюдо",
@@ -988,7 +996,8 @@
           "polish": "Польские рецепты",
           "american": "Американские рецепты",
           "british": "Британские рецепты",
-          "indonesian": "Индонезийские рецепты"
+          "indonesian": "Индонезийские рецепты",
+          "filipino": "Филиппинские рецепты"
         },
         "course": {
           "main": "Основные блюда",

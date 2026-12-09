@@ -742,7 +742,8 @@
         "polish": "Polská",
         "american": "Americká",
         "british": "Britská",
-        "indonesian": "Indonéská"
+        "indonesian": "Indonéská",
+        "filipino": "Filipínská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Moluky a Papua"
+        "maluku-papua": "Moluky a Papua",
+        "manila-southern-tagalog": "Manila a Jižní Tagalog",
+        "central-eastern-visayas": "Střední a Východní Visayas",
+        "pampanga-central-luzon": "Pampanga, Bulacan a Střední Luzon",
+        "mindanao-sulu": "Mindanao a Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Kordillera a údolí Cagayan",
+        "bicol": "Bicol",
+        "western-visayas": "Západní Visayas"
       },
       "course": {
         "main": "Hlavní chod",
@@ -988,7 +996,8 @@
           "polish": "Polská kuchyně",
           "american": "Americká kuchyně",
           "british": "Britská kuchyně",
-          "indonesian": "Indonéská kuchyně"
+          "indonesian": "Indonéská kuchyně",
+          "filipino": "Filipínská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

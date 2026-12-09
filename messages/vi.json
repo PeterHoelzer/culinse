@@ -742,7 +742,8 @@
         "polish": "Ba Lan",
         "american": "Mỹ",
         "british": "Anh",
-        "indonesian": "Indonesia"
+        "indonesian": "Indonesia",
+        "filipino": "Philippines"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -914,7 +915,14 @@
         "bali": "Bali",
         "kalimantan": "Kalimantan",
         "nusa-tenggara": "Nusa Tenggara",
-        "maluku-papua": "Maluku và Papua"
+        "maluku-papua": "Maluku và Papua",
+        "manila-southern-tagalog": "Manila và Nam Tagalog",
+        "central-eastern-visayas": "Trung và Đông Visayas",
+        "pampanga-central-luzon": "Pampanga, Bulacan và Trung Luzon",
+        "mindanao-sulu": "Mindanao và Sulu",
+        "ilocos-cordillera-cagayan": "Ilocos, Cordillera và Thung lũng Cagayan",
+        "bicol": "Bicol",
+        "western-visayas": "Tây Visayas"
       },
       "course": {
         "main": "Món chính",
@@ -988,7 +996,8 @@
           "polish": "Công thức món Ba Lan",
           "american": "Công thức món Mỹ",
           "british": "Công thức món Anh",
-          "indonesian": "Công thức món Indonesia"
+          "indonesian": "Công thức món Indonesia",
+          "filipino": "Công thức món Philippines"
         },
         "course": {
           "main": "Món chính",
