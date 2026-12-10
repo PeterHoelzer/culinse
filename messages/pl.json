@@ -744,7 +744,8 @@
         "british": "Brytyjska",
         "indonesian": "Indonezyjska",
         "filipino": "Filipińska",
-        "thai": "Tajska"
+        "thai": "Tajska",
+        "malaysian-singaporean": "Malezja i Singapur"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Tajlandia Środkowa i Bangkok",
         "isan": "Isan",
         "northern-thailand": "Tajlandia Północna",
-        "southern-thailand": "Tajlandia Południowa"
+        "southern-thailand": "Tajlandia Południowa",
+        "malay": "Kuchnia malajska",
+        "malaysian-chinese": "Kuchnia chińska",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Borneo (Sarawak i Sabah)",
+        "malaysian-indian": "Kuchnia indyjska",
+        "eurasian": "Kuchnia eurazjatycka (Kristang)"
       },
       "course": {
         "main": "Danie główne",
@@ -1003,7 +1010,8 @@
           "british": "Kuchnia brytyjska",
           "indonesian": "Kuchnia indonezyjska",
           "filipino": "Kuchnia filipińska",
-          "thai": "Kuchnia tajska"
+          "thai": "Kuchnia tajska",
+          "malaysian-singaporean": "Kuchnia Malezji i Singapuru"
         },
         "course": {
           "main": "Dania główne",

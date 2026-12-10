@@ -744,7 +744,8 @@
         "british": "Anh",
         "indonesian": "Indonesia",
         "filipino": "Philippines",
-        "thai": "Thái Lan"
+        "thai": "Thái Lan",
+        "malaysian-singaporean": "Malaysia và Singapore"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Miền Trung Thái Lan và Bangkok",
         "isan": "Isan",
         "northern-thailand": "Miền Bắc Thái Lan",
-        "southern-thailand": "Miền Nam Thái Lan"
+        "southern-thailand": "Miền Nam Thái Lan",
+        "malay": "Ẩm thực Mã Lai",
+        "malaysian-chinese": "Ẩm thực người Hoa",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Borneo (Sarawak và Sabah)",
+        "malaysian-indian": "Ẩm thực Ấn Độ",
+        "eurasian": "Ẩm thực Á-Âu (Kristang)"
       },
       "course": {
         "main": "Món chính",
@@ -1003,7 +1010,8 @@
           "british": "Công thức món Anh",
           "indonesian": "Công thức món Indonesia",
           "filipino": "Công thức món Philippines",
-          "thai": "Công thức món Thái"
+          "thai": "Công thức món Thái",
+          "malaysian-singaporean": "Công thức món Malaysia và Singapore"
         },
         "course": {
           "main": "Món chính",

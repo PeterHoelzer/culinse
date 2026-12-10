@@ -744,7 +744,8 @@
         "british": "Brits",
         "indonesian": "Indonesisch",
         "filipino": "Filipijns",
-        "thai": "Thais"
+        "thai": "Thais",
+        "malaysian-singaporean": "Maleisië en Singapore"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Centraal-Thailand en Bangkok",
         "isan": "Isaan",
         "northern-thailand": "Noord-Thailand",
-        "southern-thailand": "Zuid-Thailand"
+        "southern-thailand": "Zuid-Thailand",
+        "malay": "Maleise keuken",
+        "malaysian-chinese": "Chinese keuken",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Borneo (Sarawak en Sabah)",
+        "malaysian-indian": "Indiase keuken",
+        "eurasian": "Euraziatische keuken (Kristang)"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1003,7 +1010,8 @@
           "british": "Britse recepten",
           "indonesian": "Indonesische recepten",
           "filipino": "Filipijnse recepten",
-          "thai": "Thaise recepten"
+          "thai": "Thaise recepten",
+          "malaysian-singaporean": "Recepten uit Maleisië en Singapore"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -744,7 +744,8 @@
         "british": "イギリス料理",
         "indonesian": "インドネシア料理",
         "filipino": "フィリピン料理",
-        "thai": "タイ料理"
+        "thai": "タイ料理",
+        "malaysian-singaporean": "マレーシア・シンガポール"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "タイ中部・バンコク",
         "isan": "イサーン",
         "northern-thailand": "タイ北部",
-        "southern-thailand": "タイ南部"
+        "southern-thailand": "タイ南部",
+        "malay": "マレー料理",
+        "malaysian-chinese": "中華系料理",
+        "peranakan": "プラナカン（ニョニャ）料理",
+        "malaysian-borneo": "ボルネオ（サラワク・サバ）",
+        "malaysian-indian": "インド系料理",
+        "eurasian": "ユーラシアン料理（クリスタン）"
       },
       "course": {
         "main": "メイン",
@@ -1003,7 +1010,8 @@
           "british": "イギリス料理レシピ",
           "indonesian": "インドネシア料理レシピ",
           "filipino": "フィリピン料理レシピ",
-          "thai": "タイ料理レシピ"
+          "thai": "タイ料理レシピ",
+          "malaysian-singaporean": "マレーシア・シンガポール料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

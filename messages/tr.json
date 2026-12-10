@@ -744,7 +744,8 @@
         "british": "Britanya",
         "indonesian": "Endonezya",
         "filipino": "Filipin",
-        "thai": "Tayland"
+        "thai": "Tayland",
+        "malaysian-singaporean": "Malezya ve Singapur"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Orta Tayland ve Bangkok",
         "isan": "Isan",
         "northern-thailand": "Kuzey Tayland",
-        "southern-thailand": "Güney Tayland"
+        "southern-thailand": "Güney Tayland",
+        "malay": "Malay mutfağı",
+        "malaysian-chinese": "Çin mutfağı",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Borneo (Sarawak ve Sabah)",
+        "malaysian-indian": "Hint mutfağı",
+        "eurasian": "Avrasya mutfağı (Kristang)"
       },
       "course": {
         "main": "Ana yemek",
@@ -1003,7 +1010,8 @@
           "british": "Britanya tarifleri",
           "indonesian": "Endonezya tarifleri",
           "filipino": "Filipin tarifleri",
-          "thai": "Tayland tarifleri"
+          "thai": "Tayland tarifleri",
+          "malaysian-singaporean": "Malezya ve Singapur tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

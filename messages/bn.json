@@ -744,7 +744,8 @@
         "british": "ব্রিটিশ",
         "indonesian": "ইন্দোনেশীয়",
         "filipino": "ফিলিপিনো",
-        "thai": "থাই"
+        "thai": "থাই",
+        "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "মধ্য থাইল্যান্ড ও ব্যাংকক",
         "isan": "ইসান",
         "northern-thailand": "উত্তর থাইল্যান্ড",
-        "southern-thailand": "দক্ষিণ থাইল্যান্ড"
+        "southern-thailand": "দক্ষিণ থাইল্যান্ড",
+        "malay": "মালয় রান্না",
+        "malaysian-chinese": "চীনা রান্না",
+        "peranakan": "পেরানাকান (নিওনিয়া)",
+        "malaysian-borneo": "বোর্নিও (সারাওয়াক ও সাবাহ)",
+        "malaysian-indian": "ভারতীয় রান্না",
+        "eurasian": "ইউরেশীয় রান্না (ক্রিস্টাং)"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1003,7 +1010,8 @@
           "british": "ব্রিটিশ রেসিপি",
           "indonesian": "ইন্দোনেশীয় রেসিপি",
           "filipino": "ফিলিপিনো রেসিপি",
-          "thai": "থাই রেসিপি"
+          "thai": "থাই রেসিপি",
+          "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

@@ -744,7 +744,8 @@
         "british": "英国菜",
         "indonesian": "印尼菜",
         "filipino": "菲律宾菜",
-        "thai": "泰国菜"
+        "thai": "泰国菜",
+        "malaysian-singaporean": "马来西亚和新加坡"
       },
       "region": {
         "macedonia": "马其顿",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "泰国中部和曼谷",
         "isan": "伊善",
         "northern-thailand": "泰国北部",
-        "southern-thailand": "泰国南部"
+        "southern-thailand": "泰国南部",
+        "malay": "马来菜",
+        "malaysian-chinese": "华人菜",
+        "peranakan": "娘惹菜",
+        "malaysian-borneo": "婆罗洲（砂拉越和沙巴）",
+        "malaysian-indian": "印度菜",
+        "eurasian": "欧亚裔菜（克里斯坦）"
       },
       "course": {
         "main": "主菜",
@@ -1003,7 +1010,8 @@
           "british": "英国食谱",
           "indonesian": "印尼食谱",
           "filipino": "菲律宾食谱",
-          "thai": "泰国食谱"
+          "thai": "泰国食谱",
+          "malaysian-singaporean": "马来西亚和新加坡食谱"
         },
         "course": {
           "main": "主菜食谱",

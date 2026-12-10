@@ -744,7 +744,8 @@
         "british": "Inggris",
         "indonesian": "Indonesia",
         "filipino": "Filipina",
-        "thai": "Thailand"
+        "thai": "Thailand",
+        "malaysian-singaporean": "Malaysia dan Singapura"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Thailand Tengah dan Bangkok",
         "isan": "Isan",
         "northern-thailand": "Thailand Utara",
-        "southern-thailand": "Thailand Selatan"
+        "southern-thailand": "Thailand Selatan",
+        "malay": "Masakan Melayu",
+        "malaysian-chinese": "Masakan Tionghoa",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Borneo (Sarawak dan Sabah)",
+        "malaysian-indian": "Masakan India",
+        "eurasian": "Masakan Eurasia (Kristang)"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1003,7 +1010,8 @@
           "british": "Resep masakan Inggris",
           "indonesian": "Resep masakan Indonesia",
           "filipino": "Resep masakan Filipina",
-          "thai": "Resep masakan Thailand"
+          "thai": "Resep masakan Thailand",
+          "malaysian-singaporean": "Resep masakan Malaysia dan Singapura"
         },
         "course": {
           "main": "Hidangan utama",

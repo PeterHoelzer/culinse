@@ -744,7 +744,8 @@
         "british": "Британская",
         "indonesian": "Индонезийская",
         "filipino": "Филиппинская",
-        "thai": "Тайская"
+        "thai": "Тайская",
+        "malaysian-singaporean": "Малайзия и Сингапур"
       },
       "region": {
         "macedonia": "Македония",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Центральный Таиланд и Бангкок",
         "isan": "Исан",
         "northern-thailand": "Северный Таиланд",
-        "southern-thailand": "Южный Таиланд"
+        "southern-thailand": "Южный Таиланд",
+        "malay": "Малайская кухня",
+        "malaysian-chinese": "Китайская кухня",
+        "peranakan": "Перанакан (ньонья)",
+        "malaysian-borneo": "Борнео (Саравак и Сабах)",
+        "malaysian-indian": "Индийская кухня",
+        "eurasian": "Евразийская кухня (кристанг)"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1003,7 +1010,8 @@
           "british": "Британские рецепты",
           "indonesian": "Индонезийские рецепты",
           "filipino": "Филиппинские рецепты",
-          "thai": "Тайские рецепты"
+          "thai": "Тайские рецепты",
+          "malaysian-singaporean": "Рецепты Малайзии и Сингапура"
         },
         "course": {
           "main": "Основные блюда",

@@ -744,7 +744,8 @@
         "british": "Britannique",
         "indonesian": "Indonésienne",
         "filipino": "Philippine",
-        "thai": "Thaïlandaise"
+        "thai": "Thaïlandaise",
+        "malaysian-singaporean": "Malaisie et Singapour"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -927,7 +928,13 @@
         "central-thailand-bangkok": "Thaïlande centrale et Bangkok",
         "isan": "Isan",
         "northern-thailand": "Nord de la Thaïlande",
-        "southern-thailand": "Sud de la Thaïlande"
+        "southern-thailand": "Sud de la Thaïlande",
+        "malay": "Cuisine malaise",
+        "malaysian-chinese": "Cuisine chinoise",
+        "peranakan": "Peranakan (Nyonya)",
+        "malaysian-borneo": "Bornéo (Sarawak et Sabah)",
+        "malaysian-indian": "Cuisine indienne",
+        "eurasian": "Cuisine eurasienne (Kristang)"
       },
       "course": {
         "main": "Plat principal",
@@ -1003,7 +1010,8 @@
           "british": "Recettes britanniques",
           "indonesian": "Recettes indonésiennes",
           "filipino": "Recettes philippines",
-          "thai": "Recettes thaïlandaises"
+          "thai": "Recettes thaïlandaises",
+          "malaysian-singaporean": "Recettes de Malaisie et de Singapour"
         },
         "course": {
           "main": "Plats principaux",
