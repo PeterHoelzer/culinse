@@ -743,7 +743,8 @@
         "american": "Американская",
         "british": "Британская",
         "indonesian": "Индонезийская",
-        "filipino": "Филиппинская"
+        "filipino": "Филиппинская",
+        "thai": "Тайская"
       },
       "region": {
         "macedonia": "Македония",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Минданао и Сулу",
         "ilocos-cordillera-cagayan": "Илокос, Кордильера и долина Кагаян",
         "bicol": "Бикол",
-        "western-visayas": "Западные Висайи"
+        "western-visayas": "Западные Висайи",
+        "central-thailand-bangkok": "Центральный Таиланд и Бангкок",
+        "isan": "Исан",
+        "northern-thailand": "Северный Таиланд",
+        "southern-thailand": "Южный Таиланд"
       },
       "course": {
         "main": "Основное блюдо",
@@ -997,7 +1002,8 @@
           "american": "Американские рецепты",
           "british": "Британские рецепты",
           "indonesian": "Индонезийские рецепты",
-          "filipino": "Филиппинские рецепты"
+          "filipino": "Филиппинские рецепты",
+          "thai": "Тайские рецепты"
         },
         "course": {
           "main": "Основные блюда",

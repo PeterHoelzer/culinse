@@ -743,7 +743,8 @@
         "american": "Amerikaans",
         "british": "Brits",
         "indonesian": "Indonesisch",
-        "filipino": "Filipijns"
+        "filipino": "Filipijns",
+        "thai": "Thais"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao en Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Cordillera en Cagayanvallei",
         "bicol": "Bicol",
-        "western-visayas": "West-Visayas"
+        "western-visayas": "West-Visayas",
+        "central-thailand-bangkok": "Centraal-Thailand en Bangkok",
+        "isan": "Isaan",
+        "northern-thailand": "Noord-Thailand",
+        "southern-thailand": "Zuid-Thailand"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -997,7 +1002,8 @@
           "american": "Amerikaanse recepten",
           "british": "Britse recepten",
           "indonesian": "Indonesische recepten",
-          "filipino": "Filipijnse recepten"
+          "filipino": "Filipijnse recepten",
+          "thai": "Thaise recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

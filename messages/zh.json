@@ -743,7 +743,8 @@
         "american": "美国菜",
         "british": "英国菜",
         "indonesian": "印尼菜",
-        "filipino": "菲律宾菜"
+        "filipino": "菲律宾菜",
+        "thai": "泰国菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "棉兰老和苏禄",
         "ilocos-cordillera-cagayan": "伊罗戈、科迪勒拉和卡加延河谷",
         "bicol": "比科尔",
-        "western-visayas": "西米沙鄢"
+        "western-visayas": "西米沙鄢",
+        "central-thailand-bangkok": "泰国中部和曼谷",
+        "isan": "伊善",
+        "northern-thailand": "泰国北部",
+        "southern-thailand": "泰国南部"
       },
       "course": {
         "main": "主菜",
@@ -997,7 +1002,8 @@
           "american": "美国食谱",
           "british": "英国食谱",
           "indonesian": "印尼食谱",
-          "filipino": "菲律宾食谱"
+          "filipino": "菲律宾食谱",
+          "thai": "泰国食谱"
         },
         "course": {
           "main": "主菜食谱",

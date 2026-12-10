@@ -743,7 +743,8 @@
         "american": "আমেরিকান",
         "british": "ব্রিটিশ",
         "indonesian": "ইন্দোনেশীয়",
-        "filipino": "ফিলিপিনো"
+        "filipino": "ফিলিপিনো",
+        "thai": "থাই"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "মিন্দানাও ও সুলু",
         "ilocos-cordillera-cagayan": "ইলোকোস, কর্ডিলেরা ও কাগায়ান উপত্যকা",
         "bicol": "বিকোল",
-        "western-visayas": "পশ্চিম ভিসায়াস"
+        "western-visayas": "পশ্চিম ভিসায়াস",
+        "central-thailand-bangkok": "মধ্য থাইল্যান্ড ও ব্যাংকক",
+        "isan": "ইসান",
+        "northern-thailand": "উত্তর থাইল্যান্ড",
+        "southern-thailand": "দক্ষিণ থাইল্যান্ড"
       },
       "course": {
         "main": "মূল খাবার",
@@ -997,7 +1002,8 @@
           "american": "আমেরিকান রেসিপি",
           "british": "ব্রিটিশ রেসিপি",
           "indonesian": "ইন্দোনেশীয় রেসিপি",
-          "filipino": "ফিলিপিনো রেসিপি"
+          "filipino": "ফিলিপিনো রেসিপি",
+          "thai": "থাই রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

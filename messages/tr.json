@@ -743,7 +743,8 @@
         "american": "Amerikan",
         "british": "Britanya",
         "indonesian": "Endonezya",
-        "filipino": "Filipin"
+        "filipino": "Filipin",
+        "thai": "Tayland"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao ve Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Cordillera ve Cagayan Vadisi",
         "bicol": "Bicol",
-        "western-visayas": "Batı Visayas"
+        "western-visayas": "Batı Visayas",
+        "central-thailand-bangkok": "Orta Tayland ve Bangkok",
+        "isan": "Isan",
+        "northern-thailand": "Kuzey Tayland",
+        "southern-thailand": "Güney Tayland"
       },
       "course": {
         "main": "Ana yemek",
@@ -997,7 +1002,8 @@
           "american": "Amerikan tarifleri",
           "british": "Britanya tarifleri",
           "indonesian": "Endonezya tarifleri",
-          "filipino": "Filipin tarifleri"
+          "filipino": "Filipin tarifleri",
+          "thai": "Tayland tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

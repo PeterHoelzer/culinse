@@ -743,7 +743,8 @@
         "american": "Mỹ",
         "british": "Anh",
         "indonesian": "Indonesia",
-        "filipino": "Philippines"
+        "filipino": "Philippines",
+        "thai": "Thái Lan"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao và Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Cordillera và Thung lũng Cagayan",
         "bicol": "Bicol",
-        "western-visayas": "Tây Visayas"
+        "western-visayas": "Tây Visayas",
+        "central-thailand-bangkok": "Miền Trung Thái Lan và Bangkok",
+        "isan": "Isan",
+        "northern-thailand": "Miền Bắc Thái Lan",
+        "southern-thailand": "Miền Nam Thái Lan"
       },
       "course": {
         "main": "Món chính",
@@ -997,7 +1002,8 @@
           "american": "Công thức món Mỹ",
           "british": "Công thức món Anh",
           "indonesian": "Công thức món Indonesia",
-          "filipino": "Công thức món Philippines"
+          "filipino": "Công thức món Philippines",
+          "thai": "Công thức món Thái"
         },
         "course": {
           "main": "Món chính",

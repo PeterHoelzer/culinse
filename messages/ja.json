@@ -743,7 +743,8 @@
         "american": "アメリカ料理",
         "british": "イギリス料理",
         "indonesian": "インドネシア料理",
-        "filipino": "フィリピン料理"
+        "filipino": "フィリピン料理",
+        "thai": "タイ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "ミンダナオ・スールー",
         "ilocos-cordillera-cagayan": "イロコス・コルディリェラ・カガヤン渓谷",
         "bicol": "ビコール",
-        "western-visayas": "西ビサヤ"
+        "western-visayas": "西ビサヤ",
+        "central-thailand-bangkok": "タイ中部・バンコク",
+        "isan": "イサーン",
+        "northern-thailand": "タイ北部",
+        "southern-thailand": "タイ南部"
       },
       "course": {
         "main": "メイン",
@@ -997,7 +1002,8 @@
           "american": "アメリカ料理レシピ",
           "british": "イギリス料理レシピ",
           "indonesian": "インドネシア料理レシピ",
-          "filipino": "フィリピン料理レシピ"
+          "filipino": "フィリピン料理レシピ",
+          "thai": "タイ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

@@ -743,7 +743,8 @@
         "american": "Americká",
         "british": "Britská",
         "indonesian": "Indonéská",
-        "filipino": "Filipínská"
+        "filipino": "Filipínská",
+        "thai": "Thajská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao a Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Kordillera a údolí Cagayan",
         "bicol": "Bicol",
-        "western-visayas": "Západní Visayas"
+        "western-visayas": "Západní Visayas",
+        "central-thailand-bangkok": "Střední Thajsko a Bangkok",
+        "isan": "Isán",
+        "northern-thailand": "Severní Thajsko",
+        "southern-thailand": "Jižní Thajsko"
       },
       "course": {
         "main": "Hlavní chod",
@@ -997,7 +1002,8 @@
           "american": "Americká kuchyně",
           "british": "Britská kuchyně",
           "indonesian": "Indonéská kuchyně",
-          "filipino": "Filipínská kuchyně"
+          "filipino": "Filipínská kuchyně",
+          "thai": "Thajská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

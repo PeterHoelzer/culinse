@@ -743,7 +743,8 @@
         "american": "Amerika",
         "british": "Inggris",
         "indonesian": "Indonesia",
-        "filipino": "Filipina"
+        "filipino": "Filipina",
+        "thai": "Thailand"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao dan Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Cordillera, dan Lembah Cagayan",
         "bicol": "Bicol",
-        "western-visayas": "Visayas Barat"
+        "western-visayas": "Visayas Barat",
+        "central-thailand-bangkok": "Thailand Tengah dan Bangkok",
+        "isan": "Isan",
+        "northern-thailand": "Thailand Utara",
+        "southern-thailand": "Thailand Selatan"
       },
       "course": {
         "main": "Hidangan utama",
@@ -997,7 +1002,8 @@
           "american": "Resep masakan Amerika",
           "british": "Resep masakan Inggris",
           "indonesian": "Resep masakan Indonesia",
-          "filipino": "Resep masakan Filipina"
+          "filipino": "Resep masakan Filipina",
+          "thai": "Resep masakan Thailand"
         },
         "course": {
           "main": "Hidangan utama",

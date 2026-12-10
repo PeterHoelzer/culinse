@@ -76,6 +76,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "british", tags: ["großbritannien", "britisch", "british"], aliases: ["großbritannien", "england", "englisch", "english", "british", "britain", "uk", "vereinigtes königreich", "schottisch", "walisisch"] },
       { key: "indonesian", tags: ["indonesien", "indonesisch", "indonesian"], aliases: ["indonesien", "indonesia", "indonesian", "indonesisch"] },
       { key: "filipino", tags: ["philippinen", "philippinisch", "filipino"], aliases: ["philippinen", "philippines", "philippine", "filipino", "philippinisch", "pinoy"] },
+      { key: "thai", tags: ["thailand", "thailändisch", "thai"], aliases: ["thailand", "thai", "thailändisch", "thailaendisch", "siam"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -293,6 +294,10 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("filipino", "ilocos-cordillera-cagayan", "ilocos und cordillera"),
       localRegion("filipino", "bicol", "bicol"),
       localRegion("filipino", "western-visayas", "westliche visayas"),
+      localRegion("thai", "central-thailand-bangkok", "zentralthailand und bangkok"),
+      localRegion("thai", "isan", "isan"),
+      localRegion("thai", "northern-thailand", "nordthailand"),
+      localRegion("thai", "southern-thailand", "südthailand"),
     ],
   },
   {

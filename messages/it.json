@@ -743,7 +743,8 @@
         "american": "Americana",
         "british": "Britannica",
         "indonesian": "Indonesiana",
-        "filipino": "Filippina"
+        "filipino": "Filippina",
+        "thai": "Thailandese"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -922,7 +923,11 @@
         "mindanao-sulu": "Mindanao e Sulu",
         "ilocos-cordillera-cagayan": "Ilocos, Cordillera e Valle di Cagayan",
         "bicol": "Bicol",
-        "western-visayas": "Visayas Occidentali"
+        "western-visayas": "Visayas Occidentali",
+        "central-thailand-bangkok": "Thailandia Centrale e Bangkok",
+        "isan": "Isan",
+        "northern-thailand": "Nord della Thailandia",
+        "southern-thailand": "Sud della Thailandia"
       },
       "course": {
         "main": "Piatto principale",
@@ -997,7 +1002,8 @@
           "american": "Ricette americane",
           "british": "Ricette britanniche",
           "indonesian": "Ricette indonesiane",
-          "filipino": "Ricette filippine"
+          "filipino": "Ricette filippine",
+          "thai": "Ricette thailandesi"
         },
         "course": {
           "main": "Piatti principali",
