@@ -266,5 +266,14 @@
   "peranakan": "娘惹菜（Peranakan、Nyonya）把华人食材和马来香料酱结合在一起，在槟城尤为常见。煮Asam laksa，把米粉放进酸味的鲭鱼罗望子汤，配菠萝和薄荷；焖Ayam kapitan，这是一道加椰奶和石栗的干咖喱鸡；或者蒸Kuih seri muka，在糯米上盖一层绿色的班兰蛋羹。",
   "malaysian-borneo": "婆罗洲的砂拉越和沙巴有自己的面食，还有一种色彩缤纷的千层蛋糕。煮Laksa Sarawak，把米粉放进用香料酱做的椰奶汤里，配鸡肉、虾和蛋皮丝；把卷曲的鸡蛋面和红葱头油、猪肉末、叉烧（Char siu）干拌，做成Kolo mee；或者烤Kek lapis Sarawak，在烤箱的上火下一层一层烤出来。",
   "malaysian-indian": "马来西亚和新加坡的印度菜，要到印度裔穆斯林社群开的Mamak小吃摊去吃。把Roti canai的面团拉得极薄，在锅里煎到酥脆，配扁豆糊（dhal）和咖喱酱；用大火在炒锅里炒Mee goreng mamak的黄面，配土豆、豆腐和鱿鱼；或者把加了炼乳的红茶在两个壶之间来回倾倒，直到起泡，做成Teh tarik。",
-  "eurasian": "欧亚裔菜是有葡萄牙渊源的Kristang社群的菜，融合了欧洲和亚洲。煮Curry Debal，一道配鸡肉和芥菜籽的辛辣咖喱；把煎好的鱼淋上发酵黄豆酱和洋葱做的酱汁，做成Ikan chuan chuan；或者烤Sugee cake，一种用粗粒小麦粉和杏仁做的圣诞蛋糕。"
+  "eurasian": "欧亚裔菜是有葡萄牙渊源的Kristang社群的菜，融合了欧洲和亚洲。煮Curry Debal，一道配鸡肉和芥菜籽的辛辣咖喱；把煎好的鱼淋上发酵黄豆酱和洋葱做的酱汁，做成Ikan chuan chuan；或者烤Sugee cake，一种用粗粒小麦粉和杏仁做的圣诞蛋糕。",
+  "brazilian": "巴西菜从日常的米饭和豆子，一直到沿海的木薯、椰子和棕榈油。为 Feijoada 把黑豆和排骨、培根、风干牛肉一起炖上好几个小时，烤 Pão de queijo，也就是用酸木薯淀粉做的奶酪球，或者把加糖炼乳和可可做成的 Brigadeiro 小球滚上巧克力米。",
+  "brazilian-northeast": "以伯南布哥、塞阿拉为中心的东北部用风干牛肉、木薯和椰子烹饪。为 Baião de dois 把大米、眉豆和风干牛肉放在一口锅里煮，再拌入切成丁的 Queijo coalho（可煎烤的硬奶酪），不放油在平底锅里烙 Tapioca，也就是用湿木薯淀粉做的饼，或者为 Bolo de rolo 把薄如蝉翼的烤蛋糕层抹上番石榴膏卷起来。",
+  "bahia": "巴伊亚用红棕榈油、椰奶和干虾烹饪。为 Acarajé 把黑眼豆泥做的小丸子放进红棕榈油里炸，再像小面包一样切开填馅；为 Moqueca baiana 把鱼和彩椒放在椰奶和棕榈油里炖；或者为 Vatapá 把面包、花生和腰果加椰奶搅成奶油状，再把虾放进去煮。",
+  "minas-gerais": "米纳斯吉拉斯以豆子、玉米和奶酪做成的丰盛乡村菜闻名。为 Feijão tropeiro 把煮好的豆子在平底锅里与培根、Linguiça、鸡蛋、羽衣甘蓝和木薯粉拌炒；为 Frango com quiabo 用番茄和秋葵焖鸡肉，配上玉米糊；或者为 Romeu e Julieta 把一片番石榴膏放在新鲜温和的奶酪上。",
+  "sao-paulo": "圣保罗在小吃柜台和集市上用餐。为 Coxinha 把面团包住鸡肉馅捏成水滴形，裹上面包糠油炸；炸 Pastel de feira，也就是装着肉末或奶酪的大号炸饺；或者盛一盘 Virado à paulista：拌了木薯粉的豆子、猪排、羽衣甘蓝、煎蛋、米饭和裹面包糠的香蕉。",
+  "rio-espirito-santo": "里约热内卢和圣埃斯皮里图用陶锅做炖菜和鱼。为 Moqueca capixaba 把鱼和番茄、香菜、胭脂树籽油一起炖，不放棕榈油和椰奶；为 Picadinho 把牛肉丁放进番茄酱里炖，配上米饭、煎蛋和煎香蕉；或者炖 Rabada com agrião，也就是西洋菜配牛尾。",
+  "centro-oeste": "中西部，也就是戈亚斯和潘塔纳尔一带的内陆，用大米、玉米和热带稀树草原的水果烹饪。为 Galinhada 把鸡肉和大米加姜黄放在一口锅里煮；煮 Arroz com pequi，也就是加了香气浓烈的 Pequi 果的米饭；或者为 Pamonha 把加了椰奶的甜玉米泥装进玉米叶，放进水里煮。",
+  "southern-brazil": "从巴拉那到南里奥格兰德的南部热爱烤牛肉和炖锅牛肉。烤 Picanha na brasa，也就是带脂肪盖的牛臀肉，穿在铁签上用木炭烤，只用粗盐调味；为 Barreado 把牛肉在密封的陶锅里炖上好几个小时；或者为 Sagu 把木薯珍珠放在葡萄汁里煮，配上香草奶油。",
+  "brazilian-amazon": "北部的亚马孙用 Açaí、木薯和雨林水果烹饪。为 Açaí com peixe frito 把无糖 Açaí 果泥加热，和煎鱼、木薯粉一起吃；为 Mingau de tapioca 把木薯珍珠放进牛奶和椰奶煮成温热的粥；或者为 Creme de cupuaçu 把打发的鲜奶油拌进混了加糖炼乳的 Cupuaçu 果肉。"
 }
