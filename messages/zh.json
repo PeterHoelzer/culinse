@@ -745,7 +745,8 @@
         "indonesian": "印尼菜",
         "filipino": "菲律宾菜",
         "thai": "泰国菜",
-        "malaysian-singaporean": "马来西亚和新加坡"
+        "malaysian-singaporean": "马来西亚和新加坡",
+        "brazilian": "巴西菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -934,7 +935,15 @@
         "peranakan": "娘惹菜",
         "malaysian-borneo": "婆罗洲（砂拉越和沙巴）",
         "malaysian-indian": "印度菜",
-        "eurasian": "欧亚裔菜（克里斯坦）"
+        "eurasian": "欧亚裔菜（克里斯坦）",
+        "brazilian-northeast": "伯南布哥、塞阿拉和东北部",
+        "bahia": "巴伊亚",
+        "minas-gerais": "米纳斯吉拉斯",
+        "sao-paulo": "圣保罗",
+        "rio-espirito-santo": "里约热内卢和圣埃斯皮里图",
+        "centro-oeste": "中西部",
+        "southern-brazil": "南里奥格兰德和南部",
+        "brazilian-amazon": "亚马孙"
       },
       "course": {
         "main": "主菜",
@@ -1011,7 +1020,8 @@
           "indonesian": "印尼食谱",
           "filipino": "菲律宾食谱",
           "thai": "泰国食谱",
-          "malaysian-singaporean": "马来西亚和新加坡食谱"
+          "malaysian-singaporean": "马来西亚和新加坡食谱",
+          "brazilian": "巴西食谱"
         },
         "course": {
           "main": "主菜食谱",

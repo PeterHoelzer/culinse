@@ -745,7 +745,8 @@
         "indonesian": "Endonezya",
         "filipino": "Filipin",
         "thai": "Tayland",
-        "malaysian-singaporean": "Malezya ve Singapur"
+        "malaysian-singaporean": "Malezya ve Singapur",
+        "brazilian": "Brezilya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak ve Sabah)",
         "malaysian-indian": "Hint mutfağı",
-        "eurasian": "Avrasya mutfağı (Kristang)"
+        "eurasian": "Avrasya mutfağı (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará ve Kuzeydoğu",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro ve Espírito Santo",
+        "centro-oeste": "Orta-Batı",
+        "southern-brazil": "Rio Grande do Sul ve Güney",
+        "brazilian-amazon": "Amazon"
       },
       "course": {
         "main": "Ana yemek",
@@ -1011,7 +1020,8 @@
           "indonesian": "Endonezya tarifleri",
           "filipino": "Filipin tarifleri",
           "thai": "Tayland tarifleri",
-          "malaysian-singaporean": "Malezya ve Singapur tarifleri"
+          "malaysian-singaporean": "Malezya ve Singapur tarifleri",
+          "brazilian": "Brezilya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

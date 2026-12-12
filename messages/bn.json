@@ -745,7 +745,8 @@
         "indonesian": "ইন্দোনেশীয়",
         "filipino": "ফিলিপিনো",
         "thai": "থাই",
-        "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর"
+        "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর",
+        "brazilian": "ব্রাজিলিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -934,7 +935,15 @@
         "peranakan": "পেরানাকান (নিওনিয়া)",
         "malaysian-borneo": "বোর্নিও (সারাওয়াক ও সাবাহ)",
         "malaysian-indian": "ভারতীয় রান্না",
-        "eurasian": "ইউরেশীয় রান্না (ক্রিস্টাং)"
+        "eurasian": "ইউরেশীয় রান্না (ক্রিস্টাং)",
+        "brazilian-northeast": "পের্নাম্বুকো, সিয়ারা ও উত্তর-পূর্বাঞ্চল",
+        "bahia": "বাহিয়া",
+        "minas-gerais": "মিনাস জেরাইস",
+        "sao-paulo": "সাও পাওলো",
+        "rio-espirito-santo": "রিও ডি জেনিরো ও এস্পিরিতো সান্তো",
+        "centro-oeste": "মধ্য-পশ্চিমাঞ্চল",
+        "southern-brazil": "রিও গ্রান্দে দো সুল ও দক্ষিণাঞ্চল",
+        "brazilian-amazon": "আমাজন"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1011,7 +1020,8 @@
           "indonesian": "ইন্দোনেশীয় রেসিপি",
           "filipino": "ফিলিপিনো রেসিপি",
           "thai": "থাই রেসিপি",
-          "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি"
+          "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি",
+          "brazilian": "ব্রাজিলিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

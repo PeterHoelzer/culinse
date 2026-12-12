@@ -745,7 +745,8 @@
         "indonesian": "Индонезийская",
         "filipino": "Филиппинская",
         "thai": "Тайская",
-        "malaysian-singaporean": "Малайзия и Сингапур"
+        "malaysian-singaporean": "Малайзия и Сингапур",
+        "brazilian": "Бразильская"
       },
       "region": {
         "macedonia": "Македония",
@@ -934,7 +935,15 @@
         "peranakan": "Перанакан (ньонья)",
         "malaysian-borneo": "Борнео (Саравак и Сабах)",
         "malaysian-indian": "Индийская кухня",
-        "eurasian": "Евразийская кухня (кристанг)"
+        "eurasian": "Евразийская кухня (кристанг)",
+        "brazilian-northeast": "Пернамбуку, Сеара и Северо-Восток",
+        "bahia": "Баия",
+        "minas-gerais": "Минас-Жерайс",
+        "sao-paulo": "Сан-Паулу",
+        "rio-espirito-santo": "Рио-де-Жанейро и Эспириту-Санту",
+        "centro-oeste": "Центрально-Западный регион",
+        "southern-brazil": "Риу-Гранди-ду-Сул и Юг",
+        "brazilian-amazon": "Амазония"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1011,7 +1020,8 @@
           "indonesian": "Индонезийские рецепты",
           "filipino": "Филиппинские рецепты",
           "thai": "Тайские рецепты",
-          "malaysian-singaporean": "Рецепты Малайзии и Сингапура"
+          "malaysian-singaporean": "Рецепты Малайзии и Сингапура",
+          "brazilian": "Бразильские рецепты"
         },
         "course": {
           "main": "Основные блюда",

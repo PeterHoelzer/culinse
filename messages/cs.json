@@ -745,7 +745,8 @@
         "indonesian": "Indonéská",
         "filipino": "Filipínská",
         "thai": "Thajská",
-        "malaysian-singaporean": "Malajsie a Singapur"
+        "malaysian-singaporean": "Malajsie a Singapur",
+        "brazilian": "Brazilská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak a Sabah)",
         "malaysian-indian": "Indická kuchyně",
-        "eurasian": "Euroasijská kuchyně (Kristang)"
+        "eurasian": "Euroasijská kuchyně (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará a severovýchod",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro a Espírito Santo",
+        "centro-oeste": "Středozápad",
+        "southern-brazil": "Rio Grande do Sul a jih",
+        "brazilian-amazon": "Amazonie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1011,7 +1020,8 @@
           "indonesian": "Indonéská kuchyně",
           "filipino": "Filipínská kuchyně",
           "thai": "Thajská kuchyně",
-          "malaysian-singaporean": "Kuchyně Malajsie a Singapuru"
+          "malaysian-singaporean": "Kuchyně Malajsie a Singapuru",
+          "brazilian": "Brazilská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

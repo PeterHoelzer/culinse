@@ -745,7 +745,8 @@
         "indonesian": "Indonesia",
         "filipino": "Filipina",
         "thai": "Thailand",
-        "malaysian-singaporean": "Malaysia dan Singapura"
+        "malaysian-singaporean": "Malaysia dan Singapura",
+        "brazilian": "Brasil"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak dan Sabah)",
         "malaysian-indian": "Masakan India",
-        "eurasian": "Masakan Eurasia (Kristang)"
+        "eurasian": "Masakan Eurasia (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará, dan Timur Laut",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro dan Espírito Santo",
+        "centro-oeste": "Tengah-Barat",
+        "southern-brazil": "Rio Grande do Sul dan Selatan",
+        "brazilian-amazon": "Amazon"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1011,7 +1020,8 @@
           "indonesian": "Resep masakan Indonesia",
           "filipino": "Resep masakan Filipina",
           "thai": "Resep masakan Thailand",
-          "malaysian-singaporean": "Resep masakan Malaysia dan Singapura"
+          "malaysian-singaporean": "Resep masakan Malaysia dan Singapura",
+          "brazilian": "Resep masakan Brasil"
         },
         "course": {
           "main": "Hidangan utama",

@@ -745,7 +745,8 @@
         "indonesian": "Indonesisch",
         "filipino": "Filipijns",
         "thai": "Thais",
-        "malaysian-singaporean": "Maleisië en Singapore"
+        "malaysian-singaporean": "Maleisië en Singapore",
+        "brazilian": "Braziliaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak en Sabah)",
         "malaysian-indian": "Indiase keuken",
-        "eurasian": "Euraziatische keuken (Kristang)"
+        "eurasian": "Euraziatische keuken (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará en het noordoosten",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro en Espírito Santo",
+        "centro-oeste": "Centro-Oeste",
+        "southern-brazil": "Rio Grande do Sul en het zuiden",
+        "brazilian-amazon": "Amazonegebied"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1011,7 +1020,8 @@
           "indonesian": "Indonesische recepten",
           "filipino": "Filipijnse recepten",
           "thai": "Thaise recepten",
-          "malaysian-singaporean": "Recepten uit Maleisië en Singapore"
+          "malaysian-singaporean": "Recepten uit Maleisië en Singapore",
+          "brazilian": "Braziliaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

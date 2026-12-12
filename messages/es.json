@@ -745,7 +745,8 @@
         "indonesian": "Indonesia",
         "filipino": "Filipina",
         "thai": "Tailandesa",
-        "malaysian-singaporean": "Malasia y Singapur"
+        "malaysian-singaporean": "Malasia y Singapur",
+        "brazilian": "Brasileña"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak y Sabah)",
         "malaysian-indian": "Cocina india",
-        "eurasian": "Cocina euroasiática (Kristang)"
+        "eurasian": "Cocina euroasiática (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará y el Nordeste",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Río de Janeiro y Espírito Santo",
+        "centro-oeste": "Centro-Oeste",
+        "southern-brazil": "Rio Grande do Sul y el Sur",
+        "brazilian-amazon": "Amazonia"
       },
       "course": {
         "main": "Plato principal",
@@ -1011,7 +1020,8 @@
           "indonesian": "Recetas indonesias",
           "filipino": "Recetas filipinas",
           "thai": "Recetas tailandesas",
-          "malaysian-singaporean": "Recetas de Malasia y Singapur"
+          "malaysian-singaporean": "Recetas de Malasia y Singapur",
+          "brazilian": "Recetas brasileñas"
         },
         "course": {
           "main": "Platos principales",

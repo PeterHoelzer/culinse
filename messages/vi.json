@@ -745,7 +745,8 @@
         "indonesian": "Indonesia",
         "filipino": "Philippines",
         "thai": "Thái Lan",
-        "malaysian-singaporean": "Malaysia và Singapore"
+        "malaysian-singaporean": "Malaysia và Singapore",
+        "brazilian": "Brazil"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak và Sabah)",
         "malaysian-indian": "Ẩm thực Ấn Độ",
-        "eurasian": "Ẩm thực Á-Âu (Kristang)"
+        "eurasian": "Ẩm thực Á-Âu (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará và vùng Đông Bắc",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro và Espírito Santo",
+        "centro-oeste": "Vùng Trung Tây",
+        "southern-brazil": "Rio Grande do Sul và miền Nam",
+        "brazilian-amazon": "Amazon"
       },
       "course": {
         "main": "Món chính",
@@ -1011,7 +1020,8 @@
           "indonesian": "Công thức món Indonesia",
           "filipino": "Công thức món Philippines",
           "thai": "Công thức món Thái",
-          "malaysian-singaporean": "Công thức món Malaysia và Singapore"
+          "malaysian-singaporean": "Công thức món Malaysia và Singapore",
+          "brazilian": "Công thức món Brazil"
         },
         "course": {
           "main": "Món chính",

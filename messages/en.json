@@ -745,7 +745,8 @@
         "indonesian": "Indonesian",
         "filipino": "Filipino",
         "thai": "Thai",
-        "malaysian-singaporean": "Malaysia and Singapore"
+        "malaysian-singaporean": "Malaysia and Singapore",
+        "brazilian": "Brazilian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -934,7 +935,15 @@
         "peranakan": "Peranakan (Nyonya)",
         "malaysian-borneo": "Borneo (Sarawak and Sabah)",
         "malaysian-indian": "Indian cuisine",
-        "eurasian": "Eurasian cuisine (Kristang)"
+        "eurasian": "Eurasian cuisine (Kristang)",
+        "brazilian-northeast": "Pernambuco, Ceará and the Northeast",
+        "bahia": "Bahia",
+        "minas-gerais": "Minas Gerais",
+        "sao-paulo": "São Paulo",
+        "rio-espirito-santo": "Rio de Janeiro and Espírito Santo",
+        "centro-oeste": "Centre-West",
+        "southern-brazil": "Rio Grande do Sul and the South",
+        "brazilian-amazon": "Amazon"
       },
       "course": {
         "main": "Main course",
@@ -1011,7 +1020,8 @@
           "indonesian": "Indonesian recipes",
           "filipino": "Filipino recipes",
           "thai": "Thai recipes",
-          "malaysian-singaporean": "Recipes from Malaysia and Singapore"
+          "malaysian-singaporean": "Recipes from Malaysia and Singapore",
+          "brazilian": "Brazilian recipes"
         },
         "course": {
           "main": "Main courses",
