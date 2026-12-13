@@ -746,7 +746,8 @@
         "filipino": "Филиппинская",
         "thai": "Тайская",
         "malaysian-singaporean": "Малайзия и Сингапур",
-        "brazilian": "Бразильская"
+        "brazilian": "Бразильская",
+        "vietnamese": "Вьетнамская"
       },
       "region": {
         "macedonia": "Македония",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Рио-де-Жанейро и Эспириту-Санту",
         "centro-oeste": "Центрально-Западный регион",
         "southern-brazil": "Риу-Гранди-ду-Сул и Юг",
-        "brazilian-amazon": "Амазония"
+        "brazilian-amazon": "Амазония",
+        "saigon-southeast": "Сайгон и Юго-Восток",
+        "hanoi-north": "Ханой и Север",
+        "hue": "Хюэ",
+        "mekong-delta": "Дельта Меконга",
+        "vietnam-central-coast": "Центральное побережье",
+        "vietnam-central-highlands": "Центральное нагорье",
+        "vietnam-northern-mountains": "Горы Севера"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1021,7 +1029,8 @@
           "filipino": "Филиппинские рецепты",
           "thai": "Тайские рецепты",
           "malaysian-singaporean": "Рецепты Малайзии и Сингапура",
-          "brazilian": "Бразильские рецепты"
+          "brazilian": "Бразильские рецепты",
+          "vietnamese": "Вьетнамские рецепты"
         },
         "course": {
           "main": "Основные блюда",

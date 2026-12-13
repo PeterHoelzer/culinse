@@ -746,7 +746,8 @@
         "filipino": "Philippine",
         "thai": "Thaïlandaise",
         "malaysian-singaporean": "Malaisie et Singapour",
-        "brazilian": "Brésilienne"
+        "brazilian": "Brésilienne",
+        "vietnamese": "Vietnamienne"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Rio de Janeiro et Espírito Santo",
         "centro-oeste": "Centre-Ouest",
         "southern-brazil": "Rio Grande do Sul et Sud",
-        "brazilian-amazon": "Amazonie"
+        "brazilian-amazon": "Amazonie",
+        "saigon-southeast": "Saïgon et Sud-Est",
+        "hanoi-north": "Hanoï et Nord",
+        "hue": "Huế",
+        "mekong-delta": "Delta du Mékong",
+        "vietnam-central-coast": "Côte centrale",
+        "vietnam-central-highlands": "Hauts Plateaux du Centre",
+        "vietnam-northern-mountains": "Montagnes du Nord"
       },
       "course": {
         "main": "Plat principal",
@@ -1021,7 +1029,8 @@
           "filipino": "Recettes philippines",
           "thai": "Recettes thaïlandaises",
           "malaysian-singaporean": "Recettes de Malaisie et de Singapour",
-          "brazilian": "Recettes brésiliennes"
+          "brazilian": "Recettes brésiliennes",
+          "vietnamese": "Recettes vietnamiennes"
         },
         "course": {
           "main": "Plats principaux",

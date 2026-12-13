@@ -746,7 +746,8 @@
         "filipino": "Filipin",
         "thai": "Tayland",
         "malaysian-singaporean": "Malezya ve Singapur",
-        "brazilian": "Brezilya"
+        "brazilian": "Brezilya",
+        "vietnamese": "Vietnam"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Rio de Janeiro ve Espírito Santo",
         "centro-oeste": "Orta-Batı",
         "southern-brazil": "Rio Grande do Sul ve Güney",
-        "brazilian-amazon": "Amazon"
+        "brazilian-amazon": "Amazon",
+        "saigon-southeast": "Saygon ve Güneydoğu",
+        "hanoi-north": "Hanoi ve Kuzey",
+        "hue": "Huế",
+        "mekong-delta": "Mekong Deltası",
+        "vietnam-central-coast": "Orta Kıyı",
+        "vietnam-central-highlands": "Orta Yaylalar",
+        "vietnam-northern-mountains": "Kuzey Dağları"
       },
       "course": {
         "main": "Ana yemek",
@@ -1021,7 +1029,8 @@
           "filipino": "Filipin tarifleri",
           "thai": "Tayland tarifleri",
           "malaysian-singaporean": "Malezya ve Singapur tarifleri",
-          "brazilian": "Brezilya tarifleri"
+          "brazilian": "Brezilya tarifleri",
+          "vietnamese": "Vietnam tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -746,7 +746,8 @@
         "filipino": "ফিলিপিনো",
         "thai": "থাই",
         "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর",
-        "brazilian": "ব্রাজিলিয়ান"
+        "brazilian": "ব্রাজিলিয়ান",
+        "vietnamese": "ভিয়েতনামি"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "রিও ডি জেনিরো ও এস্পিরিতো সান্তো",
         "centro-oeste": "মধ্য-পশ্চিমাঞ্চল",
         "southern-brazil": "রিও গ্রান্দে দো সুল ও দক্ষিণাঞ্চল",
-        "brazilian-amazon": "আমাজন"
+        "brazilian-amazon": "আমাজন",
+        "saigon-southeast": "সাইগন ও দক্ষিণ-পূর্বাঞ্চল",
+        "hanoi-north": "হ্যানয় ও উত্তরাঞ্চল",
+        "hue": "হুয়ে",
+        "mekong-delta": "মেকং বদ্বীপ",
+        "vietnam-central-coast": "মধ্য উপকূল",
+        "vietnam-central-highlands": "মধ্য উচ্চভূমি",
+        "vietnam-northern-mountains": "উত্তরের পার্বত্য অঞ্চল"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1021,7 +1029,8 @@
           "filipino": "ফিলিপিনো রেসিপি",
           "thai": "থাই রেসিপি",
           "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি",
-          "brazilian": "ব্রাজিলিয়ান রেসিপি"
+          "brazilian": "ব্রাজিলিয়ান রেসিপি",
+          "vietnamese": "ভিয়েতনামি রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

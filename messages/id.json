@@ -746,7 +746,8 @@
         "filipino": "Filipina",
         "thai": "Thailand",
         "malaysian-singaporean": "Malaysia dan Singapura",
-        "brazilian": "Brasil"
+        "brazilian": "Brasil",
+        "vietnamese": "Vietnam"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Rio de Janeiro dan Espírito Santo",
         "centro-oeste": "Tengah-Barat",
         "southern-brazil": "Rio Grande do Sul dan Selatan",
-        "brazilian-amazon": "Amazon"
+        "brazilian-amazon": "Amazon",
+        "saigon-southeast": "Saigon dan Tenggara",
+        "hanoi-north": "Hanoi dan Utara",
+        "hue": "Huế",
+        "mekong-delta": "Delta Mekong",
+        "vietnam-central-coast": "Pesisir Tengah",
+        "vietnam-central-highlands": "Dataran Tinggi Tengah",
+        "vietnam-northern-mountains": "Pegunungan Utara"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1021,7 +1029,8 @@
           "filipino": "Resep masakan Filipina",
           "thai": "Resep masakan Thailand",
           "malaysian-singaporean": "Resep masakan Malaysia dan Singapura",
-          "brazilian": "Resep masakan Brasil"
+          "brazilian": "Resep masakan Brasil",
+          "vietnamese": "Resep masakan Vietnam"
         },
         "course": {
           "main": "Hidangan utama",

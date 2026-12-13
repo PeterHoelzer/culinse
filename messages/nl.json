@@ -746,7 +746,8 @@
         "filipino": "Filipijns",
         "thai": "Thais",
         "malaysian-singaporean": "Maleisië en Singapore",
-        "brazilian": "Braziliaans"
+        "brazilian": "Braziliaans",
+        "vietnamese": "Vietnamees"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Rio de Janeiro en Espírito Santo",
         "centro-oeste": "Centro-Oeste",
         "southern-brazil": "Rio Grande do Sul en het zuiden",
-        "brazilian-amazon": "Amazonegebied"
+        "brazilian-amazon": "Amazonegebied",
+        "saigon-southeast": "Saigon en het zuidoosten",
+        "hanoi-north": "Hanoi en het noorden",
+        "hue": "Huế",
+        "mekong-delta": "Mekongdelta",
+        "vietnam-central-coast": "Centrale kust",
+        "vietnam-central-highlands": "Centrale Hooglanden",
+        "vietnam-northern-mountains": "Noordelijk bergland"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1021,7 +1029,8 @@
           "filipino": "Filipijnse recepten",
           "thai": "Thaise recepten",
           "malaysian-singaporean": "Recepten uit Maleisië en Singapore",
-          "brazilian": "Braziliaanse recepten"
+          "brazilian": "Braziliaanse recepten",
+          "vietnamese": "Vietnamese recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

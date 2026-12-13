@@ -746,7 +746,8 @@
         "filipino": "Philippines",
         "thai": "Thái Lan",
         "malaysian-singaporean": "Malaysia và Singapore",
-        "brazilian": "Brazil"
+        "brazilian": "Brazil",
+        "vietnamese": "Việt Nam"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "Rio de Janeiro và Espírito Santo",
         "centro-oeste": "Vùng Trung Tây",
         "southern-brazil": "Rio Grande do Sul và miền Nam",
-        "brazilian-amazon": "Amazon"
+        "brazilian-amazon": "Amazon",
+        "saigon-southeast": "Sài Gòn và Đông Nam Bộ",
+        "hanoi-north": "Hà Nội và miền Bắc",
+        "hue": "Huế",
+        "mekong-delta": "Đồng bằng sông Cửu Long",
+        "vietnam-central-coast": "Duyên hải miền Trung",
+        "vietnam-central-highlands": "Tây Nguyên",
+        "vietnam-northern-mountains": "Miền núi phía Bắc"
       },
       "course": {
         "main": "Món chính",
@@ -1021,7 +1029,8 @@
           "filipino": "Công thức món Philippines",
           "thai": "Công thức món Thái",
           "malaysian-singaporean": "Công thức món Malaysia và Singapore",
-          "brazilian": "Công thức món Brazil"
+          "brazilian": "Công thức món Brazil",
+          "vietnamese": "Công thức món Việt"
         },
         "course": {
           "main": "Món chính",

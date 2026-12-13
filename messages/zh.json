@@ -746,7 +746,8 @@
         "filipino": "菲律宾菜",
         "thai": "泰国菜",
         "malaysian-singaporean": "马来西亚和新加坡",
-        "brazilian": "巴西菜"
+        "brazilian": "巴西菜",
+        "vietnamese": "越南菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "里约热内卢和圣埃斯皮里图",
         "centro-oeste": "中西部",
         "southern-brazil": "南里奥格兰德和南部",
-        "brazilian-amazon": "亚马孙"
+        "brazilian-amazon": "亚马孙",
+        "saigon-southeast": "西贡和东南部",
+        "hanoi-north": "河内和北部",
+        "hue": "顺化",
+        "mekong-delta": "湄公河三角洲",
+        "vietnam-central-coast": "中部沿海",
+        "vietnam-central-highlands": "西原",
+        "vietnam-northern-mountains": "北部山区"
       },
       "course": {
         "main": "主菜",
@@ -1021,7 +1029,8 @@
           "filipino": "菲律宾食谱",
           "thai": "泰国食谱",
           "malaysian-singaporean": "马来西亚和新加坡食谱",
-          "brazilian": "巴西食谱"
+          "brazilian": "巴西食谱",
+          "vietnamese": "越南食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -746,7 +746,8 @@
         "filipino": "フィリピン料理",
         "thai": "タイ料理",
         "malaysian-singaporean": "マレーシア・シンガポール",
-        "brazilian": "ブラジル料理"
+        "brazilian": "ブラジル料理",
+        "vietnamese": "ベトナム料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -943,7 +944,14 @@
         "rio-espirito-santo": "リオデジャネイロとエスピリトサント",
         "centro-oeste": "中西部",
         "southern-brazil": "リオグランデ・ド・スルと南部",
-        "brazilian-amazon": "アマゾン"
+        "brazilian-amazon": "アマゾン",
+        "saigon-southeast": "サイゴンと南東部",
+        "hanoi-north": "ハノイと北部",
+        "hue": "フエ",
+        "mekong-delta": "メコンデルタ",
+        "vietnam-central-coast": "中部沿岸",
+        "vietnam-central-highlands": "中部高原",
+        "vietnam-northern-mountains": "北部山岳地帯"
       },
       "course": {
         "main": "メイン",
@@ -1021,7 +1029,8 @@
           "filipino": "フィリピン料理レシピ",
           "thai": "タイ料理レシピ",
           "malaysian-singaporean": "マレーシア・シンガポール料理レシピ",
-          "brazilian": "ブラジル料理レシピ"
+          "brazilian": "ブラジル料理レシピ",
+          "vietnamese": "ベトナム料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
