@@ -749,7 +749,8 @@
         "brazilian": "Brazil",
         "vietnamese": "Việt Nam",
         "caribbean": "Caribe",
-        "new-zealand": "New Zealand"
+        "new-zealand": "New Zealand",
+        "peruvian": "Peru"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato và Bay of Plenty",
         "wellington-lower-north-island": "Wellington và phía nam Đảo Bắc",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima và duyên hải trung tâm",
+        "peruvian-andes": "Andes",
+        "peruvian-north-coast": "Duyên hải phía Bắc",
+        "arequipa-south": "Arequipa và phía Nam",
+        "peruvian-amazon": "Amazon"
       },
       "course": {
         "main": "Món chính",
@@ -1051,7 +1057,8 @@
           "brazilian": "Công thức món Brazil",
           "vietnamese": "Công thức món Việt",
           "caribbean": "Công thức món Caribe",
-          "new-zealand": "Công thức món New Zealand"
+          "new-zealand": "Công thức món New Zealand",
+          "peruvian": "Công thức món Peru"
         },
         "course": {
           "main": "Món chính",

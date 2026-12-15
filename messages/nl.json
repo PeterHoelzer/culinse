@@ -749,7 +749,8 @@
         "brazilian": "Braziliaans",
         "vietnamese": "Vietnamees",
         "caribbean": "Caribisch",
-        "new-zealand": "Nieuw-Zeelands"
+        "new-zealand": "Nieuw-Zeelands",
+        "peruvian": "Peruaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato en Bay of Plenty",
         "wellington-lower-north-island": "Wellington en het zuiden van het Noordereiland",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima en de centrale kust",
+        "peruvian-andes": "Andes",
+        "peruvian-north-coast": "Noordkust",
+        "arequipa-south": "Arequipa en het zuiden",
+        "peruvian-amazon": "Amazonegebied"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1051,7 +1057,8 @@
           "brazilian": "Braziliaanse recepten",
           "vietnamese": "Vietnamese recepten",
           "caribbean": "Caribische recepten",
-          "new-zealand": "Nieuw-Zeelandse recepten"
+          "new-zealand": "Nieuw-Zeelandse recepten",
+          "peruvian": "Peruaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -749,7 +749,8 @@
         "brazilian": "巴西菜",
         "vietnamese": "越南菜",
         "caribbean": "加勒比菜",
-        "new-zealand": "新西兰菜"
+        "new-zealand": "新西兰菜",
+        "peruvian": "秘鲁菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -970,7 +971,12 @@
         "otago": "奥塔哥",
         "waikato-bay-of-plenty": "怀卡托和丰盛湾",
         "wellington-lower-north-island": "惠灵顿和北岛南部",
-        "new-zealand-west-coast": "西海岸"
+        "new-zealand-west-coast": "西海岸",
+        "lima-central-coast": "利马和中部海岸",
+        "peruvian-andes": "安第斯山区",
+        "peruvian-north-coast": "北部海岸",
+        "arequipa-south": "阿雷基帕和南部",
+        "peruvian-amazon": "亚马孙"
       },
       "course": {
         "main": "主菜",
@@ -1051,7 +1057,8 @@
           "brazilian": "巴西食谱",
           "vietnamese": "越南食谱",
           "caribbean": "加勒比食谱",
-          "new-zealand": "新西兰食谱"
+          "new-zealand": "新西兰食谱",
+          "peruvian": "秘鲁食谱"
         },
         "course": {
           "main": "主菜食谱",

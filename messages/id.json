@@ -749,7 +749,8 @@
         "brazilian": "Brasil",
         "vietnamese": "Vietnam",
         "caribbean": "Karibia",
-        "new-zealand": "Selandia Baru"
+        "new-zealand": "Selandia Baru",
+        "peruvian": "Peru"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato dan Bay of Plenty",
         "wellington-lower-north-island": "Wellington dan Pulau Utara bagian selatan",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima dan pesisir tengah",
+        "peruvian-andes": "Andes",
+        "peruvian-north-coast": "Pesisir utara",
+        "arequipa-south": "Arequipa dan selatan",
+        "peruvian-amazon": "Amazon"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1051,7 +1057,8 @@
           "brazilian": "Resep masakan Brasil",
           "vietnamese": "Resep masakan Vietnam",
           "caribbean": "Resep masakan Karibia",
-          "new-zealand": "Resep masakan Selandia Baru"
+          "new-zealand": "Resep masakan Selandia Baru",
+          "peruvian": "Resep masakan Peru"
         },
         "course": {
           "main": "Hidangan utama",

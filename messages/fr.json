@@ -749,7 +749,8 @@
         "brazilian": "Brésilienne",
         "vietnamese": "Vietnamienne",
         "caribbean": "Caribéenne",
-        "new-zealand": "Néo-zélandaise"
+        "new-zealand": "Néo-zélandaise",
+        "peruvian": "Péruvienne"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato et Bay of Plenty",
         "wellington-lower-north-island": "Wellington et le sud de l'île du Nord",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima et la côte centrale",
+        "peruvian-andes": "Andes",
+        "peruvian-north-coast": "Côte nord",
+        "arequipa-south": "Arequipa et le sud",
+        "peruvian-amazon": "Amazonie"
       },
       "course": {
         "main": "Plat principal",
@@ -1051,7 +1057,8 @@
           "brazilian": "Recettes brésiliennes",
           "vietnamese": "Recettes vietnamiennes",
           "caribbean": "Recettes caribéennes",
-          "new-zealand": "Recettes néo-zélandaises"
+          "new-zealand": "Recettes néo-zélandaises",
+          "peruvian": "Recettes péruviennes"
         },
         "course": {
           "main": "Plats principaux",

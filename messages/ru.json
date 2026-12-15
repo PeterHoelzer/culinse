@@ -749,7 +749,8 @@
         "brazilian": "Бразильская",
         "vietnamese": "Вьетнамская",
         "caribbean": "Карибская",
-        "new-zealand": "Новозеландская"
+        "new-zealand": "Новозеландская",
+        "peruvian": "Перуанская"
       },
       "region": {
         "macedonia": "Македония",
@@ -970,7 +971,12 @@
         "otago": "Отаго",
         "waikato-bay-of-plenty": "Уаикато и Бей-оф-Пленти",
         "wellington-lower-north-island": "Веллингтон и юг Северного острова",
-        "new-zealand-west-coast": "Уэст-Кост"
+        "new-zealand-west-coast": "Уэст-Кост",
+        "lima-central-coast": "Лима и центральное побережье",
+        "peruvian-andes": "Анды",
+        "peruvian-north-coast": "Северное побережье",
+        "arequipa-south": "Арекипа и юг",
+        "peruvian-amazon": "Амазония"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1051,7 +1057,8 @@
           "brazilian": "Бразильские рецепты",
           "vietnamese": "Вьетнамские рецепты",
           "caribbean": "Карибские рецепты",
-          "new-zealand": "Новозеландские рецепты"
+          "new-zealand": "Новозеландские рецепты",
+          "peruvian": "Перуанские рецепты"
         },
         "course": {
           "main": "Основные блюда",

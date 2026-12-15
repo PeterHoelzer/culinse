@@ -749,7 +749,8 @@
         "brazilian": "Brazilská",
         "vietnamese": "Vietnamská",
         "caribbean": "Karibská",
-        "new-zealand": "Novozélandská"
+        "new-zealand": "Novozélandská",
+        "peruvian": "Peruánská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato a Bay of Plenty",
         "wellington-lower-north-island": "Wellington a jih Severního ostrova",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima a střední pobřeží",
+        "peruvian-andes": "Andy",
+        "peruvian-north-coast": "Severní pobřeží",
+        "arequipa-south": "Arequipa a jih",
+        "peruvian-amazon": "Amazonie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1051,7 +1057,8 @@
           "brazilian": "Brazilská kuchyně",
           "vietnamese": "Vietnamská kuchyně",
           "caribbean": "Karibská kuchyně",
-          "new-zealand": "Novozélandská kuchyně"
+          "new-zealand": "Novozélandská kuchyně",
+          "peruvian": "Peruánská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

@@ -749,7 +749,8 @@
         "brazilian": "Brezilya",
         "vietnamese": "Vietnam",
         "caribbean": "Karayip",
-        "new-zealand": "Yeni Zelanda"
+        "new-zealand": "Yeni Zelanda",
+        "peruvian": "Peru"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -970,7 +971,12 @@
         "otago": "Otago",
         "waikato-bay-of-plenty": "Waikato ve Bay of Plenty",
         "wellington-lower-north-island": "Wellington ve Kuzey Adası'nın güneyi",
-        "new-zealand-west-coast": "West Coast"
+        "new-zealand-west-coast": "West Coast",
+        "lima-central-coast": "Lima ve orta kıyı",
+        "peruvian-andes": "And Dağları",
+        "peruvian-north-coast": "Kuzey kıyısı",
+        "arequipa-south": "Arequipa ve güney",
+        "peruvian-amazon": "Amazon"
       },
       "course": {
         "main": "Ana yemek",
@@ -1051,7 +1057,8 @@
           "brazilian": "Brezilya tarifleri",
           "vietnamese": "Vietnam tarifleri",
           "caribbean": "Karayip tarifleri",
-          "new-zealand": "Yeni Zelanda tarifleri"
+          "new-zealand": "Yeni Zelanda tarifleri",
+          "peruvian": "Peru tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -749,7 +749,8 @@
         "brazilian": "ブラジル料理",
         "vietnamese": "ベトナム料理",
         "caribbean": "カリブ料理",
-        "new-zealand": "ニュージーランド料理"
+        "new-zealand": "ニュージーランド料理",
+        "peruvian": "ペルー料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -970,7 +971,12 @@
         "otago": "オタゴ",
         "waikato-bay-of-plenty": "ワイカトとベイ・オブ・プレンティ",
         "wellington-lower-north-island": "ウェリントンと北島南部",
-        "new-zealand-west-coast": "ウェストコースト"
+        "new-zealand-west-coast": "ウェストコースト",
+        "lima-central-coast": "リマと中部海岸",
+        "peruvian-andes": "アンデス",
+        "peruvian-north-coast": "北部海岸",
+        "arequipa-south": "アレキパと南部",
+        "peruvian-amazon": "アマゾン"
       },
       "course": {
         "main": "メイン",
@@ -1051,7 +1057,8 @@
           "brazilian": "ブラジル料理レシピ",
           "vietnamese": "ベトナム料理レシピ",
           "caribbean": "カリブ料理レシピ",
-          "new-zealand": "ニュージーランド料理レシピ"
+          "new-zealand": "ニュージーランド料理レシピ",
+          "peruvian": "ペルー料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

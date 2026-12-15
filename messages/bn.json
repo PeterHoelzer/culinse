@@ -749,7 +749,8 @@
         "brazilian": "ব্রাজিলিয়ান",
         "vietnamese": "ভিয়েতনামি",
         "caribbean": "ক্যারিবীয়",
-        "new-zealand": "নিউজিল্যান্ডীয়"
+        "new-zealand": "নিউজিল্যান্ডীয়",
+        "peruvian": "পেরুভীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -970,7 +971,12 @@
         "otago": "ওটাগো",
         "waikato-bay-of-plenty": "ওয়াইকাটো ও বে অব প্লেন্টি",
         "wellington-lower-north-island": "ওয়েলিংটন ও উত্তর দ্বীপের দক্ষিণাংশ",
-        "new-zealand-west-coast": "ওয়েস্ট কোস্ট"
+        "new-zealand-west-coast": "ওয়েস্ট কোস্ট",
+        "lima-central-coast": "লিমা ও মধ্য উপকূল",
+        "peruvian-andes": "আন্দিজ",
+        "peruvian-north-coast": "উত্তর উপকূল",
+        "arequipa-south": "আরেকিপা ও দক্ষিণাঞ্চল",
+        "peruvian-amazon": "আমাজন"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1051,7 +1057,8 @@
           "brazilian": "ব্রাজিলিয়ান রেসিপি",
           "vietnamese": "ভিয়েতনামি রেসিপি",
           "caribbean": "ক্যারিবীয় রেসিপি",
-          "new-zealand": "নিউজিল্যান্ডীয় রেসিপি"
+          "new-zealand": "নিউজিল্যান্ডীয় রেসিপি",
+          "peruvian": "পেরুভীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",
