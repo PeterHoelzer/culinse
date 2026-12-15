@@ -747,7 +747,8 @@
         "thai": "Thaïlandaise",
         "malaysian-singaporean": "Malaisie et Singapour",
         "brazilian": "Brésilienne",
-        "vietnamese": "Vietnamienne"
+        "vietnamese": "Vietnamienne",
+        "caribbean": "Caribéenne"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -951,7 +952,14 @@
         "mekong-delta": "Delta du Mékong",
         "vietnam-central-coast": "Côte centrale",
         "vietnam-central-highlands": "Hauts Plateaux du Centre",
-        "vietnam-northern-mountains": "Montagnes du Nord"
+        "vietnam-northern-mountains": "Montagnes du Nord",
+        "jamaica": "Jamaïque",
+        "cuba": "Cuba",
+        "trinidad-and-tobago": "Trinité-et-Tobago",
+        "puerto-rico": "Porto Rico",
+        "haiti": "Haïti",
+        "dominican-republic": "République dominicaine",
+        "barbados": "Barbade"
       },
       "course": {
         "main": "Plat principal",
@@ -1030,7 +1038,8 @@
           "thai": "Recettes thaïlandaises",
           "malaysian-singaporean": "Recettes de Malaisie et de Singapour",
           "brazilian": "Recettes brésiliennes",
-          "vietnamese": "Recettes vietnamiennes"
+          "vietnamese": "Recettes vietnamiennes",
+          "caribbean": "Recettes caribéennes"
         },
         "course": {
           "main": "Plats principaux",

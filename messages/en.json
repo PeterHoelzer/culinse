@@ -747,7 +747,8 @@
         "thai": "Thai",
         "malaysian-singaporean": "Malaysia and Singapore",
         "brazilian": "Brazilian",
-        "vietnamese": "Vietnamese"
+        "vietnamese": "Vietnamese",
+        "caribbean": "Caribbean"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -951,7 +952,14 @@
         "mekong-delta": "Mekong Delta",
         "vietnam-central-coast": "Central Coast",
         "vietnam-central-highlands": "Central Highlands",
-        "vietnam-northern-mountains": "Northern Mountains"
+        "vietnam-northern-mountains": "Northern Mountains",
+        "jamaica": "Jamaica",
+        "cuba": "Cuba",
+        "trinidad-and-tobago": "Trinidad and Tobago",
+        "puerto-rico": "Puerto Rico",
+        "haiti": "Haiti",
+        "dominican-republic": "Dominican Republic",
+        "barbados": "Barbados"
       },
       "course": {
         "main": "Main course",
@@ -1030,7 +1038,8 @@
           "thai": "Thai recipes",
           "malaysian-singaporean": "Recipes from Malaysia and Singapore",
           "brazilian": "Brazilian recipes",
-          "vietnamese": "Vietnamese recipes"
+          "vietnamese": "Vietnamese recipes",
+          "caribbean": "Caribbean recipes"
         },
         "course": {
           "main": "Main courses",

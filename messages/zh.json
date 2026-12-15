@@ -747,7 +747,8 @@
         "thai": "泰国菜",
         "malaysian-singaporean": "马来西亚和新加坡",
         "brazilian": "巴西菜",
-        "vietnamese": "越南菜"
+        "vietnamese": "越南菜",
+        "caribbean": "加勒比菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -951,7 +952,14 @@
         "mekong-delta": "湄公河三角洲",
         "vietnam-central-coast": "中部沿海",
         "vietnam-central-highlands": "西原",
-        "vietnam-northern-mountains": "北部山区"
+        "vietnam-northern-mountains": "北部山区",
+        "jamaica": "牙买加",
+        "cuba": "古巴",
+        "trinidad-and-tobago": "特立尼达和多巴哥",
+        "puerto-rico": "波多黎各",
+        "haiti": "海地",
+        "dominican-republic": "多米尼加共和国",
+        "barbados": "巴巴多斯"
       },
       "course": {
         "main": "主菜",
@@ -1030,7 +1038,8 @@
           "thai": "泰国食谱",
           "malaysian-singaporean": "马来西亚和新加坡食谱",
           "brazilian": "巴西食谱",
-          "vietnamese": "越南食谱"
+          "vietnamese": "越南食谱",
+          "caribbean": "加勒比食谱"
         },
         "course": {
           "main": "主菜食谱",

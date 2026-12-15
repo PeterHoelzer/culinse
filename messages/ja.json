@@ -747,7 +747,8 @@
         "thai": "タイ料理",
         "malaysian-singaporean": "マレーシア・シンガポール",
         "brazilian": "ブラジル料理",
-        "vietnamese": "ベトナム料理"
+        "vietnamese": "ベトナム料理",
+        "caribbean": "カリブ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -951,7 +952,14 @@
         "mekong-delta": "メコンデルタ",
         "vietnam-central-coast": "中部沿岸",
         "vietnam-central-highlands": "中部高原",
-        "vietnam-northern-mountains": "北部山岳地帯"
+        "vietnam-northern-mountains": "北部山岳地帯",
+        "jamaica": "ジャマイカ",
+        "cuba": "キューバ",
+        "trinidad-and-tobago": "トリニダード・トバゴ",
+        "puerto-rico": "プエルトリコ",
+        "haiti": "ハイチ",
+        "dominican-republic": "ドミニカ共和国",
+        "barbados": "バルバドス"
       },
       "course": {
         "main": "メイン",
@@ -1030,7 +1038,8 @@
           "thai": "タイ料理レシピ",
           "malaysian-singaporean": "マレーシア・シンガポール料理レシピ",
           "brazilian": "ブラジル料理レシピ",
-          "vietnamese": "ベトナム料理レシピ"
+          "vietnamese": "ベトナム料理レシピ",
+          "caribbean": "カリブ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

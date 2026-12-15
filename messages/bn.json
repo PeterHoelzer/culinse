@@ -747,7 +747,8 @@
         "thai": "থাই",
         "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর",
         "brazilian": "ব্রাজিলিয়ান",
-        "vietnamese": "ভিয়েতনামি"
+        "vietnamese": "ভিয়েতনামি",
+        "caribbean": "ক্যারিবীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -951,7 +952,14 @@
         "mekong-delta": "মেকং বদ্বীপ",
         "vietnam-central-coast": "মধ্য উপকূল",
         "vietnam-central-highlands": "মধ্য উচ্চভূমি",
-        "vietnam-northern-mountains": "উত্তরের পার্বত্য অঞ্চল"
+        "vietnam-northern-mountains": "উত্তরের পার্বত্য অঞ্চল",
+        "jamaica": "জ্যামাইকা",
+        "cuba": "কিউবা",
+        "trinidad-and-tobago": "ত্রিনিদাদ ও টোবাগো",
+        "puerto-rico": "পুয়ের্তো রিকো",
+        "haiti": "হাইতি",
+        "dominican-republic": "ডোমিনিকান প্রজাতন্ত্র",
+        "barbados": "বার্বাডোস"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1030,7 +1038,8 @@
           "thai": "থাই রেসিপি",
           "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি",
           "brazilian": "ব্রাজিলিয়ান রেসিপি",
-          "vietnamese": "ভিয়েতনামি রেসিপি"
+          "vietnamese": "ভিয়েতনামি রেসিপি",
+          "caribbean": "ক্যারিবীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

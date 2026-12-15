@@ -747,7 +747,8 @@
         "thai": "Thajská",
         "malaysian-singaporean": "Malajsie a Singapur",
         "brazilian": "Brazilská",
-        "vietnamese": "Vietnamská"
+        "vietnamese": "Vietnamská",
+        "caribbean": "Karibská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -951,7 +952,14 @@
         "mekong-delta": "Delta Mekongu",
         "vietnam-central-coast": "Střední pobřeží",
         "vietnam-central-highlands": "Centrální vysočina",
-        "vietnam-northern-mountains": "Severní hory"
+        "vietnam-northern-mountains": "Severní hory",
+        "jamaica": "Jamajka",
+        "cuba": "Kuba",
+        "trinidad-and-tobago": "Trinidad a Tobago",
+        "puerto-rico": "Portoriko",
+        "haiti": "Haiti",
+        "dominican-republic": "Dominikánská republika",
+        "barbados": "Barbados"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1030,7 +1038,8 @@
           "thai": "Thajská kuchyně",
           "malaysian-singaporean": "Kuchyně Malajsie a Singapuru",
           "brazilian": "Brazilská kuchyně",
-          "vietnamese": "Vietnamská kuchyně"
+          "vietnamese": "Vietnamská kuchyně",
+          "caribbean": "Karibská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

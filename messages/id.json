@@ -747,7 +747,8 @@
         "thai": "Thailand",
         "malaysian-singaporean": "Malaysia dan Singapura",
         "brazilian": "Brasil",
-        "vietnamese": "Vietnam"
+        "vietnamese": "Vietnam",
+        "caribbean": "Karibia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -951,7 +952,14 @@
         "mekong-delta": "Delta Mekong",
         "vietnam-central-coast": "Pesisir Tengah",
         "vietnam-central-highlands": "Dataran Tinggi Tengah",
-        "vietnam-northern-mountains": "Pegunungan Utara"
+        "vietnam-northern-mountains": "Pegunungan Utara",
+        "jamaica": "Jamaika",
+        "cuba": "Kuba",
+        "trinidad-and-tobago": "Trinidad dan Tobago",
+        "puerto-rico": "Puerto Riko",
+        "haiti": "Haiti",
+        "dominican-republic": "Republik Dominika",
+        "barbados": "Barbados"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1030,7 +1038,8 @@
           "thai": "Resep masakan Thailand",
           "malaysian-singaporean": "Resep masakan Malaysia dan Singapura",
           "brazilian": "Resep masakan Brasil",
-          "vietnamese": "Resep masakan Vietnam"
+          "vietnamese": "Resep masakan Vietnam",
+          "caribbean": "Resep masakan Karibia"
         },
         "course": {
           "main": "Hidangan utama",

@@ -747,7 +747,8 @@
         "thai": "Тайская",
         "malaysian-singaporean": "Малайзия и Сингапур",
         "brazilian": "Бразильская",
-        "vietnamese": "Вьетнамская"
+        "vietnamese": "Вьетнамская",
+        "caribbean": "Карибская"
       },
       "region": {
         "macedonia": "Македония",
@@ -951,7 +952,14 @@
         "mekong-delta": "Дельта Меконга",
         "vietnam-central-coast": "Центральное побережье",
         "vietnam-central-highlands": "Центральное нагорье",
-        "vietnam-northern-mountains": "Горы Севера"
+        "vietnam-northern-mountains": "Горы Севера",
+        "jamaica": "Ямайка",
+        "cuba": "Куба",
+        "trinidad-and-tobago": "Тринидад и Тобаго",
+        "puerto-rico": "Пуэрто-Рико",
+        "haiti": "Гаити",
+        "dominican-republic": "Доминиканская Республика",
+        "barbados": "Барбадос"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1030,7 +1038,8 @@
           "thai": "Тайские рецепты",
           "malaysian-singaporean": "Рецепты Малайзии и Сингапура",
           "brazilian": "Бразильские рецепты",
-          "vietnamese": "Вьетнамские рецепты"
+          "vietnamese": "Вьетнамские рецепты",
+          "caribbean": "Карибские рецепты"
         },
         "course": {
           "main": "Основные блюда",

@@ -747,7 +747,8 @@
         "thai": "Tayland",
         "malaysian-singaporean": "Malezya ve Singapur",
         "brazilian": "Brezilya",
-        "vietnamese": "Vietnam"
+        "vietnamese": "Vietnam",
+        "caribbean": "Karayip"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -951,7 +952,14 @@
         "mekong-delta": "Mekong Deltası",
         "vietnam-central-coast": "Orta Kıyı",
         "vietnam-central-highlands": "Orta Yaylalar",
-        "vietnam-northern-mountains": "Kuzey Dağları"
+        "vietnam-northern-mountains": "Kuzey Dağları",
+        "jamaica": "Jamaika",
+        "cuba": "Küba",
+        "trinidad-and-tobago": "Trinidad ve Tobago",
+        "puerto-rico": "Porto Riko",
+        "haiti": "Haiti",
+        "dominican-republic": "Dominik Cumhuriyeti",
+        "barbados": "Barbados"
       },
       "course": {
         "main": "Ana yemek",
@@ -1030,7 +1038,8 @@
           "thai": "Tayland tarifleri",
           "malaysian-singaporean": "Malezya ve Singapur tarifleri",
           "brazilian": "Brezilya tarifleri",
-          "vietnamese": "Vietnam tarifleri"
+          "vietnamese": "Vietnam tarifleri",
+          "caribbean": "Karayip tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

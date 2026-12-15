@@ -747,7 +747,8 @@
         "thai": "Thái Lan",
         "malaysian-singaporean": "Malaysia và Singapore",
         "brazilian": "Brazil",
-        "vietnamese": "Việt Nam"
+        "vietnamese": "Việt Nam",
+        "caribbean": "Caribe"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -951,7 +952,14 @@
         "mekong-delta": "Đồng bằng sông Cửu Long",
         "vietnam-central-coast": "Duyên hải miền Trung",
         "vietnam-central-highlands": "Tây Nguyên",
-        "vietnam-northern-mountains": "Miền núi phía Bắc"
+        "vietnam-northern-mountains": "Miền núi phía Bắc",
+        "jamaica": "Jamaica",
+        "cuba": "Cuba",
+        "trinidad-and-tobago": "Trinidad và Tobago",
+        "puerto-rico": "Puerto Rico",
+        "haiti": "Haiti",
+        "dominican-republic": "Cộng hòa Dominica",
+        "barbados": "Barbados"
       },
       "course": {
         "main": "Món chính",
@@ -1030,7 +1038,8 @@
           "thai": "Công thức món Thái",
           "malaysian-singaporean": "Công thức món Malaysia và Singapore",
           "brazilian": "Công thức món Brazil",
-          "vietnamese": "Công thức món Việt"
+          "vietnamese": "Công thức món Việt",
+          "caribbean": "Công thức món Caribe"
         },
         "course": {
           "main": "Món chính",
