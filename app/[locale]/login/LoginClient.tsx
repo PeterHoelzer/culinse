@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { createClient } from "@/lib/supabase/client";
-import { Link, useRouter } from "@/lib/navigation";
-import { rememberLoginTarget, safeLoginTarget, splitLocale } from "@/lib/loginRedirect";
+import { Link } from "@/lib/navigation";
+import { openAfterAuthChange, rememberLoginTarget, safeLoginTarget } from "@/lib/loginRedirect";
 import { appleLoginEnabled } from "@/lib/authProviders";
 import { Button, Icon, Input, Notice, Wordmark } from "@/components/ui";
 import AppleSignInButton from "@/components/AppleSignInButton";
@@ -12,7 +12,6 @@ import AppleSignInButton from "@/components/AppleSignInButton";
 export default function LoginClient() {
   const t = useTranslations("login");
   const locale = useLocale();
-  const router = useRouter();
   const [mode, setMode] = useState<"login" | "signup">("login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -76,17 +75,17 @@ export default function LoginClient() {
       if (error) setError(error.message);
       else if (data.session) {
         rememberLoginTarget(null);
-        router.push("/onboarding");
+        openAfterAuthChange(`/${locale}/onboarding`);
+        return;
       } else setMessage("confirm");
     } else {
       const { error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) setError(error.message);
       else {
         rememberLoginTarget(null);
-        // Der router von next-intl stellt die Sprache selbst voran. Deshalb das
-        // Ziel in Sprache und Rest zerlegen, sonst entstünde /de/de/… (404).
-        const { locale, rest } = splitLocale(target ?? "/");
-        router.push(rest, locale ? { locale } : undefined);
+        // Der Knopf bleibt gesperrt, bis die neue Seite da ist.
+        openAfterAuthChange(target ?? `/${locale}`);
+        return;
       }
     }
     setLoading(false);

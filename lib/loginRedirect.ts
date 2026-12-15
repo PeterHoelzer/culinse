@@ -71,3 +71,18 @@ export function rememberLoginTarget(target: string | null): void {
   const base = `${LOGIN_TARGET_COOKIE}=${target ? encodeURIComponent(target) : ""}; Path=/; SameSite=Lax${secure}`;
   document.cookie = `${base}; Max-Age=${target ? LOGIN_TARGET_MAX_AGE : 0}`;
 }
+
+/**
+ * Öffnet nach dem An- oder Abmelden eine Seite und lädt sie dabei ganz neu
+ * (15.12.2026). Mit router.push ging das schief: Next merkt sich im Browser,
+ * wohin eine Adresse geführt hat. Wer als Gast auf „Meine Rezepte“ klickte,
+ * hatte dort „führt zur Anmeldung“ gespeichert und landete auch nach dem
+ * richtigen Passwort wieder auf der Anmeldeseite, ohne dass der Server noch
+ * einmal gefragt wurde. Auf der Startseite blieb nach dem Abmelden außerdem die
+ * Leiste im angemeldeten Zustand stehen. Ein ganzes Neuladen leert beides.
+ *
+ * `path` muss geprüft sein (safeLoginTarget) oder fest im Code stehen.
+ */
+export function openAfterAuthChange(path: string): void {
+  window.location.assign(path);
+}

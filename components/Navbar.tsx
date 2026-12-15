@@ -7,6 +7,7 @@ import type { User } from "@supabase/supabase-js";
 import { Link, usePathname, useRouter } from "@/lib/navigation";
 import { routing } from "@/i18n/routing";
 import { useLoginLink } from "@/lib/useLoginHref";
+import { openAfterAuthChange } from "@/lib/loginRedirect";
 import { Button, Icon, Wordmark } from "@/components/ui";
 
 const navLink = "text-sm font-semibold text-ink hover:underline underline-offset-[3px]";
@@ -42,7 +43,6 @@ export default function Navbar() {
   const t = useTranslations("nav");
   const tBrowse = useTranslations("browse");
   const locale = useLocale();
-  const router = useRouter();
   const login = useLoginLink();
   const [user, setUser] = useState<User | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -74,8 +74,7 @@ export default function Navbar() {
   const handleLogout = async () => {
     const supabase = await loadSupabase();
     await supabase.auth.signOut();
-    setMenuOpen(false);
-    router.push("/");
+    openAfterAuthChange(`/${locale}`);
   };
 
   const close = () => setMenuOpen(false);
