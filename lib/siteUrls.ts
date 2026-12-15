@@ -46,8 +46,19 @@ export function publicOrigin(request: Request): string {
   const url = new URL(request.url);
   const first = (value: string | null) => value?.split(",")[0].trim() || null;
   const host = first(request.headers.get("x-forwarded-host")) ?? first(request.headers.get("host"));
-  if (!host || !/^[a-z0-9.-]+(:\d{1,5})?$/i.test(host)) return url.origin;
+  // Die Kopfzeilen kommen vom Aufrufer. Nur die eigene Adresse und ihre
+  // Unteradressen (sowie der lokale Rechner) sind als Ziel erlaubt; sonst
+  // ließe sich der Rücksprung nach der Anmeldung auf eine fremde Seite lenken
+  // (13.12.2026). Im Zweifel gilt die eingetragene Adresse der Website.
+  if (!host || !/^[a-z0-9.-]+(:\d{1,5})?$/i.test(host) || !isOwnHost(host)) return SITE_URL;
   const forwardedProto = first(request.headers.get("x-forwarded-proto"));
   const proto = forwardedProto === "http" || forwardedProto === "https" ? forwardedProto : url.protocol.replace(":", "");
   return `${proto}://${host}`;
+}
+
+/** Gehört ein Host (mit oder ohne Port) zur eigenen Website? */
+function isOwnHost(hostWithPort: string): boolean {
+  const host = hostWithPort.replace(/:\d{1,5}$/, "").toLowerCase();
+  const site = new URL(SITE_URL).hostname.toLowerCase();
+  return host === site || host.endsWith(`.${site}`) || host === "localhost" || host === "127.0.0.1";
 }

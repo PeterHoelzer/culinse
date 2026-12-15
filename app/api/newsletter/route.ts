@@ -6,13 +6,17 @@ import { allowRequest, clientIp, tooManyRequests } from "@/lib/rateLimit";
 function createAdminClient() {
   return createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!
+    process.env.SUPABASE_SERVICE_ROLE_KEY!,
+    { auth: { persistSession: false, autoRefreshToken: false } }
   );
 }
 
 export async function POST(req: NextRequest) {
   // Ohne Anmeldung erreichbar: höchstens 5 Eintragungen je Stunde von einer Adresse.
   if (!allowRequest("newsletter", clientIp(req.headers), 5, 60 * 60_000)) return tooManyRequests();
+  // Und insgesamt höchstens 60 je Stunde: Mehr Eintragungen gibt es ehrlich
+  // nicht, alles darüber ist Flutung über viele Adressen (13.12.2026).
+  if (!allowRequest("newsletter-gesamt", "alle", 60, 60 * 60_000)) return tooManyRequests();
 
   let email: unknown;
   try {

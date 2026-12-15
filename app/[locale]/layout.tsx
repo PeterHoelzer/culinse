@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Fraunces, Source_Sans_3 } from "next/font/google";
-import { Analytics } from "@vercel/analytics/react";
 import { SUPABASE_ORIGIN } from "@/lib/siteUrls";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
@@ -233,8 +232,6 @@ export default async function LocaleLayout({ children, params }: Props) {
         </NextIntlClientProvider>
         {/* Eigene Besucherzählung ohne Cookies; Auswertung unter /de/admin/besucher. */}
         <VisitBeacon />
-        {/* Vercel Web Analytics gibt es nur auf Vercel; auf einem eigenen Server liefe das Skript ins Leere. */}
-        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   );

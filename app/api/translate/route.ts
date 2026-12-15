@@ -12,6 +12,9 @@ function langsFor(targetLang: "de" | "en"): { source: "EN" | "DE"; target: "EN" 
 }
 
 export async function POST(request: NextRequest) {
+  // Zusätzlich zur Bremse je Adresse eine Gesamtbremse: mehr als 3.000 Aufrufe
+  // je Stunde kommen nicht von Lesern, sondern von verteilter Flutung (13.12.2026).
+  if (!allowRequest("translate-gesamt", "alle", 3000, 60 * 60_000)) return tooManyRequests();
   let body: { texts?: unknown; targetLang?: unknown };
   try {
     body = await request.json();

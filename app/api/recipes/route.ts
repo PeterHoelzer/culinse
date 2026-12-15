@@ -1,6 +1,7 @@
 import { nameLangFromTags } from "@/lib/recipeTitle";
 import { NextRequest, NextResponse } from "next/server";
 import { translateSearchQuery } from "@/lib/translateSearchQuery";
+import { allowRequest, clientIp } from "@/lib/rateLimit";
 import { isAirfryerQuery, AIRFRYER_TAG, AIRFRYER_TITLE_OR } from "@/lib/searchSynonyms";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { recipeSourceLabel } from "@/lib/culinse";
@@ -171,7 +172,10 @@ export async function GET(req: NextRequest) {
       } else {
         rows = await run(query);
       }
-      if (!rows.length) {
+      // Eine trefferlose Suche kostet eine Übersetzung bei DeepL. Je Adresse
+      // höchstens 20 davon in zehn Minuten; danach gibt es nur den eigenen
+      // Treffer (keine Fehlermeldung, nur keine Übersetzung) (13.12.2026).
+      if (!rows.length && allowRequest("suche-deepl", clientIp(req.headers), 20, 10 * 60_000)) {
         const translated = await translateSearchQuery(query, l === "de" ? "DE" : "EN");
         if (translated && translated.toLowerCase() !== query.toLowerCase()) {
           rows = await run(translated);

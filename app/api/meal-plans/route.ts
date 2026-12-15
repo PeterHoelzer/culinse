@@ -11,8 +11,14 @@ export async function POST(req: NextRequest) {
   }
 
   // Parse body
-  const body = await req.json();
-  const name = typeof body.name === "string" && body.name.trim() ? body.name.trim() : "My Meal Plan";
+  let body: { name?: unknown; is_active?: unknown };
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 });
+  }
+  const name =
+    typeof body.name === "string" && body.name.trim() ? body.name.trim().slice(0, 100) : "My Meal Plan";
   const isActive = body.is_active === true;
 
   // Create plan

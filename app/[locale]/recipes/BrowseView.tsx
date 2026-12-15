@@ -215,7 +215,7 @@ export default async function BrowseView({ locale, state, landing }: { locale: s
 
   return (
     <div className="flex min-h-screen flex-col bg-surface">
-      {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />}
+      {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026") }} />}
       <Navbar />
       <main className="flex-1">
         <BrowseClient

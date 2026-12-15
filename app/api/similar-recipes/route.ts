@@ -79,10 +79,13 @@ export async function GET(req: NextRequest) {
   const id = searchParams.get("id") || "";
   const lang = searchParams.get("lang") === "de" ? "de" : searchParams.get("lang") === "es" ? "es" : searchParams.get("lang") === "fr" ? "fr" : searchParams.get("lang") === "it" ? "it" : searchParams.get("lang") === "pl" ? "pl" : searchParams.get("lang") === "tr" ? "tr" : searchParams.get("lang") === "nl" ? "nl" : searchParams.get("lang") === "cs" ? "cs" : searchParams.get("lang") === "ru" ? "ru" : searchParams.get("lang") === "pt" ? "pt" : searchParams.get("lang") === "zh" ? "zh" : searchParams.get("lang") === "ja" ? "ja" : searchParams.get("lang") === "id" ? "id" : searchParams.get("lang") === "vi" ? "vi" : searchParams.get("lang") === "bn" ? "bn" : "en";
   const number = Math.min(Math.max(Math.floor(Number(searchParams.get("number")) || 8), 1), 12);
+  // Schlagwörter gehen als Array-Literal an PostgREST: nur Buchstaben, Ziffern,
+  // Leerzeichen und Bindestrich, sonst erzeugen Klammern oder Anführungszeichen
+  // einen Fehler und ein leeres Ergebnis (13.12.2026).
   const tagsParam = (searchParams.get("tags") || "")
     .split(",")
     .map((t) => t.trim().toLowerCase())
-    .filter(Boolean)
+    .filter((t) => t && t.length <= 50 && /^[\p{L}\p{N} -]+$/u.test(t))
     .slice(0, 12);
 
   if (!id) return NextResponse.json({ recipes: [] });
@@ -101,6 +104,9 @@ export async function GET(req: NextRequest) {
         .from("user_recipes")
         .select("title, tags, translation_group")
         .eq("id", currentUuid)
+        // Der Admin-Client umgeht den Zeilenschutz: private Entwürfe dürfen
+        // weder bestätigt noch über ihre Schlagwörter sichtbar werden.
+        .eq("is_public", true)
         .single();
       if (row) {
         const own = Array.isArray(row.tags) ? row.tags.map((t: unknown) => String(t).toLowerCase()) : [];

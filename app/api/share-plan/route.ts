@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { allowRequest, tooManyRequests } from "@/lib/rateLimit";
 import { estimateRecipeCost } from "@/lib/ingredient-prices";
 import { optimizedImageUrl } from "@/lib/imageUrl";
 
@@ -13,6 +14,8 @@ export async function POST(req: NextRequest) {
     const supabase = await createClient();
     const { data: { user } } = await supabase.auth.getUser();
     if (!user) return NextResponse.json({ error: "auth" }, { status: 401 });
+    // Jedes Teilen legt eine Datei in der öffentlichen Ablage an: höchstens 20 je Stunde und Konto (13.12.2026).
+    if (!allowRequest("share-plan", user.id, 20, 60 * 60_000)) return tooManyRequests();
 
     let body: { planId?: string; weekStart?: string; locale?: string };
     try {
@@ -51,10 +54,12 @@ export async function POST(req: NextRequest) {
     let estTotal = 0;
     let pricedRecipes = 0;
     if (uuids.length) {
+      // Der Admin-Client umgeht den Zeilenschutz: nur öffentliche oder eigene Rezepte lesen.
       const { data: recipes } = await admin
         .from("user_recipes")
         .select("id, ingredients, servings")
-        .in("id", uuids);
+        .in("id", uuids)
+        .or(`is_public.eq.true,user_id.eq.${user.id}`);
       for (const r of recipes ?? []) {
         const ings = (Array.isArray(r.ingredients) ? r.ingredients : []) as { name?: string; amount?: string; unit?: string }[];
         const cost = estimateRecipeCost(

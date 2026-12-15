@@ -7,6 +7,8 @@ import { hasSizedVariants, sizedImageUrl } from "@/lib/imageUrl";
 import { splitTitle } from "@/lib/recipeTitle";
 import { LANDINGS, keysForTags } from "@/lib/browse/facets";
 import { routing } from "@/i18n/routing";
+import { isSafePublicUrl } from "@/lib/ssrfGuard";
+import { isSupabaseHost } from "@/lib/siteUrls";
 
 /*
   Pin-Grafik für Pinterest: /pins/<rezept-id>.png, 1000 × 1500 (2:3).
@@ -97,6 +99,22 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
     .maybeSingle();
   const recipe = data as Row | null;
   if (!recipe || !recipe.is_public || !recipe.image_url) return new Response("Not found", { status: 404 });
+
+  // Das Foto holt der Server selbst ab (ImageResponse lädt <img src>). Die
+  // Bildadresse stammt aus dem Rezept und darf jede http(s)-Adresse sein; ohne
+  // Prüfung ließe sich damit das interne Netz des Servers abfragen. Eigener
+  // Bildspeicher immer, fremde Adressen nur, wenn sie öffentlich auflösen
+  // (gleiche Prüfung wie beim Rezept-Import) (13.12.2026).
+  let imageUrl: URL;
+  try {
+    imageUrl = new URL(recipe.image_url);
+  } catch {
+    return new Response("Not found", { status: 404 });
+  }
+  if (!/^https?:$/.test(imageUrl.protocol)) return new Response("Not found", { status: 404 });
+  if (!isSupabaseHost(imageUrl.hostname) && !(await isSafePublicUrl(imageUrl))) {
+    return new Response("Not found", { status: 404 });
+  }
 
   const locale = (routing.locales as readonly string[]).includes(recipe.language ?? "") ? (recipe.language as string) : "en";
   const [t, tBrowse, colors] = await Promise.all([

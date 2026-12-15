@@ -90,8 +90,10 @@ const securityHeaders = [
   // "allow-popups" lässt die Anmeldung über Google unberührt.
   { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
   // Vercel hat diesen Kopf selbst gesetzt; auf dem eigenen Server muss ihn die
-  // Website mitgeben. Gleicher Wert wie bisher (zwei Jahre, ohne Unteradressen).
-  { key: "Strict-Transport-Security", value: "max-age=63072000" },
+  // Website mitgeben. Zwei Jahre, seit Dezember 2026 auch für alle Unteradressen.
+  // Bewusst ohne "preload": Die Aufnahme in die Vorladeliste der Browser lässt
+  // sich kaum zurücknehmen; das entscheidet Peter getrennt.
+  { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
 ];
 
 const PERSONAL_API = [

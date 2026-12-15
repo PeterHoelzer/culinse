@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { computeUserRecipeNutrition } from "@/lib/userRecipeNutrition";
+import { allowRequest, tooManyRequests } from "@/lib/rateLimit";
 
 // Batch per-recipe nutrition (per serving) for the meal planner's day/week
 // totals. Currently covers Spoonacular recipes (the primary source) via a
@@ -32,6 +33,8 @@ export async function POST(req: NextRequest) {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  // Jeder Aufruf kann Spoonacular und DeepL kosten: höchstens 30 in zehn Minuten je Konto (13.12.2026).
+  if (!allowRequest("nutrition", user.id, 30, 10 * 60_000)) return tooManyRequests();
 
   let body: { recipeIds?: unknown };
   try {

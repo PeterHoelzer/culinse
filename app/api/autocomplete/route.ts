@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { translateSearchQuery } from "@/lib/translateSearchQuery";
 import { isAirfryerQuery, AIRFRYER_TAG } from "@/lib/searchSynonyms";
+import { allowRequest, clientIp } from "@/lib/rateLimit";
 
 // Autocomplete aus dem eigenen Korpus (13.09.2026; vorher Spoonacular).
 export async function GET(req: NextRequest) {
@@ -37,7 +38,9 @@ export async function GET(req: NextRequest) {
     } else {
       titles = await run(query);
     }
-    if (!titles.length) {
+    // Jeder Vorschlag ohne Treffer kostet eine DeepL-Übersetzung: je Adresse
+    // höchstens 20 in zehn Minuten (13.12.2026).
+    if (!titles.length && allowRequest("suche-deepl", clientIp(req.headers), 20, 10 * 60_000)) {
       const translated = await translateSearchQuery(query, l === "de" ? "DE" : "EN");
       if (translated && translated.toLowerCase() !== query.toLowerCase()) {
         titles = await run(translated);

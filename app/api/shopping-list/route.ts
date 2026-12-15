@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { allowRequest, tooManyRequests } from "@/lib/rateLimit";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { translateTexts } from "@/lib/translate";
@@ -671,6 +672,8 @@ export async function POST(req: NextRequest) {
   if (!user) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
+  // Bis zu 21 Fremdabrufe und eine Übersetzung je Aufruf: höchstens 30 in zehn Minuten je Konto (13.12.2026).
+  if (!allowRequest("shopping-list", user.id, 30, 10 * 60_000)) return tooManyRequests();
 
   let body: { recipeIds?: unknown; targets?: unknown; lang?: unknown };
   try {
@@ -698,10 +701,15 @@ export async function POST(req: NextRequest) {
   const userIds   = recipeIds.filter(id => id.startsWith("user_"));
 
   // Per-recipe target servings → scale ingredient amounts (target/original)
-  const targets: Targets =
-    body.targets && typeof body.targets === "object" && !Array.isArray(body.targets)
-      ? (body.targets as Targets)
-      : {};
+  // Nur Ziele für die angefragten Rezepte, nur ganze Zahlen von 1 bis 100;
+  // alles andere (Riesenzahlen, Texte) fällt weg (13.12.2026).
+  const targets: Targets = {};
+  if (body.targets && typeof body.targets === "object" && !Array.isArray(body.targets)) {
+    for (const [key, value] of Object.entries(body.targets as Record<string, unknown>)) {
+      const n = Math.round(Number(value));
+      if (recipeIds.includes(key) && Number.isFinite(n) && n >= 1 && n <= 100) targets[key] = n;
+    }
+  }
   const lang = typeof body.lang === "string" ? body.lang.toLowerCase() : "en";
 
   const [spoonRaw, mealdbRaw, edamamRaw, tastyRaw, userRaw] = await Promise.all([

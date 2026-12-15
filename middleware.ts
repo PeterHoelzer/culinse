@@ -157,7 +157,20 @@ async function proxy(request: NextRequest) {
       (path) => strippedPath === path || strippedPath.startsWith(`${path}/`)
     );
 
-  if (isProtected && !session) {
+  // getSession() liest nur das Cookie, ohne die Unterschrift prüfen zu lassen;
+  // ein selbst gebautes Cookie käme damit an der Weiterleitung vorbei (die
+  // Daten selbst schützt der Zeilenschutz der Datenbank). Für geschützte
+  // Seiten fragt deshalb getUser() beim Anmeldedienst nach; für alle anderen
+  // Seiten bleibt es beim günstigen Cookie-Blick (13.12.2026).
+  let signedIn = Boolean(session);
+  if (isProtected && signedIn) {
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    signedIn = Boolean(user);
+  }
+
+  if (isProtected && !signedIn) {
     // Detect locale from URL or default to "en"
     const localeMatch = pathname.match(localePattern);
     const locale = localeMatch ? localeMatch[1] : "en";
