@@ -291,5 +291,16 @@
   "puerto-rico": "波多黎各用大蕉、大蒜和牛至烹煮。做Mofongo，把炸过的青大蕉与大蒜一起放在研钵中捣碎，再拌入酥脆的五花肉；做Arroz con gandules，把米与木豆、煮熟的火腿和橄榄一起煮熟；做Flan de coco，把鸡蛋、椰奶和加糖炼乳倒在焦糖上，隔水放入烤箱烤熟。",
   "haiti": "海地用苏格兰帽椒、青柠和Epis调味，Epis是加了大蒜和甜椒的香草酱。做Griot，把猪肩肉块用橙汁和Epis煮软，再煎至酥脆；做Soup joumou，把南瓜泥拌入有牛肉、蔬菜和面条的汤里；做Dous makòs，把牛奶和糖熬浓，再把浓稠的糖团分三种颜色层层叠放。",
   "dominican-republic": "多米尼加共和国用青柠、牛至和大蒜调味。做Mangú，把煮熟的青大蕉捣成泥，放上红洋葱、煎奶酪和煎蛋；做La bandera dominicana，把米饭、红豆和炖牛肉并排装在一个盘子里；做Morir soñando，把橙汁拌入冰凉的加糖牛奶，再倒在冰块上。",
-  "barbados": "巴巴多斯用玉米粉、椰子和鱼烹煮。做Cou-cou，把玉米粉和秋葵搅成顺滑结实的糊；做Fish cutter，把炸鱼片、生菜、番茄和黄色辣椒酱夹进软面包；做Conkies，把玉米粉、南瓜、红薯、椰子和葡萄干用香蕉叶包好蒸熟。"
+  "barbados": "巴巴多斯用玉米粉、椰子和鱼烹煮。做Cou-cou，把玉米粉和秋葵搅成顺滑结实的糊；做Fish cutter，把炸鱼片、生菜、番茄和黄色辣椒酱夹进软面包；做Conkies，把玉米粉、南瓜、红薯、椰子和葡萄干用香蕉叶包好蒸熟。",
+  "new-zealand": "新西兰人做菜离不开羊肉、红薯和 Golden Syrup，一种浅色的浓稠糖浆。做 Mince and Cheese Pie 时，把牛肉末和切达奶酪盖上千层酥皮烘烤，做 Sunday Roast Lamb 时，把整只羊腿加蒜和迷迭香放进烤箱烤熟，或者做 Pavlova 时，在烤好的蛋白霜饼上铺满打发的鲜奶油、猕猴桃和百香果。",
+  "auckland": "奥克兰有许多来自萨摩亚、汤加和斐济的家庭。做 Sapasui 时，把粉丝与鸡肉、蔬菜、姜和酱油拌匀，做 Palusami 时，把芋叶或菠菜叶与洋葱和椰浆包成小包放进烤箱烤熟，或者做 Pani Popo 时，把酵母小面包放进甜椰汁里烘烤。",
+  "nelson-marlborough": "尼尔森和马尔堡以贝类和浆果闻名。做 Steamed Green-Lipped Mussels 时，把绿唇贻贝加蒜、欧芹和柠檬蒸熟，做 Battered Scallops 时，把扇贝裹上面糊下热油炸，或者做 Boysenberry Ripple Ice Cream 时，把煮好的波森莓果酱以螺旋状拉进香草冰淇淋里。",
+  "northland": "北地大区位于北岛北部，做菜常用红薯、贝类和树番茄。做 Kūmara Soup 时，把红薯加姜煮软、打成泥，再拌入鲜奶油，做 Tuatua Fritters 时，把切碎的贝肉和小葱拌进面糊炸成饼，或者做 Poached Tamarillos 时，把去皮的树番茄放进肉桂香草糖浆里小火煮。",
+  "southland": "南地大区位于南岛的最南端。做 Cheese Rolls 时，在吐司片上抹切达奶酪、洋葱和淡炼乳拌成的馅，卷起来烤至金黄，做 Pan-Fried Blue Cod 时，用黄油煎鱼片并淋上柠檬酱，或者做 Venison Pie 时，把慢炖的鹿肉和蘑菇填进面皮做成派。",
+  "canterbury": "坎特伯雷位于南岛东海岸，以羊肉闻名。做 Colonial Goose 时，把去骨羊腿填入面包、杏干和蜂蜜，放进烤箱烤熟，做 Crayfish with Garlic Butter 时，把龙虾加蒜香黄油和柠檬放进烤箱焗烤，或者做 Lamb and Mint Pie 时，把羊肉末、豌豆和薄荷盖上千层酥皮烘烤。",
+  "gisborne-hawkes-bay": "吉斯伯恩和霍克斯湾位于北岛东海岸，以水果闻名。做 Apple Shortcake 时，把加肉桂炖软的苹果夹在两层油酥面皮之间烘烤，做 Pork and Pūhā 时，把五花肉和土豆炖煮，最后把菠菜和芝麻菜拌入汤汁，或者做 Plum Sauce 时，把李子与洋葱、麦芽醋和姜一起熬到浓稠。",
+  "otago": "奥塔哥位于南岛南部，以羊肉和杏子闻名。做 Braised Lamb Shanks 时，把羊小腿和番茄、迷迭香放进烤箱炖熟，再捣一份土豆泥搭配，或者做 Apricot Slice 时，把杏干、碾碎的黄油饼干、椰蓉和加糖炼乳拌匀，放进冰箱冷藏凝固。",
+  "waikato-bay-of-plenty": "怀卡托和丰盛湾位于北岛。做 Hāngī 时，把鸡腿、猪颈肉、红薯、南瓜和卷心菜用锡纸包好放进烤箱烤熟，仿照毛利人的地炉做法，或者做 Asparagus Rolls 时，在吐司片上抹奶油奶酪和切达奶酪，卷上绿芦笋，烤至金黄。",
+  "wellington-lower-north-island": "惠灵顿是位于北岛最南端的首都，以城里的咖啡馆闻名。做 Flat White 时，冲一杯双份浓缩咖啡，再倒上带细腻平整奶泡的热牛奶。",
+  "new-zealand-west-coast": "西海岸是南岛雨水充沛的西部海岸。做 Whitebait Fritters 时，把整条的小鱼拌进打散的鸡蛋里，煎成金黄的小饼，淋上柠檬汁，放在涂了黄油的吐司上享用。"
 }
