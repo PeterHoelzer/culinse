@@ -748,7 +748,8 @@
         "malaysian-singaporean": "Malezja i Singapur",
         "brazilian": "Brazylijska",
         "vietnamese": "Wietnamska",
-        "caribbean": "Karaibska"
+        "caribbean": "Karaibska",
+        "new-zealand": "Nowozelandzka"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -959,7 +960,17 @@
         "puerto-rico": "Portoryko",
         "haiti": "Haiti",
         "dominican-republic": "Dominikana",
-        "barbados": "Barbados"
+        "barbados": "Barbados",
+        "auckland": "Auckland",
+        "nelson-marlborough": "Nelson i Marlborough",
+        "northland": "Northland",
+        "southland": "Southland",
+        "canterbury": "Canterbury",
+        "gisborne-hawkes-bay": "Gisborne i Hawke's Bay",
+        "otago": "Otago",
+        "waikato-bay-of-plenty": "Waikato i Bay of Plenty",
+        "wellington-lower-north-island": "Wellington i południe Wyspy Północnej",
+        "new-zealand-west-coast": "West Coast"
       },
       "course": {
         "main": "Danie główne",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "Kuchnia Malezji i Singapuru",
           "brazilian": "Kuchnia brazylijska",
           "vietnamese": "Kuchnia wietnamska",
-          "caribbean": "Kuchnia karaibska"
+          "caribbean": "Kuchnia karaibska",
+          "new-zealand": "Kuchnia nowozelandzka"
         },
         "course": {
           "main": "Dania główne",

@@ -748,7 +748,8 @@
         "malaysian-singaporean": "Малайзия и Сингапур",
         "brazilian": "Бразильская",
         "vietnamese": "Вьетнамская",
-        "caribbean": "Карибская"
+        "caribbean": "Карибская",
+        "new-zealand": "Новозеландская"
       },
       "region": {
         "macedonia": "Македония",
@@ -959,7 +960,17 @@
         "puerto-rico": "Пуэрто-Рико",
         "haiti": "Гаити",
         "dominican-republic": "Доминиканская Республика",
-        "barbados": "Барбадос"
+        "barbados": "Барбадос",
+        "auckland": "Окленд",
+        "nelson-marlborough": "Нельсон и Марлборо",
+        "northland": "Нортленд",
+        "southland": "Саутленд",
+        "canterbury": "Кентербери",
+        "gisborne-hawkes-bay": "Гисборн и Хокс-Бей",
+        "otago": "Отаго",
+        "waikato-bay-of-plenty": "Уаикато и Бей-оф-Пленти",
+        "wellington-lower-north-island": "Веллингтон и юг Северного острова",
+        "new-zealand-west-coast": "Уэст-Кост"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "Рецепты Малайзии и Сингапура",
           "brazilian": "Бразильские рецепты",
           "vietnamese": "Вьетнамские рецепты",
-          "caribbean": "Карибские рецепты"
+          "caribbean": "Карибские рецепты",
+          "new-zealand": "Новозеландские рецепты"
         },
         "course": {
           "main": "Основные блюда",

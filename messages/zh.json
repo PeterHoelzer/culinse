@@ -748,7 +748,8 @@
         "malaysian-singaporean": "马来西亚和新加坡",
         "brazilian": "巴西菜",
         "vietnamese": "越南菜",
-        "caribbean": "加勒比菜"
+        "caribbean": "加勒比菜",
+        "new-zealand": "新西兰菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -959,7 +960,17 @@
         "puerto-rico": "波多黎各",
         "haiti": "海地",
         "dominican-republic": "多米尼加共和国",
-        "barbados": "巴巴多斯"
+        "barbados": "巴巴多斯",
+        "auckland": "奥克兰",
+        "nelson-marlborough": "尼尔森和马尔堡",
+        "northland": "北地大区",
+        "southland": "南地大区",
+        "canterbury": "坎特伯雷",
+        "gisborne-hawkes-bay": "吉斯伯恩和霍克斯湾",
+        "otago": "奥塔哥",
+        "waikato-bay-of-plenty": "怀卡托和丰盛湾",
+        "wellington-lower-north-island": "惠灵顿和北岛南部",
+        "new-zealand-west-coast": "西海岸"
       },
       "course": {
         "main": "主菜",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "马来西亚和新加坡食谱",
           "brazilian": "巴西食谱",
           "vietnamese": "越南食谱",
-          "caribbean": "加勒比食谱"
+          "caribbean": "加勒比食谱",
+          "new-zealand": "新西兰食谱"
         },
         "course": {
           "main": "主菜食谱",

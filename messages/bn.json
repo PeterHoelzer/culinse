@@ -748,7 +748,8 @@
         "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুর",
         "brazilian": "ব্রাজিলিয়ান",
         "vietnamese": "ভিয়েতনামি",
-        "caribbean": "ক্যারিবীয়"
+        "caribbean": "ক্যারিবীয়",
+        "new-zealand": "নিউজিল্যান্ডীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -959,7 +960,17 @@
         "puerto-rico": "পুয়ের্তো রিকো",
         "haiti": "হাইতি",
         "dominican-republic": "ডোমিনিকান প্রজাতন্ত্র",
-        "barbados": "বার্বাডোস"
+        "barbados": "বার্বাডোস",
+        "auckland": "অকল্যান্ড",
+        "nelson-marlborough": "নেলসন ও মার্লবরো",
+        "northland": "নর্থল্যান্ড",
+        "southland": "সাউথল্যান্ড",
+        "canterbury": "ক্যান্টারবেরি",
+        "gisborne-hawkes-bay": "গিসবোর্ন ও হক্স বে",
+        "otago": "ওটাগো",
+        "waikato-bay-of-plenty": "ওয়াইকাটো ও বে অব প্লেন্টি",
+        "wellington-lower-north-island": "ওয়েলিংটন ও উত্তর দ্বীপের দক্ষিণাংশ",
+        "new-zealand-west-coast": "ওয়েস্ট কোস্ট"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "মালয়েশিয়া ও সিঙ্গাপুরের রেসিপি",
           "brazilian": "ব্রাজিলিয়ান রেসিপি",
           "vietnamese": "ভিয়েতনামি রেসিপি",
-          "caribbean": "ক্যারিবীয় রেসিপি"
+          "caribbean": "ক্যারিবীয় রেসিপি",
+          "new-zealand": "নিউজিল্যান্ডীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

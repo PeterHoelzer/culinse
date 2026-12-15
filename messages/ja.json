@@ -748,7 +748,8 @@
         "malaysian-singaporean": "マレーシア・シンガポール",
         "brazilian": "ブラジル料理",
         "vietnamese": "ベトナム料理",
-        "caribbean": "カリブ料理"
+        "caribbean": "カリブ料理",
+        "new-zealand": "ニュージーランド料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -959,7 +960,17 @@
         "puerto-rico": "プエルトリコ",
         "haiti": "ハイチ",
         "dominican-republic": "ドミニカ共和国",
-        "barbados": "バルバドス"
+        "barbados": "バルバドス",
+        "auckland": "オークランド",
+        "nelson-marlborough": "ネルソンとマールボロ",
+        "northland": "ノースランド",
+        "southland": "サウスランド",
+        "canterbury": "カンタベリー",
+        "gisborne-hawkes-bay": "ギズボーンとホークスベイ",
+        "otago": "オタゴ",
+        "waikato-bay-of-plenty": "ワイカトとベイ・オブ・プレンティ",
+        "wellington-lower-north-island": "ウェリントンと北島南部",
+        "new-zealand-west-coast": "ウェストコースト"
       },
       "course": {
         "main": "メイン",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "マレーシア・シンガポール料理レシピ",
           "brazilian": "ブラジル料理レシピ",
           "vietnamese": "ベトナム料理レシピ",
-          "caribbean": "カリブ料理レシピ"
+          "caribbean": "カリブ料理レシピ",
+          "new-zealand": "ニュージーランド料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

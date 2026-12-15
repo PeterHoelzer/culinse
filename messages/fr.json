@@ -748,7 +748,8 @@
         "malaysian-singaporean": "Malaisie et Singapour",
         "brazilian": "Brésilienne",
         "vietnamese": "Vietnamienne",
-        "caribbean": "Caribéenne"
+        "caribbean": "Caribéenne",
+        "new-zealand": "Néo-zélandaise"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -959,7 +960,17 @@
         "puerto-rico": "Porto Rico",
         "haiti": "Haïti",
         "dominican-republic": "République dominicaine",
-        "barbados": "Barbade"
+        "barbados": "Barbade",
+        "auckland": "Auckland",
+        "nelson-marlborough": "Nelson et Marlborough",
+        "northland": "Northland",
+        "southland": "Southland",
+        "canterbury": "Canterbury",
+        "gisborne-hawkes-bay": "Gisborne et Hawke's Bay",
+        "otago": "Otago",
+        "waikato-bay-of-plenty": "Waikato et Bay of Plenty",
+        "wellington-lower-north-island": "Wellington et le sud de l'île du Nord",
+        "new-zealand-west-coast": "West Coast"
       },
       "course": {
         "main": "Plat principal",
@@ -1039,7 +1050,8 @@
           "malaysian-singaporean": "Recettes de Malaisie et de Singapour",
           "brazilian": "Recettes brésiliennes",
           "vietnamese": "Recettes vietnamiennes",
-          "caribbean": "Recettes caribéennes"
+          "caribbean": "Recettes caribéennes",
+          "new-zealand": "Recettes néo-zélandaises"
         },
         "course": {
           "main": "Plats principaux",
