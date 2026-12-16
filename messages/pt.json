@@ -750,7 +750,8 @@
         "vietnamese": "Vietnamita",
         "caribbean": "Caribenha",
         "new-zealand": "Neozelandesa",
-        "peruvian": "Peruana"
+        "peruvian": "Peruana",
+        "argentinian": "Argentina"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andes",
         "peruvian-north-coast": "Costa norte",
         "arequipa-south": "Arequipa e o sul",
-        "peruvian-amazon": "Amazônia"
+        "peruvian-amazon": "Amazônia",
+        "buenos-aires": "Buenos Aires e Rio da Prata",
+        "argentine-northwest": "Noroeste",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Nordeste e Litoral argentino",
+        "patagonia": "Patagônia"
       },
       "course": {
         "main": "Prato principal",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Receitas vietnamitas",
           "caribbean": "Receitas caribenhas",
           "new-zealand": "Receitas neozelandesas",
-          "peruvian": "Receitas peruanas"
+          "peruvian": "Receitas peruanas",
+          "argentinian": "Receitas argentinas"
         },
         "course": {
           "main": "Pratos principais",

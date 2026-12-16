@@ -750,7 +750,8 @@
         "vietnamese": "Vietnam",
         "caribbean": "Karibia",
         "new-zealand": "Selandia Baru",
-        "peruvian": "Peru"
+        "peruvian": "Peru",
+        "argentinian": "Argentina"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andes",
         "peruvian-north-coast": "Pesisir utara",
         "arequipa-south": "Arequipa dan selatan",
-        "peruvian-amazon": "Amazon"
+        "peruvian-amazon": "Amazon",
+        "buenos-aires": "Buenos Aires dan Río de la Plata",
+        "argentine-northwest": "Barat laut",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Timur laut dan Litoral",
+        "patagonia": "Patagonia"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Resep masakan Vietnam",
           "caribbean": "Resep masakan Karibia",
           "new-zealand": "Resep masakan Selandia Baru",
-          "peruvian": "Resep masakan Peru"
+          "peruvian": "Resep masakan Peru",
+          "argentinian": "Resep masakan Argentina"
         },
         "course": {
           "main": "Hidangan utama",

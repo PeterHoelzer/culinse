@@ -750,7 +750,8 @@
         "vietnamese": "Vietnamská",
         "caribbean": "Karibská",
         "new-zealand": "Novozélandská",
-        "peruvian": "Peruánská"
+        "peruvian": "Peruánská",
+        "argentinian": "Argentinská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andy",
         "peruvian-north-coast": "Severní pobřeží",
         "arequipa-south": "Arequipa a jih",
-        "peruvian-amazon": "Amazonie"
+        "peruvian-amazon": "Amazonie",
+        "buenos-aires": "Buenos Aires a Río de la Plata",
+        "argentine-northwest": "Severozápad",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Severovýchod a Litoral",
+        "patagonia": "Patagonie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Vietnamská kuchyně",
           "caribbean": "Karibská kuchyně",
           "new-zealand": "Novozélandská kuchyně",
-          "peruvian": "Peruánská kuchyně"
+          "peruvian": "Peruánská kuchyně",
+          "argentinian": "Argentinská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

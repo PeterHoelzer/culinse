@@ -750,7 +750,8 @@
         "vietnamese": "Việt Nam",
         "caribbean": "Caribe",
         "new-zealand": "New Zealand",
-        "peruvian": "Peru"
+        "peruvian": "Peru",
+        "argentinian": "Argentina"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andes",
         "peruvian-north-coast": "Duyên hải phía Bắc",
         "arequipa-south": "Arequipa và phía Nam",
-        "peruvian-amazon": "Amazon"
+        "peruvian-amazon": "Amazon",
+        "buenos-aires": "Buenos Aires và Río de la Plata",
+        "argentine-northwest": "Tây bắc Argentina",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Đông bắc Argentina và Litoral",
+        "patagonia": "Patagonia"
       },
       "course": {
         "main": "Món chính",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Công thức món Việt",
           "caribbean": "Công thức món Caribe",
           "new-zealand": "Công thức món New Zealand",
-          "peruvian": "Công thức món Peru"
+          "peruvian": "Công thức món Peru",
+          "argentinian": "Công thức món Argentina"
         },
         "course": {
           "main": "Món chính",

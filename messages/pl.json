@@ -750,7 +750,8 @@
         "vietnamese": "Wietnamska",
         "caribbean": "Karaibska",
         "new-zealand": "Nowozelandzka",
-        "peruvian": "Peruwiańska"
+        "peruvian": "Peruwiańska",
+        "argentinian": "Argentyńska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andy",
         "peruvian-north-coast": "Północne wybrzeże",
         "arequipa-south": "Arequipa i południe",
-        "peruvian-amazon": "Amazonia"
+        "peruvian-amazon": "Amazonia",
+        "buenos-aires": "Buenos Aires i Río de la Plata",
+        "argentine-northwest": "Północny zachód",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Północny wschód i Litoral",
+        "patagonia": "Patagonia"
       },
       "course": {
         "main": "Danie główne",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Kuchnia wietnamska",
           "caribbean": "Kuchnia karaibska",
           "new-zealand": "Kuchnia nowozelandzka",
-          "peruvian": "Kuchnia peruwiańska"
+          "peruvian": "Kuchnia peruwiańska",
+          "argentinian": "Kuchnia argentyńska"
         },
         "course": {
           "main": "Dania główne",

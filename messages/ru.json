@@ -750,7 +750,8 @@
         "vietnamese": "Вьетнамская",
         "caribbean": "Карибская",
         "new-zealand": "Новозеландская",
-        "peruvian": "Перуанская"
+        "peruvian": "Перуанская",
+        "argentinian": "Аргентинская"
       },
       "region": {
         "macedonia": "Македония",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Анды",
         "peruvian-north-coast": "Северное побережье",
         "arequipa-south": "Арекипа и юг",
-        "peruvian-amazon": "Амазония"
+        "peruvian-amazon": "Амазония",
+        "buenos-aires": "Буэнос-Айрес и Рио-де-ла-Плата",
+        "argentine-northwest": "Северо-запад",
+        "pampa": "Пампа",
+        "cordoba": "Кордова",
+        "cuyo": "Куйо",
+        "argentine-northeast": "Северо-восток и Литораль",
+        "patagonia": "Патагония"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Вьетнамские рецепты",
           "caribbean": "Карибские рецепты",
           "new-zealand": "Новозеландские рецепты",
-          "peruvian": "Перуанские рецепты"
+          "peruvian": "Перуанские рецепты",
+          "argentinian": "Аргентинские рецепты"
         },
         "course": {
           "main": "Основные блюда",

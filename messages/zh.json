@@ -750,7 +750,8 @@
         "vietnamese": "越南菜",
         "caribbean": "加勒比菜",
         "new-zealand": "新西兰菜",
-        "peruvian": "秘鲁菜"
+        "peruvian": "秘鲁菜",
+        "argentinian": "阿根廷菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -976,7 +977,14 @@
         "peruvian-andes": "安第斯山区",
         "peruvian-north-coast": "北部海岸",
         "arequipa-south": "阿雷基帕和南部",
-        "peruvian-amazon": "亚马孙"
+        "peruvian-amazon": "亚马孙",
+        "buenos-aires": "布宜诺斯艾利斯和拉普拉塔河地区",
+        "argentine-northwest": "西北部",
+        "pampa": "潘帕斯草原",
+        "cordoba": "科尔多瓦",
+        "cuyo": "库约",
+        "argentine-northeast": "东北部和利托拉尔",
+        "patagonia": "巴塔哥尼亚"
       },
       "course": {
         "main": "主菜",
@@ -1058,7 +1066,8 @@
           "vietnamese": "越南食谱",
           "caribbean": "加勒比食谱",
           "new-zealand": "新西兰食谱",
-          "peruvian": "秘鲁食谱"
+          "peruvian": "秘鲁食谱",
+          "argentinian": "阿根廷食谱"
         },
         "course": {
           "main": "主菜食谱",

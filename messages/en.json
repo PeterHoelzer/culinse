@@ -750,7 +750,8 @@
         "vietnamese": "Vietnamese",
         "caribbean": "Caribbean",
         "new-zealand": "New Zealand",
-        "peruvian": "Peruvian"
+        "peruvian": "Peruvian",
+        "argentinian": "Argentinian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andes",
         "peruvian-north-coast": "North coast",
         "arequipa-south": "Arequipa and the south",
-        "peruvian-amazon": "Amazon"
+        "peruvian-amazon": "Amazon",
+        "buenos-aires": "Buenos Aires and Río de la Plata",
+        "argentine-northwest": "Northwest",
+        "pampa": "Pampas",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Northeast and Litoral",
+        "patagonia": "Patagonia"
       },
       "course": {
         "main": "Main course",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Vietnamese recipes",
           "caribbean": "Caribbean recipes",
           "new-zealand": "New Zealand recipes",
-          "peruvian": "Peruvian recipes"
+          "peruvian": "Peruvian recipes",
+          "argentinian": "Argentinian recipes"
         },
         "course": {
           "main": "Main courses",

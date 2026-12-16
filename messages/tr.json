@@ -750,7 +750,8 @@
         "vietnamese": "Vietnam",
         "caribbean": "Karayip",
         "new-zealand": "Yeni Zelanda",
-        "peruvian": "Peru"
+        "peruvian": "Peru",
+        "argentinian": "Arjantin"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -976,7 +977,14 @@
         "peruvian-andes": "And Dağları",
         "peruvian-north-coast": "Kuzey kıyısı",
         "arequipa-south": "Arequipa ve güney",
-        "peruvian-amazon": "Amazon"
+        "peruvian-amazon": "Amazon",
+        "buenos-aires": "Buenos Aires ve Río de la Plata",
+        "argentine-northwest": "Kuzeybatı",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Kuzeydoğu ve Litoral",
+        "patagonia": "Patagonya"
       },
       "course": {
         "main": "Ana yemek",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Vietnam tarifleri",
           "caribbean": "Karayip tarifleri",
           "new-zealand": "Yeni Zelanda tarifleri",
-          "peruvian": "Peru tarifleri"
+          "peruvian": "Peru tarifleri",
+          "argentinian": "Arjantin tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

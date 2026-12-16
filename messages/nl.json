@@ -750,7 +750,8 @@
         "vietnamese": "Vietnamees",
         "caribbean": "Caribisch",
         "new-zealand": "Nieuw-Zeelands",
-        "peruvian": "Peruaans"
+        "peruvian": "Peruaans",
+        "argentinian": "Argentijns"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -976,7 +977,14 @@
         "peruvian-andes": "Andes",
         "peruvian-north-coast": "Noordkust",
         "arequipa-south": "Arequipa en het zuiden",
-        "peruvian-amazon": "Amazonegebied"
+        "peruvian-amazon": "Amazonegebied",
+        "buenos-aires": "Buenos Aires en Río de la Plata",
+        "argentine-northwest": "Noordwesten",
+        "pampa": "Pampa",
+        "cordoba": "Córdoba",
+        "cuyo": "Cuyo",
+        "argentine-northeast": "Noordoosten en Litoral",
+        "patagonia": "Patagonië"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1058,7 +1066,8 @@
           "vietnamese": "Vietnamese recepten",
           "caribbean": "Caribische recepten",
           "new-zealand": "Nieuw-Zeelandse recepten",
-          "peruvian": "Peruaanse recepten"
+          "peruvian": "Peruaanse recepten",
+          "argentinian": "Argentijnse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -750,7 +750,8 @@
         "vietnamese": "ভিয়েতনামি",
         "caribbean": "ক্যারিবীয়",
         "new-zealand": "নিউজিল্যান্ডীয়",
-        "peruvian": "পেরুভীয়"
+        "peruvian": "পেরুভীয়",
+        "argentinian": "আর্জেন্টিনীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -976,7 +977,14 @@
         "peruvian-andes": "আন্দিজ",
         "peruvian-north-coast": "উত্তর উপকূল",
         "arequipa-south": "আরেকিপা ও দক্ষিণাঞ্চল",
-        "peruvian-amazon": "আমাজন"
+        "peruvian-amazon": "আমাজন",
+        "buenos-aires": "বুয়েনস আইরেস ও রিও দে লা প্লাতা",
+        "argentine-northwest": "উত্তর-পশ্চিমাঞ্চল",
+        "pampa": "পাম্পা",
+        "cordoba": "কর্দোবা",
+        "cuyo": "কুইয়ো",
+        "argentine-northeast": "উত্তর-পূর্বাঞ্চল ও লিতোরাল",
+        "patagonia": "পাতাগোনিয়া"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1058,7 +1066,8 @@
           "vietnamese": "ভিয়েতনামি রেসিপি",
           "caribbean": "ক্যারিবীয় রেসিপি",
           "new-zealand": "নিউজিল্যান্ডীয় রেসিপি",
-          "peruvian": "পেরুভীয় রেসিপি"
+          "peruvian": "পেরুভীয় রেসিপি",
+          "argentinian": "আর্জেন্টিনীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",
