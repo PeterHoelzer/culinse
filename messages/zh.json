@@ -751,7 +751,8 @@
         "caribbean": "加勒比菜",
         "new-zealand": "新西兰菜",
         "peruvian": "秘鲁菜",
-        "argentinian": "阿根廷菜"
+        "argentinian": "阿根廷菜",
+        "russian": "俄罗斯菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -984,7 +985,16 @@
         "cordoba": "科尔多瓦",
         "cuyo": "库约",
         "argentine-northeast": "东北部和利托拉尔",
-        "patagonia": "巴塔哥尼亚"
+        "patagonia": "巴塔哥尼亚",
+        "moscow-central": "莫斯科和俄罗斯中部",
+        "russian-northwest": "西北部和圣彼得堡",
+        "russian-north": "俄罗斯北部",
+        "volga": "伏尔加河流域、鞑靼斯坦和巴什科尔托斯坦",
+        "ural": "乌拉尔",
+        "siberia": "西伯利亚",
+        "russian-far-east": "俄罗斯远东",
+        "southern-russia": "俄罗斯南部和顿河地区",
+        "north-caucasus": "北高加索"
       },
       "course": {
         "main": "主菜",
@@ -1067,7 +1077,8 @@
           "caribbean": "加勒比食谱",
           "new-zealand": "新西兰食谱",
           "peruvian": "秘鲁食谱",
-          "argentinian": "阿根廷食谱"
+          "argentinian": "阿根廷食谱",
+          "russian": "俄罗斯食谱"
         },
         "course": {
           "main": "主菜食谱",

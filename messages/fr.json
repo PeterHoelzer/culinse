@@ -751,7 +751,8 @@
         "caribbean": "Caribéenne",
         "new-zealand": "Néo-zélandaise",
         "peruvian": "Péruvienne",
-        "argentinian": "Argentine"
+        "argentinian": "Argentine",
+        "russian": "Russe"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -984,7 +985,16 @@
         "cordoba": "Córdoba",
         "cuyo": "Cuyo",
         "argentine-northeast": "Nord-Est et Litoral",
-        "patagonia": "Patagonie"
+        "patagonia": "Patagonie",
+        "moscow-central": "Moscou et Russie centrale",
+        "russian-northwest": "Nord-Ouest et Saint-Pétersbourg",
+        "russian-north": "Nord de la Russie",
+        "volga": "Volga, Tatarstan et Bachkortostan",
+        "ural": "Oural",
+        "siberia": "Sibérie",
+        "russian-far-east": "Extrême-Orient russe",
+        "southern-russia": "Sud de la Russie et région du Don",
+        "north-caucasus": "Caucase du Nord"
       },
       "course": {
         "main": "Plat principal",
@@ -1067,7 +1077,8 @@
           "caribbean": "Recettes caribéennes",
           "new-zealand": "Recettes néo-zélandaises",
           "peruvian": "Recettes péruviennes",
-          "argentinian": "Recettes argentines"
+          "argentinian": "Recettes argentines",
+          "russian": "Recettes russes"
         },
         "course": {
           "main": "Plats principaux",

@@ -751,7 +751,8 @@
         "caribbean": "Карибская",
         "new-zealand": "Новозеландская",
         "peruvian": "Перуанская",
-        "argentinian": "Аргентинская"
+        "argentinian": "Аргентинская",
+        "russian": "Русская"
       },
       "region": {
         "macedonia": "Македония",
@@ -984,7 +985,16 @@
         "cordoba": "Кордова",
         "cuyo": "Куйо",
         "argentine-northeast": "Северо-восток и Литораль",
-        "patagonia": "Патагония"
+        "patagonia": "Патагония",
+        "moscow-central": "Москва и Центральная Россия",
+        "russian-northwest": "Северо-Запад и Санкт-Петербург",
+        "russian-north": "Русский Север",
+        "volga": "Поволжье, Татарстан и Башкортостан",
+        "ural": "Урал",
+        "siberia": "Сибирь",
+        "russian-far-east": "Дальний Восток",
+        "southern-russia": "Юг России и Дон",
+        "north-caucasus": "Северный Кавказ"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1067,7 +1077,8 @@
           "caribbean": "Карибские рецепты",
           "new-zealand": "Новозеландские рецепты",
           "peruvian": "Перуанские рецепты",
-          "argentinian": "Аргентинские рецепты"
+          "argentinian": "Аргентинские рецепты",
+          "russian": "Русские рецепты"
         },
         "course": {
           "main": "Основные блюда",

@@ -751,7 +751,8 @@
         "caribbean": "ক্যারিবীয়",
         "new-zealand": "নিউজিল্যান্ডীয়",
         "peruvian": "পেরুভীয়",
-        "argentinian": "আর্জেন্টিনীয়"
+        "argentinian": "আর্জেন্টিনীয়",
+        "russian": "রুশ"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -984,7 +985,16 @@
         "cordoba": "কর্দোবা",
         "cuyo": "কুইয়ো",
         "argentine-northeast": "উত্তর-পূর্বাঞ্চল ও লিতোরাল",
-        "patagonia": "পাতাগোনিয়া"
+        "patagonia": "পাতাগোনিয়া",
+        "moscow-central": "মস্কো ও মধ্য রাশিয়া",
+        "russian-northwest": "উত্তর-পশ্চিমাঞ্চল ও সেন্ট পিটার্সবার্গ",
+        "russian-north": "উত্তর রাশিয়া",
+        "volga": "ভোলগা অঞ্চল, তাতারস্তান ও বাশকোর্তোস্তান",
+        "ural": "উরাল",
+        "siberia": "সাইবেরিয়া",
+        "russian-far-east": "রুশ দূরপ্রাচ্য",
+        "southern-russia": "দক্ষিণ রাশিয়া ও দন অঞ্চল",
+        "north-caucasus": "উত্তর ককেশাস"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1067,7 +1077,8 @@
           "caribbean": "ক্যারিবীয় রেসিপি",
           "new-zealand": "নিউজিল্যান্ডীয় রেসিপি",
           "peruvian": "পেরুভীয় রেসিপি",
-          "argentinian": "আর্জেন্টিনীয় রেসিপি"
+          "argentinian": "আর্জেন্টিনীয় রেসিপি",
+          "russian": "রুশ রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

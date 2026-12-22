@@ -751,7 +751,8 @@
         "caribbean": "カリブ料理",
         "new-zealand": "ニュージーランド料理",
         "peruvian": "ペルー料理",
-        "argentinian": "アルゼンチン料理"
+        "argentinian": "アルゼンチン料理",
+        "russian": "ロシア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -984,7 +985,16 @@
         "cordoba": "コルドバ",
         "cuyo": "クージョ",
         "argentine-northeast": "北東部とリトラル",
-        "patagonia": "パタゴニア"
+        "patagonia": "パタゴニア",
+        "moscow-central": "モスクワとロシア中部",
+        "russian-northwest": "北西部とサンクトペテルブルク",
+        "russian-north": "ロシア北部",
+        "volga": "ヴォルガ川流域、タタールスタン、バシコルトスタン",
+        "ural": "ウラル",
+        "siberia": "シベリア",
+        "russian-far-east": "ロシア極東",
+        "southern-russia": "ロシア南部とドン川流域",
+        "north-caucasus": "北コーカサス"
       },
       "course": {
         "main": "メイン",
@@ -1067,7 +1077,8 @@
           "caribbean": "カリブ料理レシピ",
           "new-zealand": "ニュージーランド料理レシピ",
           "peruvian": "ペルー料理レシピ",
-          "argentinian": "アルゼンチン料理レシピ"
+          "argentinian": "アルゼンチン料理レシピ",
+          "russian": "ロシア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

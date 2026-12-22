@@ -751,7 +751,8 @@
         "caribbean": "Karibia",
         "new-zealand": "Selandia Baru",
         "peruvian": "Peru",
-        "argentinian": "Argentina"
+        "argentinian": "Argentina",
+        "russian": "Rusia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -984,7 +985,16 @@
         "cordoba": "Córdoba",
         "cuyo": "Cuyo",
         "argentine-northeast": "Timur laut dan Litoral",
-        "patagonia": "Patagonia"
+        "patagonia": "Patagonia",
+        "moscow-central": "Moskow dan Rusia Tengah",
+        "russian-northwest": "Barat Laut dan Sankt Peterburg",
+        "russian-north": "Rusia Utara",
+        "volga": "Volga, Tatarstan, dan Bashkortostan",
+        "ural": "Ural",
+        "siberia": "Siberia",
+        "russian-far-east": "Timur Jauh Rusia",
+        "southern-russia": "Rusia Selatan dan wilayah Don",
+        "north-caucasus": "Kaukasus Utara"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1067,7 +1077,8 @@
           "caribbean": "Resep masakan Karibia",
           "new-zealand": "Resep masakan Selandia Baru",
           "peruvian": "Resep masakan Peru",
-          "argentinian": "Resep masakan Argentina"
+          "argentinian": "Resep masakan Argentina",
+          "russian": "Resep masakan Rusia"
         },
         "course": {
           "main": "Hidangan utama",

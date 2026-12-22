@@ -751,7 +751,8 @@
         "caribbean": "Karayip",
         "new-zealand": "Yeni Zelanda",
         "peruvian": "Peru",
-        "argentinian": "Arjantin"
+        "argentinian": "Arjantin",
+        "russian": "Rus"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -984,7 +985,16 @@
         "cordoba": "Córdoba",
         "cuyo": "Cuyo",
         "argentine-northeast": "Kuzeydoğu ve Litoral",
-        "patagonia": "Patagonya"
+        "patagonia": "Patagonya",
+        "moscow-central": "Moskova ve Orta Rusya",
+        "russian-northwest": "Kuzeybatı ve Sankt-Peterburg",
+        "russian-north": "Rusya'nın Kuzeyi",
+        "volga": "Volga, Tataristan ve Başkurdistan",
+        "ural": "Urallar",
+        "siberia": "Sibirya",
+        "russian-far-east": "Rusya Uzak Doğusu",
+        "southern-russia": "Güney Rusya ve Don bölgesi",
+        "north-caucasus": "Kuzey Kafkasya"
       },
       "course": {
         "main": "Ana yemek",
@@ -1067,7 +1077,8 @@
           "caribbean": "Karayip tarifleri",
           "new-zealand": "Yeni Zelanda tarifleri",
           "peruvian": "Peru tarifleri",
-          "argentinian": "Arjantin tarifleri"
+          "argentinian": "Arjantin tarifleri",
+          "russian": "Rus tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

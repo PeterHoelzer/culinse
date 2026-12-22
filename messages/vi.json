@@ -751,7 +751,8 @@
         "caribbean": "Caribe",
         "new-zealand": "New Zealand",
         "peruvian": "Peru",
-        "argentinian": "Argentina"
+        "argentinian": "Argentina",
+        "russian": "Nga"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -984,7 +985,16 @@
         "cordoba": "Córdoba",
         "cuyo": "Cuyo",
         "argentine-northeast": "Đông bắc Argentina và Litoral",
-        "patagonia": "Patagonia"
+        "patagonia": "Patagonia",
+        "moscow-central": "Moskva và miền Trung nước Nga",
+        "russian-northwest": "Tây Bắc nước Nga và Sankt-Peterburg",
+        "russian-north": "Miền Bắc nước Nga",
+        "volga": "Vùng Volga, Tatarstan và Bashkortostan",
+        "ural": "Vùng Ural",
+        "siberia": "Siberia",
+        "russian-far-east": "Viễn Đông Nga",
+        "southern-russia": "Miền Nam nước Nga và vùng sông Đông",
+        "north-caucasus": "Bắc Kavkaz"
       },
       "course": {
         "main": "Món chính",
@@ -1067,7 +1077,8 @@
           "caribbean": "Công thức món Caribe",
           "new-zealand": "Công thức món New Zealand",
           "peruvian": "Công thức món Peru",
-          "argentinian": "Công thức món Argentina"
+          "argentinian": "Công thức món Argentina",
+          "russian": "Công thức món Nga"
         },
         "course": {
           "main": "Món chính",

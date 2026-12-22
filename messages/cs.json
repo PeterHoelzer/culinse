@@ -751,7 +751,8 @@
         "caribbean": "Karibská",
         "new-zealand": "Novozélandská",
         "peruvian": "Peruánská",
-        "argentinian": "Argentinská"
+        "argentinian": "Argentinská",
+        "russian": "Ruská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -984,7 +985,16 @@
         "cordoba": "Córdoba",
         "cuyo": "Cuyo",
         "argentine-northeast": "Severovýchod a Litoral",
-        "patagonia": "Patagonie"
+        "patagonia": "Patagonie",
+        "moscow-central": "Moskva a střední Rusko",
+        "russian-northwest": "Severozápad a Petrohrad",
+        "russian-north": "Ruský sever",
+        "volga": "Povolží, Tatarstán a Baškortostán",
+        "ural": "Ural",
+        "siberia": "Sibiř",
+        "russian-far-east": "Ruský Dálný východ",
+        "southern-russia": "Jižní Rusko a Podoní",
+        "north-caucasus": "Severní Kavkaz"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1067,7 +1077,8 @@
           "caribbean": "Karibská kuchyně",
           "new-zealand": "Novozélandská kuchyně",
           "peruvian": "Peruánská kuchyně",
-          "argentinian": "Argentinská kuchyně"
+          "argentinian": "Argentinská kuchyně",
+          "russian": "Ruská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",
