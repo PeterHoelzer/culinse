@@ -316,5 +316,15 @@
   "cordoba": "科尔多瓦位于阿根廷中部，当地的 empanadas 甜咸兼有。为 Empanadas cordobesas 在面皮里包上牛肉末、土豆和葡萄干，为 Lomito completo 在软面包里夹上牛里脊、火腿、奶酪和煎蛋，或为 Alfajores cordobeses 在双层饼干中夹榅桲酱，再刷上糖霜。",
   "cuyo": "库约位于阿根廷西部、安第斯山脚下，以门多萨为中心。为 Empanadas mendocinas 在面皮里包上牛肉丁、大量洋葱、鸡蛋和橄榄，为 Chivito a la parrilla 烤制小山羊并刷上盐水，或为 Alfajores mendocinos 用牛奶焦糖酱夹住饼干，再把边缘滚上核桃碎。",
   "argentine-northeast": "在阿根廷东北部和利托拉尔，也就是大河沿岸的地区，餐桌上常有河鱼。为 Chipá 烤制加了茴芹籽的木薯淀粉奶酪小面包，为 Chupín de surubí 把鲶鱼与番茄、甜椒和土豆放在锅里煮熟，或为 Alfajores santafesinos 用牛奶焦糖酱把酥脆的薄饼叠起来，再淋上糖霜。",
-  "patagonia": "南部的巴塔哥尼亚以羊肉、巧克力和威尔士移民所建村庄的下午茶闻名。为 Cordero patagónico al asador 把羊肩和羊肋排刷上盐水慢慢烤熟，为 Torta negra galesa 烘烤加了核桃和红茶的深色水果蛋糕，或为 Chocolate en rama 用黑巧克力挤出细细的巧克力枝。"
+  "patagonia": "南部的巴塔哥尼亚以羊肉、巧克力和威尔士移民所建村庄的下午茶闻名。为 Cordero patagónico al asador 把羊肩和羊肋排刷上盐水慢慢烤熟，为 Torta negra galesa 烘烤加了核桃和红茶的深色水果蛋糕，或为 Chocolate en rama 用黑巧克力挤出细细的巧克力枝。",
+  "russian": "俄罗斯菜常用酸菜、荞麦、莳萝和俄式酸奶油（Smetana）入菜。做Sutotschnyje schtschi，就把牛胸肉和酸菜放进烤箱慢炖，再让汤静置一天入味；做Syrniki，就把夸克奶酪小饼煎至金黄；做Medowik，就将薄薄的蜂蜜饼层与酸奶油奶油霜层层叠起，再给蛋糕裹满碎屑。",
+  "moscow-central": "许多节庆餐桌上的经典菜肴都来自莫斯科和俄罗斯中部。做Kulebjaka，就把卷心菜、荞麦和肉馅分层夹在薄煎饼之间，再用发酵面团包起；做Salat Oliwje，就把土豆、腌黄瓜、豌豆、鸡蛋和肉肠用蛋黄酱拌匀；做Tulski prjanik，就在蜂蜜姜饼里填入苹果泥，再刷上糖霜。",
+  "russian-northwest": "西北部坐落着圣彼得堡，这座波罗的海畔的昔日首都。做Befstroganow，就把牛里脊条煎好，再裹上俄式酸奶油芥末酱；做Rassolnik，就将牛胸肉与珍珠麦、腌黄瓜和腌黄瓜汁一起煮汤；做Gurjewskaja kascha，就把粗粒小麦粥与坚果、蜜饯和奶皮层层叠放，再放入烤箱烘烤。",
+  "russian-north": "在白海之滨的俄罗斯北部，鱼是餐桌上的常客。做Kalja，就将鱼柳与土豆、腌黄瓜和腌黄瓜汁一起煮成汤；做Rybnik，就把整片鱼排与土豆、洋葱包进发酵面团里烘烤；做Kosuli，就用加了焦糖的黑麦蜂蜜面团切出各种造型，再用糖霜装饰。",
+  "volga": "在伏尔加河流域，鞑靼人和巴什基尔人用包馅面点、肉类和蜂蜜糕点深深影响着当地饮食。做Etschpotschmak，就把生牛肉、土豆和洋葱填进三角馅饼；做Bischbarmak，就将煮熟的牛羊肉铺在宽面片上；做Tschak-tschak，就把小面块入油炸熟，再用蜂蜜糖浆堆成小山。",
+  "ural": "在地处欧亚之间的乌拉尔，面食花样很多。做Pelmeni，就包入牛肉和猪肉馅捏成小饺子，放进盐水里煮熟；做Perepetschi，就用黑麦和小麦面团做开口小馅饼，放上肉末，浇上蛋奶液烘烤；做Schangi，就在发酵面饼上抹土豆泥和俄式酸奶油。",
+  "siberia": "西伯利亚从乌拉尔一直向东远远延伸，贝加尔湖畔是布里亚特。做Buusy，就把牛羊肉馅包成顶部开口的包子再上锅蒸；做Rybnyje pelmeni，就在小饺子里包入剁碎的梭鲈和三文鱼；做Tscherjomuchowy tort，就用稠李粉烤一个蛋糕坯，再填入酸奶油和鲜奶油调成的奶油霜。",
+  "russian-far-east": "太平洋沿岸的远东盛产海鲜，萨哈林岛上的朝鲜族家庭也在这里烹饪。做Kalmary w smetane，就把鱿鱼条放进洋葱和俄式酸奶油做成的酱汁里煮熟；做Pjanse，就将肉馅、卷心菜和酱油包进发酵面团后蒸熟；做Salat is kalmarow，就把熟鱿鱼与鸡蛋、腌洋葱和蛋黄酱拌在一起。",
+  "southern-russia": "俄罗斯南部从顿河一直延伸到卡尔梅克草原。做Kurnik，就把鸡肉、米饭和鸡蛋分层夹在薄煎饼之间，再盖上发酵面团做的圆顶；做Baklaschannaja ikra，就将茄子与甜椒、番茄和胡萝卜一起炖，然后全部切碎；做Dschomba，就用牛奶、盐和肉豆蔻煮红茶，再拌入黄油或人造黄油。",
+  "north-caucasus": "在北高加索，奥塞梯人、达吉斯坦人、阿迪格人和车臣人常用奶酪、羊肉和薄面皮做菜。做Ualibach，就烤一个奶酪馅的扁平发酵面饼；做Dagestanski chinkal，就把羊肉煮熟，用肉汤煮面片，再配上开菲尔蒜酱；做Tschudu，就在薄饼里包入南瓜馅，放在不加油的平底锅里烙熟。"
 }
