@@ -753,7 +753,8 @@
         "peruvian": "Peruviana",
         "argentinian": "Argentina",
         "russian": "Russa",
-        "korean": "Coreana"
+        "korean": "Coreana",
+        "swedish": "Svedese"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1005,7 +1006,14 @@
         "jeju": "Jeju",
         "hwanghae": "Hwanghae",
         "pyeongan": "Pyeongan",
-        "hamgyeong": "Hamgyeong"
+        "hamgyeong": "Hamgyeong",
+        "skane": "Scania",
+        "smaland-oland": "Småland e Öland",
+        "swedish-west-coast": "Costa occidentale e Göteborg",
+        "stockholm-malardalen": "Stoccolma e Mälardalen",
+        "gotland": "Gotland",
+        "varmland-dalarna": "Värmland e Dalarna",
+        "norrland": "Norrland"
       },
       "course": {
         "main": "Piatto principale",
@@ -1090,7 +1098,8 @@
           "peruvian": "Ricette peruviane",
           "argentinian": "Ricette argentine",
           "russian": "Ricette russe",
-          "korean": "Ricette coreane"
+          "korean": "Ricette coreane",
+          "swedish": "Ricette svedesi"
         },
         "course": {
           "main": "Piatti principali",

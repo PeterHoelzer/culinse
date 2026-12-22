@@ -753,7 +753,8 @@
         "peruvian": "Peru",
         "argentinian": "Argentina",
         "russian": "Rusia",
-        "korean": "Korea"
+        "korean": "Korea",
+        "swedish": "Swedia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1005,7 +1006,14 @@
         "jeju": "Jeju",
         "hwanghae": "Hwanghae",
         "pyeongan": "Pyeongan",
-        "hamgyeong": "Hamgyeong"
+        "hamgyeong": "Hamgyeong",
+        "skane": "Skåne",
+        "smaland-oland": "Småland dan Öland",
+        "swedish-west-coast": "Pantai Barat dan Göteborg",
+        "stockholm-malardalen": "Stockholm dan Mälardalen",
+        "gotland": "Gotland",
+        "varmland-dalarna": "Värmland dan Dalarna",
+        "norrland": "Norrland"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1090,7 +1098,8 @@
           "peruvian": "Resep masakan Peru",
           "argentinian": "Resep masakan Argentina",
           "russian": "Resep masakan Rusia",
-          "korean": "Resep masakan Korea"
+          "korean": "Resep masakan Korea",
+          "swedish": "Resep masakan Swedia"
         },
         "course": {
           "main": "Hidangan utama",

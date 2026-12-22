@@ -753,7 +753,8 @@
         "peruvian": "পেরুভীয়",
         "argentinian": "আর্জেন্টিনীয়",
         "russian": "রুশ",
-        "korean": "কোরীয়"
+        "korean": "কোরীয়",
+        "swedish": "সুইডিশ"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1005,7 +1006,14 @@
         "jeju": "Jeju",
         "hwanghae": "Hwanghae",
         "pyeongan": "Pyeongan",
-        "hamgyeong": "Hamgyeong"
+        "hamgyeong": "Hamgyeong",
+        "skane": "স্কোনে",
+        "smaland-oland": "স্মোল্যান্ড ও ওল্যান্ড",
+        "swedish-west-coast": "পশ্চিম উপকূল ও গোথেনবার্গ",
+        "stockholm-malardalen": "স্টকহোম ও ম্যালারডালেন",
+        "gotland": "গটল্যান্ড",
+        "varmland-dalarna": "ভার্মল্যান্ড ও ডালার্না",
+        "norrland": "নরল্যান্ড"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1090,7 +1098,8 @@
           "peruvian": "পেরুভীয় রেসিপি",
           "argentinian": "আর্জেন্টিনীয় রেসিপি",
           "russian": "রুশ রেসিপি",
-          "korean": "কোরীয় রেসিপি"
+          "korean": "কোরীয় রেসিপি",
+          "swedish": "সুইডিশ রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

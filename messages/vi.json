@@ -753,7 +753,8 @@
         "peruvian": "Peru",
         "argentinian": "Argentina",
         "russian": "Nga",
-        "korean": "Hàn Quốc"
+        "korean": "Hàn Quốc",
+        "swedish": "Thụy Điển"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1005,7 +1006,14 @@
         "jeju": "Jeju",
         "hwanghae": "Hwanghae",
         "pyeongan": "Pyeongan",
-        "hamgyeong": "Hamgyeong"
+        "hamgyeong": "Hamgyeong",
+        "skane": "Skåne",
+        "smaland-oland": "Småland và Öland",
+        "swedish-west-coast": "Bờ Tây và Göteborg",
+        "stockholm-malardalen": "Stockholm và Mälardalen",
+        "gotland": "Gotland",
+        "varmland-dalarna": "Värmland và Dalarna",
+        "norrland": "Norrland"
       },
       "course": {
         "main": "Món chính",
@@ -1090,7 +1098,8 @@
           "peruvian": "Công thức món Peru",
           "argentinian": "Công thức món Argentina",
           "russian": "Công thức món Nga",
-          "korean": "Công thức món Hàn Quốc"
+          "korean": "Công thức món Hàn Quốc",
+          "swedish": "Công thức món Thụy Điển"
         },
         "course": {
           "main": "Món chính",

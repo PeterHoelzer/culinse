@@ -753,7 +753,8 @@
         "peruvian": "秘鲁菜",
         "argentinian": "阿根廷菜",
         "russian": "俄罗斯菜",
-        "korean": "韩国菜"
+        "korean": "韩国菜",
+        "swedish": "瑞典菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1005,7 +1006,14 @@
         "jeju": "济州岛",
         "hwanghae": "黄海道",
         "pyeongan": "平安道",
-        "hamgyeong": "咸镜道"
+        "hamgyeong": "咸镜道",
+        "skane": "斯科讷",
+        "smaland-oland": "斯莫兰和厄兰岛",
+        "swedish-west-coast": "西海岸和哥德堡",
+        "stockholm-malardalen": "斯德哥尔摩和梅拉伦湖区",
+        "gotland": "哥得兰岛",
+        "varmland-dalarna": "韦姆兰和达拉纳",
+        "norrland": "诺尔兰"
       },
       "course": {
         "main": "主菜",
@@ -1090,7 +1098,8 @@
           "peruvian": "秘鲁食谱",
           "argentinian": "阿根廷食谱",
           "russian": "俄罗斯食谱",
-          "korean": "韩国食谱"
+          "korean": "韩国食谱",
+          "swedish": "瑞典食谱"
         },
         "course": {
           "main": "主菜食谱",

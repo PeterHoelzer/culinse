@@ -753,7 +753,8 @@
         "peruvian": "Peru",
         "argentinian": "Arjantin",
         "russian": "Rus",
-        "korean": "Kore"
+        "korean": "Kore",
+        "swedish": "İsveç"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1005,7 +1006,14 @@
         "jeju": "Jeju",
         "hwanghae": "Hwanghae",
         "pyeongan": "Pyeongan",
-        "hamgyeong": "Hamgyeong"
+        "hamgyeong": "Hamgyeong",
+        "skane": "Skåne",
+        "smaland-oland": "Småland ve Öland",
+        "swedish-west-coast": "Batı kıyısı ve Göteborg",
+        "stockholm-malardalen": "Stockholm ve Mälardalen",
+        "gotland": "Gotland",
+        "varmland-dalarna": "Värmland ve Dalarna",
+        "norrland": "Norrland"
       },
       "course": {
         "main": "Ana yemek",
@@ -1090,7 +1098,8 @@
           "peruvian": "Peru tarifleri",
           "argentinian": "Arjantin tarifleri",
           "russian": "Rus tarifleri",
-          "korean": "Kore tarifleri"
+          "korean": "Kore tarifleri",
+          "swedish": "İsveç tarifleri"
         },
         "course": {
           "main": "Ana yemekler",
