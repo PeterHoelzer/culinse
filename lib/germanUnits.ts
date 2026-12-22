@@ -26,6 +26,8 @@ const PAIRS: [string, string][] = [
   ["Glas", "Gläser"],
   ["Rolle", "Rollen"],
   ["Tube", "Tuben"],
+  // Beilagen-Rezepte als Zutat („4 Portionen Kartoffelpüree“, seit 22.12.2026)
+  ["Portion", "Portionen"],
 ];
 
 /**
