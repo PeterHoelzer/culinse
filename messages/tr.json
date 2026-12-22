@@ -755,7 +755,8 @@
         "russian": "Rus",
         "korean": "Kore",
         "swedish": "İsveç",
-        "persian": "İran"
+        "persian": "İran",
+        "moroccan": "Fas"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "Yezd ve Kirman",
         "shiraz-fars": "Şiraz ve Fars",
         "khuzestan-south-coast": "Huzistan ve güney kıyısı",
-        "mashhad-khorasan": "Meşhed ve Horasan"
+        "mashhad-khorasan": "Meşhed ve Horasan",
+        "fes-meknes": "Fes ve Meknes",
+        "marrakech-haouz": "Marakeş ve Haouz",
+        "moroccan-atlantic-coast": "Atlantik kıyısı",
+        "tangier-tetouan-rif": "Tanca, Tétouan ve Rif",
+        "souss-anti-atlas": "Souss ve Anti-Atlas",
+        "middle-high-atlas": "Orta ve Yüksek Atlas",
+        "moroccan-oases": "Güneydoğu vahaları"
       },
       "course": {
         "main": "Ana yemek",
@@ -1109,7 +1117,8 @@
           "russian": "Rus tarifleri",
           "korean": "Kore tarifleri",
           "swedish": "İsveç tarifleri",
-          "persian": "İran tarifleri"
+          "persian": "İran tarifleri",
+          "moroccan": "Fas tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

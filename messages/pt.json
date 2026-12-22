@@ -755,7 +755,8 @@
         "russian": "Russa",
         "korean": "Coreana",
         "swedish": "Sueca",
-        "persian": "Persa"
+        "persian": "Persa",
+        "moroccan": "Marroquina"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "Yazd e Kerman",
         "shiraz-fars": "Xiraz e Fars",
         "khuzestan-south-coast": "Cuzistão e costa sul",
-        "mashhad-khorasan": "Mashhad e Khorasan"
+        "mashhad-khorasan": "Mashhad e Khorasan",
+        "fes-meknes": "Fès e Meknès",
+        "marrakech-haouz": "Marrakech e Haouz",
+        "moroccan-atlantic-coast": "Costa atlântica",
+        "tangier-tetouan-rif": "Tânger, Tétouan e Rif",
+        "souss-anti-atlas": "Souss e Anti-Atlas",
+        "middle-high-atlas": "Médio e Alto Atlas",
+        "moroccan-oases": "Oásis do sudeste"
       },
       "course": {
         "main": "Prato principal",
@@ -1109,7 +1117,8 @@
           "russian": "Receitas russas",
           "korean": "Receitas coreanas",
           "swedish": "Receitas suecas",
-          "persian": "Receitas persas"
+          "persian": "Receitas persas",
+          "moroccan": "Receitas marroquinas"
         },
         "course": {
           "main": "Pratos principais",

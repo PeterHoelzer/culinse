@@ -755,7 +755,8 @@
         "russian": "ロシア料理",
         "korean": "韓国料理",
         "swedish": "スウェーデン料理",
-        "persian": "ペルシャ料理"
+        "persian": "ペルシャ料理",
+        "moroccan": "モロッコ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "ヤズドとケルマーン",
         "shiraz-fars": "シーラーズとファールス",
         "khuzestan-south-coast": "フーゼスターンと南部沿岸",
-        "mashhad-khorasan": "マシュハドとホラーサーン"
+        "mashhad-khorasan": "マシュハドとホラーサーン",
+        "fes-meknes": "フェズとメクネス",
+        "marrakech-haouz": "マラケシュとハウズ",
+        "moroccan-atlantic-coast": "大西洋岸",
+        "tangier-tetouan-rif": "タンジェ、テトゥアンとリーフ",
+        "souss-anti-atlas": "スースとアンティアトラス",
+        "middle-high-atlas": "中アトラスと高アトラス",
+        "moroccan-oases": "南東部のオアシス"
       },
       "course": {
         "main": "メイン",
@@ -1109,7 +1117,8 @@
           "russian": "ロシア料理レシピ",
           "korean": "韓国料理レシピ",
           "swedish": "スウェーデン料理レシピ",
-          "persian": "ペルシャ料理レシピ"
+          "persian": "ペルシャ料理レシピ",
+          "moroccan": "モロッコ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

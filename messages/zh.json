@@ -755,7 +755,8 @@
         "russian": "俄罗斯菜",
         "korean": "韩国菜",
         "swedish": "瑞典菜",
-        "persian": "波斯菜"
+        "persian": "波斯菜",
+        "moroccan": "摩洛哥菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "亚兹德和克尔曼",
         "shiraz-fars": "设拉子和法尔斯",
         "khuzestan-south-coast": "胡齐斯坦和南部海岸",
-        "mashhad-khorasan": "马什哈德和呼罗珊"
+        "mashhad-khorasan": "马什哈德和呼罗珊",
+        "fes-meknes": "非斯和梅克内斯",
+        "marrakech-haouz": "马拉喀什和豪兹",
+        "moroccan-atlantic-coast": "大西洋沿岸",
+        "tangier-tetouan-rif": "丹吉尔、得土安和里夫",
+        "souss-anti-atlas": "苏斯和小阿特拉斯",
+        "middle-high-atlas": "中阿特拉斯和高阿特拉斯",
+        "moroccan-oases": "东南部绿洲"
       },
       "course": {
         "main": "主菜",
@@ -1109,7 +1117,8 @@
           "russian": "俄罗斯食谱",
           "korean": "韩国食谱",
           "swedish": "瑞典食谱",
-          "persian": "波斯食谱"
+          "persian": "波斯食谱",
+          "moroccan": "摩洛哥食谱"
         },
         "course": {
           "main": "主菜食谱",

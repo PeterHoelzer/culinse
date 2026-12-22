@@ -755,7 +755,8 @@
         "russian": "Rosyjska",
         "korean": "Koreańska",
         "swedish": "Szwedzka",
-        "persian": "Perska"
+        "persian": "Perska",
+        "moroccan": "Marokańska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "Jazd i Kerman",
         "shiraz-fars": "Sziraz i Fars",
         "khuzestan-south-coast": "Chuzestan i południowe wybrzeże",
-        "mashhad-khorasan": "Meszhed i Chorasan"
+        "mashhad-khorasan": "Meszhed i Chorasan",
+        "fes-meknes": "Fès i Meknès",
+        "marrakech-haouz": "Marrakesz i Haouz",
+        "moroccan-atlantic-coast": "Wybrzeże Atlantyku",
+        "tangier-tetouan-rif": "Tanger, Tétouan i Rif",
+        "souss-anti-atlas": "Souss i Antyatlas",
+        "middle-high-atlas": "Atlas Średni i Wysoki",
+        "moroccan-oases": "Oazy południowego wschodu"
       },
       "course": {
         "main": "Danie główne",
@@ -1109,7 +1117,8 @@
           "russian": "Kuchnia rosyjska",
           "korean": "Kuchnia koreańska",
           "swedish": "Kuchnia szwedzka",
-          "persian": "Kuchnia perska"
+          "persian": "Kuchnia perska",
+          "moroccan": "Kuchnia marokańska"
         },
         "course": {
           "main": "Dania główne",

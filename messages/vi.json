@@ -755,7 +755,8 @@
         "russian": "Nga",
         "korean": "Hàn Quốc",
         "swedish": "Thụy Điển",
-        "persian": "Ba Tư"
+        "persian": "Ba Tư",
+        "moroccan": "Ma-rốc"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "Yazd và Kerman",
         "shiraz-fars": "Shiraz và Fars",
         "khuzestan-south-coast": "Khuzestan và bờ biển phía Nam",
-        "mashhad-khorasan": "Mashhad và Khorasan"
+        "mashhad-khorasan": "Mashhad và Khorasan",
+        "fes-meknes": "Fès và Meknès",
+        "marrakech-haouz": "Marrakech và Haouz",
+        "moroccan-atlantic-coast": "Bờ biển Đại Tây Dương",
+        "tangier-tetouan-rif": "Tangier, Tétouan và Rif",
+        "souss-anti-atlas": "Souss và Anti-Atlas",
+        "middle-high-atlas": "Atlas Trung và Atlas Cao",
+        "moroccan-oases": "Các ốc đảo miền Đông Nam"
       },
       "course": {
         "main": "Món chính",
@@ -1109,7 +1117,8 @@
           "russian": "Công thức món Nga",
           "korean": "Công thức món Hàn Quốc",
           "swedish": "Công thức món Thụy Điển",
-          "persian": "Công thức món Ba Tư"
+          "persian": "Công thức món Ba Tư",
+          "moroccan": "Công thức món Ma-rốc"
         },
         "course": {
           "main": "Món chính",

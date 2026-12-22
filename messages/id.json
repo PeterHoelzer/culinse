@@ -755,7 +755,8 @@
         "russian": "Rusia",
         "korean": "Korea",
         "swedish": "Swedia",
-        "persian": "Persia"
+        "persian": "Persia",
+        "moroccan": "Maroko"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "Yazd dan Kerman",
         "shiraz-fars": "Shiraz dan Fars",
         "khuzestan-south-coast": "Khuzestan dan pesisir selatan",
-        "mashhad-khorasan": "Mashhad dan Khorasan"
+        "mashhad-khorasan": "Mashhad dan Khorasan",
+        "fes-meknes": "Fès dan Meknès",
+        "marrakech-haouz": "Marrakesh dan Haouz",
+        "moroccan-atlantic-coast": "Pesisir Atlantik",
+        "tangier-tetouan-rif": "Tangier, Tétouan, dan Rif",
+        "souss-anti-atlas": "Souss dan Anti-Atlas",
+        "middle-high-atlas": "Atlas Tengah dan Atlas Tinggi",
+        "moroccan-oases": "Oasis di tenggara"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1109,7 +1117,8 @@
           "russian": "Resep masakan Rusia",
           "korean": "Resep masakan Korea",
           "swedish": "Resep masakan Swedia",
-          "persian": "Resep masakan Persia"
+          "persian": "Resep masakan Persia",
+          "moroccan": "Resep masakan Maroko"
         },
         "course": {
           "main": "Hidangan utama",

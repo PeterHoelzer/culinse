@@ -755,7 +755,8 @@
         "russian": "রুশ",
         "korean": "কোরীয়",
         "swedish": "সুইডিশ",
-        "persian": "ইরানি"
+        "persian": "ইরানি",
+        "moroccan": "মরোক্কান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1022,7 +1023,14 @@
         "yazd-kerman": "ইয়াজদ ও কেরমান",
         "shiraz-fars": "শিরাজ ও ফার্স",
         "khuzestan-south-coast": "খুজেস্তান ও দক্ষিণ উপকূল",
-        "mashhad-khorasan": "মাশহাদ ও খোরাসান"
+        "mashhad-khorasan": "মাশহাদ ও খোরাসান",
+        "fes-meknes": "ফেজ ও মেকনেস",
+        "marrakech-haouz": "মারাকেশ ও হাউজ",
+        "moroccan-atlantic-coast": "আটলান্টিক উপকূল",
+        "tangier-tetouan-rif": "তানজিয়ার, তেতুয়ান ও রিফ",
+        "souss-anti-atlas": "সুস ও অ্যান্টি-অ্যাটলাস",
+        "middle-high-atlas": "মধ্য ও উচ্চ অ্যাটলাস",
+        "moroccan-oases": "দক্ষিণ-পূর্বের মরূদ্যান"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1109,7 +1117,8 @@
           "russian": "রুশ রেসিপি",
           "korean": "কোরীয় রেসিপি",
           "swedish": "সুইডিশ রেসিপি",
-          "persian": "ইরানি রেসিপি"
+          "persian": "ইরানি রেসিপি",
+          "moroccan": "মরোক্কান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",
