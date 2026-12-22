@@ -752,7 +752,8 @@
         "new-zealand": "Selandia Baru",
         "peruvian": "Peru",
         "argentinian": "Argentina",
-        "russian": "Rusia"
+        "russian": "Rusia",
+        "korean": "Korea"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -994,7 +995,17 @@
         "siberia": "Siberia",
         "russian-far-east": "Timur Jauh Rusia",
         "southern-russia": "Rusia Selatan dan wilayah Don",
-        "north-caucasus": "Kaukasus Utara"
+        "north-caucasus": "Kaukasus Utara",
+        "seoul": "Seoul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Resep masakan Selandia Baru",
           "peruvian": "Resep masakan Peru",
           "argentinian": "Resep masakan Argentina",
-          "russian": "Resep masakan Rusia"
+          "russian": "Resep masakan Rusia",
+          "korean": "Resep masakan Korea"
         },
         "course": {
           "main": "Hidangan utama",

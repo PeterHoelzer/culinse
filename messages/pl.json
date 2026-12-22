@@ -752,7 +752,8 @@
         "new-zealand": "Nowozelandzka",
         "peruvian": "Peruwiańska",
         "argentinian": "Argentyńska",
-        "russian": "Rosyjska"
+        "russian": "Rosyjska",
+        "korean": "Koreańska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -994,7 +995,17 @@
         "siberia": "Syberia",
         "russian-far-east": "Rosyjski Daleki Wschód",
         "southern-russia": "Południe Rosji i region Donu",
-        "north-caucasus": "Kaukaz Północny"
+        "north-caucasus": "Kaukaz Północny",
+        "seoul": "Seul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Danie główne",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Kuchnia nowozelandzka",
           "peruvian": "Kuchnia peruwiańska",
           "argentinian": "Kuchnia argentyńska",
-          "russian": "Kuchnia rosyjska"
+          "russian": "Kuchnia rosyjska",
+          "korean": "Kuchnia koreańska"
         },
         "course": {
           "main": "Dania główne",

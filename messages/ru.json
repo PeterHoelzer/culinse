@@ -752,7 +752,8 @@
         "new-zealand": "Новозеландская",
         "peruvian": "Перуанская",
         "argentinian": "Аргентинская",
-        "russian": "Русская"
+        "russian": "Русская",
+        "korean": "Корейская"
       },
       "region": {
         "macedonia": "Македония",
@@ -994,7 +995,17 @@
         "siberia": "Сибирь",
         "russian-far-east": "Дальний Восток",
         "southern-russia": "Юг России и Дон",
-        "north-caucasus": "Северный Кавказ"
+        "north-caucasus": "Северный Кавказ",
+        "seoul": "Сеул",
+        "gyeonggi": "Кёнгидо",
+        "gangwon": "Канвондо",
+        "chungcheong": "Чхунчхондо",
+        "jeolla": "Чолладо",
+        "gyeongsang": "Кёнсандо",
+        "jeju": "Чеджудо",
+        "hwanghae": "Хванхэдо",
+        "pyeongan": "Пхёнандо",
+        "hamgyeong": "Хамгёндо"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Новозеландские рецепты",
           "peruvian": "Перуанские рецепты",
           "argentinian": "Аргентинские рецепты",
-          "russian": "Русские рецепты"
+          "russian": "Русские рецепты",
+          "korean": "Корейские рецепты"
         },
         "course": {
           "main": "Основные блюда",

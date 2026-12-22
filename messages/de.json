@@ -752,7 +752,8 @@
         "new-zealand": "Neuseeländisch",
         "peruvian": "Peruanisch",
         "argentinian": "Argentinisch",
-        "russian": "Russisch"
+        "russian": "Russisch",
+        "korean": "Koreanisch"
       },
       "region": {
         "macedonia": "Makedonien",
@@ -994,7 +995,17 @@
         "siberia": "Sibirien",
         "russian-far-east": "Ferner Osten",
         "southern-russia": "Südrussland und Don-Gebiet",
-        "north-caucasus": "Nordkaukasus"
+        "north-caucasus": "Nordkaukasus",
+        "seoul": "Seoul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Hauptgericht",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Neuseeländische Rezepte",
           "peruvian": "Peruanische Rezepte",
           "argentinian": "Argentinische Rezepte",
-          "russian": "Russische Rezepte"
+          "russian": "Russische Rezepte",
+          "korean": "Koreanische Rezepte"
         },
         "course": {
           "main": "Hauptgerichte",

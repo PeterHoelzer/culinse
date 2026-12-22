@@ -752,7 +752,8 @@
         "new-zealand": "Nieuw-Zeelands",
         "peruvian": "Peruaans",
         "argentinian": "Argentijns",
-        "russian": "Russisch"
+        "russian": "Russisch",
+        "korean": "Koreaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -994,7 +995,17 @@
         "siberia": "Siberië",
         "russian-far-east": "Russische Verre Oosten",
         "southern-russia": "Zuid-Rusland en het Dongebied",
-        "north-caucasus": "Noordelijke Kaukasus"
+        "north-caucasus": "Noordelijke Kaukasus",
+        "seoul": "Seoul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Nieuw-Zeelandse recepten",
           "peruvian": "Peruaanse recepten",
           "argentinian": "Argentijnse recepten",
-          "russian": "Russische recepten"
+          "russian": "Russische recepten",
+          "korean": "Koreaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

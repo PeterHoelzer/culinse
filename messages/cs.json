@@ -752,7 +752,8 @@
         "new-zealand": "Novozélandská",
         "peruvian": "Peruánská",
         "argentinian": "Argentinská",
-        "russian": "Ruská"
+        "russian": "Ruská",
+        "korean": "Korejská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -994,7 +995,17 @@
         "siberia": "Sibiř",
         "russian-far-east": "Ruský Dálný východ",
         "southern-russia": "Jižní Rusko a Podoní",
-        "north-caucasus": "Severní Kavkaz"
+        "north-caucasus": "Severní Kavkaz",
+        "seoul": "Soul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Novozélandská kuchyně",
           "peruvian": "Peruánská kuchyně",
           "argentinian": "Argentinská kuchyně",
-          "russian": "Ruská kuchyně"
+          "russian": "Ruská kuchyně",
+          "korean": "Korejská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

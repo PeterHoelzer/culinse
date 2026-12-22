@@ -752,7 +752,8 @@
         "new-zealand": "新西兰菜",
         "peruvian": "秘鲁菜",
         "argentinian": "阿根廷菜",
-        "russian": "俄罗斯菜"
+        "russian": "俄罗斯菜",
+        "korean": "韩国菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -994,7 +995,17 @@
         "siberia": "西伯利亚",
         "russian-far-east": "俄罗斯远东",
         "southern-russia": "俄罗斯南部和顿河地区",
-        "north-caucasus": "北高加索"
+        "north-caucasus": "北高加索",
+        "seoul": "首尔",
+        "gyeonggi": "京畿道",
+        "gangwon": "江原道",
+        "chungcheong": "忠清道",
+        "jeolla": "全罗道",
+        "gyeongsang": "庆尚道",
+        "jeju": "济州岛",
+        "hwanghae": "黄海道",
+        "pyeongan": "平安道",
+        "hamgyeong": "咸镜道"
       },
       "course": {
         "main": "主菜",
@@ -1078,7 +1089,8 @@
           "new-zealand": "新西兰食谱",
           "peruvian": "秘鲁食谱",
           "argentinian": "阿根廷食谱",
-          "russian": "俄罗斯食谱"
+          "russian": "俄罗斯食谱",
+          "korean": "韩国食谱"
         },
         "course": {
           "main": "主菜食谱",

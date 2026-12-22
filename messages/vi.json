@@ -752,7 +752,8 @@
         "new-zealand": "New Zealand",
         "peruvian": "Peru",
         "argentinian": "Argentina",
-        "russian": "Nga"
+        "russian": "Nga",
+        "korean": "Hàn Quốc"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -994,7 +995,17 @@
         "siberia": "Siberia",
         "russian-far-east": "Viễn Đông Nga",
         "southern-russia": "Miền Nam nước Nga và vùng sông Đông",
-        "north-caucasus": "Bắc Kavkaz"
+        "north-caucasus": "Bắc Kavkaz",
+        "seoul": "Seoul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Món chính",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Công thức món New Zealand",
           "peruvian": "Công thức món Peru",
           "argentinian": "Công thức món Argentina",
-          "russian": "Công thức món Nga"
+          "russian": "Công thức món Nga",
+          "korean": "Công thức món Hàn Quốc"
         },
         "course": {
           "main": "Món chính",

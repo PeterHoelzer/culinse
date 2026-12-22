@@ -752,7 +752,8 @@
         "new-zealand": "নিউজিল্যান্ডীয়",
         "peruvian": "পেরুভীয়",
         "argentinian": "আর্জেন্টিনীয়",
-        "russian": "রুশ"
+        "russian": "রুশ",
+        "korean": "কোরীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -994,7 +995,17 @@
         "siberia": "সাইবেরিয়া",
         "russian-far-east": "রুশ দূরপ্রাচ্য",
         "southern-russia": "দক্ষিণ রাশিয়া ও দন অঞ্চল",
-        "north-caucasus": "উত্তর ককেশাস"
+        "north-caucasus": "উত্তর ককেশাস",
+        "seoul": "সিউল",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1078,7 +1089,8 @@
           "new-zealand": "নিউজিল্যান্ডীয় রেসিপি",
           "peruvian": "পেরুভীয় রেসিপি",
           "argentinian": "আর্জেন্টিনীয় রেসিপি",
-          "russian": "রুশ রেসিপি"
+          "russian": "রুশ রেসিপি",
+          "korean": "কোরীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

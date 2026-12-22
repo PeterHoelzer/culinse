@@ -752,7 +752,8 @@
         "new-zealand": "Yeni Zelanda",
         "peruvian": "Peru",
         "argentinian": "Arjantin",
-        "russian": "Rus"
+        "russian": "Rus",
+        "korean": "Kore"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -994,7 +995,17 @@
         "siberia": "Sibirya",
         "russian-far-east": "Rusya Uzak Doğusu",
         "southern-russia": "Güney Rusya ve Don bölgesi",
-        "north-caucasus": "Kuzey Kafkasya"
+        "north-caucasus": "Kuzey Kafkasya",
+        "seoul": "Seul",
+        "gyeonggi": "Gyeonggi",
+        "gangwon": "Gangwon",
+        "chungcheong": "Chungcheong",
+        "jeolla": "Jeolla",
+        "gyeongsang": "Gyeongsang",
+        "jeju": "Jeju",
+        "hwanghae": "Hwanghae",
+        "pyeongan": "Pyeongan",
+        "hamgyeong": "Hamgyeong"
       },
       "course": {
         "main": "Ana yemek",
@@ -1078,7 +1089,8 @@
           "new-zealand": "Yeni Zelanda tarifleri",
           "peruvian": "Peru tarifleri",
           "argentinian": "Arjantin tarifleri",
-          "russian": "Rus tarifleri"
+          "russian": "Rus tarifleri",
+          "korean": "Kore tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

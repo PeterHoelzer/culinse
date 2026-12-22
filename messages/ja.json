@@ -752,7 +752,8 @@
         "new-zealand": "ニュージーランド料理",
         "peruvian": "ペルー料理",
         "argentinian": "アルゼンチン料理",
-        "russian": "ロシア料理"
+        "russian": "ロシア料理",
+        "korean": "韓国料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -994,7 +995,17 @@
         "siberia": "シベリア",
         "russian-far-east": "ロシア極東",
         "southern-russia": "ロシア南部とドン川流域",
-        "north-caucasus": "北コーカサス"
+        "north-caucasus": "北コーカサス",
+        "seoul": "ソウル",
+        "gyeonggi": "京畿道",
+        "gangwon": "江原道",
+        "chungcheong": "忠清道",
+        "jeolla": "全羅道",
+        "gyeongsang": "慶尚道",
+        "jeju": "済州島",
+        "hwanghae": "黄海道",
+        "pyeongan": "平安道",
+        "hamgyeong": "咸鏡道"
       },
       "course": {
         "main": "メイン",
@@ -1078,7 +1089,8 @@
           "new-zealand": "ニュージーランド料理レシピ",
           "peruvian": "ペルー料理レシピ",
           "argentinian": "アルゼンチン料理レシピ",
-          "russian": "ロシア料理レシピ"
+          "russian": "ロシア料理レシピ",
+          "korean": "韓国料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
