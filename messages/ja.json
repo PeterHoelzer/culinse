@@ -754,7 +754,8 @@
         "argentinian": "アルゼンチン料理",
         "russian": "ロシア料理",
         "korean": "韓国料理",
-        "swedish": "スウェーデン料理"
+        "swedish": "スウェーデン料理",
+        "persian": "ペルシャ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "ストックホルムとメーラレン地方",
         "gotland": "ゴットランド島",
         "varmland-dalarna": "ヴェルムランドとダーラナ",
-        "norrland": "ノールランド"
+        "norrland": "ノールランド",
+        "tehran-central-iran": "テヘランとイラン中部",
+        "gilan-mazandaran": "ギーラーンとマーザンダラーン",
+        "tabriz-northwest-iran": "タブリーズと北西部",
+        "isfahan": "イスファハーン",
+        "yazd-kerman": "ヤズドとケルマーン",
+        "shiraz-fars": "シーラーズとファールス",
+        "khuzestan-south-coast": "フーゼスターンと南部沿岸",
+        "mashhad-khorasan": "マシュハドとホラーサーン"
       },
       "course": {
         "main": "メイン",
@@ -1099,7 +1108,8 @@
           "argentinian": "アルゼンチン料理レシピ",
           "russian": "ロシア料理レシピ",
           "korean": "韓国料理レシピ",
-          "swedish": "スウェーデン料理レシピ"
+          "swedish": "スウェーデン料理レシピ",
+          "persian": "ペルシャ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

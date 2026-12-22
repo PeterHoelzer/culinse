@@ -754,7 +754,8 @@
         "argentinian": "Argentina",
         "russian": "Rusa",
         "korean": "Coreana",
-        "swedish": "Sueca"
+        "swedish": "Sueca",
+        "persian": "Persa"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "Estocolmo y Mälardalen",
         "gotland": "Gotland",
         "varmland-dalarna": "Värmland y Dalarna",
-        "norrland": "Norrland"
+        "norrland": "Norrland",
+        "tehran-central-iran": "Teherán y el centro de Irán",
+        "gilan-mazandaran": "Guilán y Mazandarán",
+        "tabriz-northwest-iran": "Tabriz y el noroeste",
+        "isfahan": "Isfahán",
+        "yazd-kerman": "Yazd y Kermán",
+        "shiraz-fars": "Shiraz y Fars",
+        "khuzestan-south-coast": "Juzestán y la costa sur",
+        "mashhad-khorasan": "Mashhad y Jorasán"
       },
       "course": {
         "main": "Plato principal",
@@ -1099,7 +1108,8 @@
           "argentinian": "Recetas argentinas",
           "russian": "Recetas rusas",
           "korean": "Recetas coreanas",
-          "swedish": "Recetas suecas"
+          "swedish": "Recetas suecas",
+          "persian": "Recetas persas"
         },
         "course": {
           "main": "Platos principales",

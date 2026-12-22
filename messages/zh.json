@@ -754,7 +754,8 @@
         "argentinian": "阿根廷菜",
         "russian": "俄罗斯菜",
         "korean": "韩国菜",
-        "swedish": "瑞典菜"
+        "swedish": "瑞典菜",
+        "persian": "波斯菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "斯德哥尔摩和梅拉伦湖区",
         "gotland": "哥得兰岛",
         "varmland-dalarna": "韦姆兰和达拉纳",
-        "norrland": "诺尔兰"
+        "norrland": "诺尔兰",
+        "tehran-central-iran": "德黑兰和伊朗中部",
+        "gilan-mazandaran": "吉兰和马赞德兰",
+        "tabriz-northwest-iran": "大不里士和西北部",
+        "isfahan": "伊斯法罕",
+        "yazd-kerman": "亚兹德和克尔曼",
+        "shiraz-fars": "设拉子和法尔斯",
+        "khuzestan-south-coast": "胡齐斯坦和南部海岸",
+        "mashhad-khorasan": "马什哈德和呼罗珊"
       },
       "course": {
         "main": "主菜",
@@ -1099,7 +1108,8 @@
           "argentinian": "阿根廷食谱",
           "russian": "俄罗斯食谱",
           "korean": "韩国食谱",
-          "swedish": "瑞典食谱"
+          "swedish": "瑞典食谱",
+          "persian": "波斯食谱"
         },
         "course": {
           "main": "主菜食谱",

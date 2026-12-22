@@ -754,7 +754,8 @@
         "argentinian": "Argentina",
         "russian": "Rusia",
         "korean": "Korea",
-        "swedish": "Swedia"
+        "swedish": "Swedia",
+        "persian": "Persia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "Stockholm dan Mälardalen",
         "gotland": "Gotland",
         "varmland-dalarna": "Värmland dan Dalarna",
-        "norrland": "Norrland"
+        "norrland": "Norrland",
+        "tehran-central-iran": "Teheran dan Iran Tengah",
+        "gilan-mazandaran": "Gilan dan Mazandaran",
+        "tabriz-northwest-iran": "Tabriz dan barat laut",
+        "isfahan": "Isfahan",
+        "yazd-kerman": "Yazd dan Kerman",
+        "shiraz-fars": "Shiraz dan Fars",
+        "khuzestan-south-coast": "Khuzestan dan pesisir selatan",
+        "mashhad-khorasan": "Mashhad dan Khorasan"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1099,7 +1108,8 @@
           "argentinian": "Resep masakan Argentina",
           "russian": "Resep masakan Rusia",
           "korean": "Resep masakan Korea",
-          "swedish": "Resep masakan Swedia"
+          "swedish": "Resep masakan Swedia",
+          "persian": "Resep masakan Persia"
         },
         "course": {
           "main": "Hidangan utama",

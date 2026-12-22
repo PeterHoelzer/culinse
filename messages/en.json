@@ -754,7 +754,8 @@
         "argentinian": "Argentinian",
         "russian": "Russian",
         "korean": "Korean",
-        "swedish": "Swedish"
+        "swedish": "Swedish",
+        "persian": "Persian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "Stockholm and Mälardalen",
         "gotland": "Gotland",
         "varmland-dalarna": "Värmland and Dalarna",
-        "norrland": "Norrland"
+        "norrland": "Norrland",
+        "tehran-central-iran": "Tehran and Central Iran",
+        "gilan-mazandaran": "Gilan and Mazandaran",
+        "tabriz-northwest-iran": "Tabriz and the Northwest",
+        "isfahan": "Isfahan",
+        "yazd-kerman": "Yazd and Kerman",
+        "shiraz-fars": "Shiraz and Fars",
+        "khuzestan-south-coast": "Khuzestan and the South Coast",
+        "mashhad-khorasan": "Mashhad and Khorasan"
       },
       "course": {
         "main": "Main course",
@@ -1099,7 +1108,8 @@
           "argentinian": "Argentinian recipes",
           "russian": "Russian recipes",
           "korean": "Korean recipes",
-          "swedish": "Swedish recipes"
+          "swedish": "Swedish recipes",
+          "persian": "Persian recipes"
         },
         "course": {
           "main": "Main courses",

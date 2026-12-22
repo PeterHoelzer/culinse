@@ -754,7 +754,8 @@
         "argentinian": "Arjantin",
         "russian": "Rus",
         "korean": "Kore",
-        "swedish": "İsveç"
+        "swedish": "İsveç",
+        "persian": "İran"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "Stockholm ve Mälardalen",
         "gotland": "Gotland",
         "varmland-dalarna": "Värmland ve Dalarna",
-        "norrland": "Norrland"
+        "norrland": "Norrland",
+        "tehran-central-iran": "Tahran ve Orta İran",
+        "gilan-mazandaran": "Gilan ve Mazenderan",
+        "tabriz-northwest-iran": "Tebriz ve kuzeybatı",
+        "isfahan": "İsfahan",
+        "yazd-kerman": "Yezd ve Kirman",
+        "shiraz-fars": "Şiraz ve Fars",
+        "khuzestan-south-coast": "Huzistan ve güney kıyısı",
+        "mashhad-khorasan": "Meşhed ve Horasan"
       },
       "course": {
         "main": "Ana yemek",
@@ -1099,7 +1108,8 @@
           "argentinian": "Arjantin tarifleri",
           "russian": "Rus tarifleri",
           "korean": "Kore tarifleri",
-          "swedish": "İsveç tarifleri"
+          "swedish": "İsveç tarifleri",
+          "persian": "İran tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

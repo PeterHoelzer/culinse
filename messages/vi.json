@@ -754,7 +754,8 @@
         "argentinian": "Argentina",
         "russian": "Nga",
         "korean": "Hàn Quốc",
-        "swedish": "Thụy Điển"
+        "swedish": "Thụy Điển",
+        "persian": "Ba Tư"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1013,7 +1014,15 @@
         "stockholm-malardalen": "Stockholm và Mälardalen",
         "gotland": "Gotland",
         "varmland-dalarna": "Värmland và Dalarna",
-        "norrland": "Norrland"
+        "norrland": "Norrland",
+        "tehran-central-iran": "Tehran và miền Trung Iran",
+        "gilan-mazandaran": "Gilan và Mazandaran",
+        "tabriz-northwest-iran": "Tabriz và vùng Tây Bắc",
+        "isfahan": "Isfahan",
+        "yazd-kerman": "Yazd và Kerman",
+        "shiraz-fars": "Shiraz và Fars",
+        "khuzestan-south-coast": "Khuzestan và bờ biển phía Nam",
+        "mashhad-khorasan": "Mashhad và Khorasan"
       },
       "course": {
         "main": "Món chính",
@@ -1099,7 +1108,8 @@
           "argentinian": "Công thức món Argentina",
           "russian": "Công thức món Nga",
           "korean": "Công thức món Hàn Quốc",
-          "swedish": "Công thức món Thụy Điển"
+          "swedish": "Công thức món Thụy Điển",
+          "persian": "Công thức món Ba Tư"
         },
         "course": {
           "main": "Món chính",
