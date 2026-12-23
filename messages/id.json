@@ -768,7 +768,8 @@
         "algerian": "Aljazair",
         "levantine": "Levant",
         "australian": "Australia",
-        "danish": "Denmark"
+        "danish": "Denmark",
+        "canadian": "Kanada"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Masakan Palestina",
         "jordan": "Yordania",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "New South Wales dan Sydney"
+        "new-south-wales-sydney": "New South Wales dan Sydney",
+        "quebec": "Québec",
+        "atlantic-canada-acadia": "Provinsi Atlantik dan Acadia",
+        "newfoundland-labrador": "Newfoundland dan Labrador",
+        "canadian-prairies": "Provinsi Prairie",
+        "ontario": "Ontario"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1182,7 +1188,8 @@
           "algerian": "Resep masakan Aljazair",
           "levantine": "Resep masakan Levant",
           "australian": "Resep masakan Australia",
-          "danish": "Resep masakan Denmark"
+          "danish": "Resep masakan Denmark",
+          "canadian": "Resep masakan Kanada"
         },
         "course": {
           "main": "Hidangan utama",

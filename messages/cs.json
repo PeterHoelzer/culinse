@@ -768,7 +768,8 @@
         "algerian": "Alžírská",
         "levantine": "Levantská",
         "australian": "Australská",
-        "danish": "Dánská"
+        "danish": "Dánská",
+        "canadian": "Kanadská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Palestinská kuchyně",
         "jordan": "Jordánsko",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "New South Wales a Sydney"
+        "new-south-wales-sydney": "New South Wales a Sydney",
+        "quebec": "Quebec",
+        "atlantic-canada-acadia": "Atlantské provincie a Akadie",
+        "newfoundland-labrador": "Newfoundland a Labrador",
+        "canadian-prairies": "Prérijní provincie",
+        "ontario": "Ontario"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1182,7 +1188,8 @@
           "algerian": "Alžírská kuchyně",
           "levantine": "Levantská kuchyně",
           "australian": "Australská kuchyně",
-          "danish": "Dánská kuchyně"
+          "danish": "Dánská kuchyně",
+          "canadian": "Kanadská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

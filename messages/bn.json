@@ -768,7 +768,8 @@
         "algerian": "আলজেরীয়",
         "levantine": "লেভান্তীয়",
         "australian": "অস্ট্রেলিয়ান",
-        "danish": "ডেনিশ"
+        "danish": "ডেনিশ",
+        "canadian": "কানাডিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "ফিলিস্তিনি রান্না",
         "jordan": "জর্ডান",
         "queensland": "কুইন্সল্যান্ড",
-        "new-south-wales-sydney": "নিউ সাউথ ওয়েলস ও সিডনি"
+        "new-south-wales-sydney": "নিউ সাউথ ওয়েলস ও সিডনি",
+        "quebec": "কুইবেক",
+        "atlantic-canada-acadia": "আটলান্টিক প্রদেশ ও আকাদিয়া",
+        "newfoundland-labrador": "নিউফাউন্ডল্যান্ড ও ল্যাব্রাডর",
+        "canadian-prairies": "প্রেইরি প্রদেশ",
+        "ontario": "অন্টারিও"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1182,7 +1188,8 @@
           "algerian": "আলজেরীয় রেসিপি",
           "levantine": "লেভান্তীয় রেসিপি",
           "australian": "অস্ট্রেলিয়ান রেসিপি",
-          "danish": "ডেনিশ রেসিপি"
+          "danish": "ডেনিশ রেসিপি",
+          "canadian": "কানাডিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

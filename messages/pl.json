@@ -768,7 +768,8 @@
         "algerian": "Algierska",
         "levantine": "Lewantyńska",
         "australian": "Australijska",
-        "danish": "Duńska"
+        "danish": "Duńska",
+        "canadian": "Kanadyjska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Kuchnia palestyńska",
         "jordan": "Jordania",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "New South Wales i Sydney"
+        "new-south-wales-sydney": "New South Wales i Sydney",
+        "quebec": "Quebec",
+        "atlantic-canada-acadia": "Prowincje atlantyckie i Akadia",
+        "newfoundland-labrador": "Nowa Fundlandia i Labrador",
+        "canadian-prairies": "Prowincje preriowe",
+        "ontario": "Ontario"
       },
       "course": {
         "main": "Danie główne",
@@ -1182,7 +1188,8 @@
           "algerian": "Kuchnia algierska",
           "levantine": "Kuchnia lewantyńska",
           "australian": "Kuchnia australijska",
-          "danish": "Kuchnia duńska"
+          "danish": "Kuchnia duńska",
+          "canadian": "Kuchnia kanadyjska"
         },
         "course": {
           "main": "Dania główne",

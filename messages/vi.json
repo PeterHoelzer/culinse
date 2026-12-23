@@ -768,7 +768,8 @@
         "algerian": "Algeria",
         "levantine": "Levant",
         "australian": "Úc",
-        "danish": "Đan Mạch"
+        "danish": "Đan Mạch",
+        "canadian": "Canada"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Ẩm thực Palestine",
         "jordan": "Jordan",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "New South Wales và Sydney"
+        "new-south-wales-sydney": "New South Wales và Sydney",
+        "quebec": "Québec",
+        "atlantic-canada-acadia": "Các tỉnh Đại Tây Dương và Acadia",
+        "newfoundland-labrador": "Newfoundland và Labrador",
+        "canadian-prairies": "Các tỉnh Prairie",
+        "ontario": "Ontario"
       },
       "course": {
         "main": "Món chính",
@@ -1182,7 +1188,8 @@
           "algerian": "Công thức món Algeria",
           "levantine": "Công thức món vùng Levant",
           "australian": "Công thức món Úc",
-          "danish": "Công thức món Đan Mạch"
+          "danish": "Công thức món Đan Mạch",
+          "canadian": "Công thức món Canada"
         },
         "course": {
           "main": "Món chính",

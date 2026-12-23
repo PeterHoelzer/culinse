@@ -768,7 +768,8 @@
         "algerian": "アルジェリア料理",
         "levantine": "レヴァント料理",
         "australian": "オーストラリア料理",
-        "danish": "デンマーク料理"
+        "danish": "デンマーク料理",
+        "canadian": "カナダ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "パレスチナ料理",
         "jordan": "ヨルダン",
         "queensland": "クイーンズランド州",
-        "new-south-wales-sydney": "ニューサウスウェールズ州とシドニー"
+        "new-south-wales-sydney": "ニューサウスウェールズ州とシドニー",
+        "quebec": "ケベック州",
+        "atlantic-canada-acadia": "大西洋沿岸諸州とアカディア",
+        "newfoundland-labrador": "ニューファンドランド・ラブラドール州",
+        "canadian-prairies": "プレーリー諸州",
+        "ontario": "オンタリオ州"
       },
       "course": {
         "main": "メイン",
@@ -1182,7 +1188,8 @@
           "algerian": "アルジェリア料理レシピ",
           "levantine": "レヴァント料理レシピ",
           "australian": "オーストラリア料理レシピ",
-          "danish": "デンマーク料理レシピ"
+          "danish": "デンマーク料理レシピ",
+          "canadian": "カナダ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

@@ -768,7 +768,8 @@
         "algerian": "阿尔及利亚菜",
         "levantine": "黎凡特菜",
         "australian": "澳大利亚菜",
-        "danish": "丹麦菜"
+        "danish": "丹麦菜",
+        "canadian": "加拿大菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "巴勒斯坦菜",
         "jordan": "约旦",
         "queensland": "昆士兰",
-        "new-south-wales-sydney": "新南威尔士和悉尼"
+        "new-south-wales-sydney": "新南威尔士和悉尼",
+        "quebec": "魁北克",
+        "atlantic-canada-acadia": "大西洋省份和阿卡迪亚",
+        "newfoundland-labrador": "纽芬兰和拉布拉多",
+        "canadian-prairies": "草原省份",
+        "ontario": "安大略省"
       },
       "course": {
         "main": "主菜",
@@ -1182,7 +1188,8 @@
           "algerian": "阿尔及利亚食谱",
           "levantine": "黎凡特食谱",
           "australian": "澳大利亚食谱",
-          "danish": "丹麦食谱"
+          "danish": "丹麦食谱",
+          "canadian": "加拿大食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -768,7 +768,8 @@
         "algerian": "Cezayir",
         "levantine": "Levant mutfağı",
         "australian": "Avustralya",
-        "danish": "Danimarka"
+        "danish": "Danimarka",
+        "canadian": "Kanada"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Filistin mutfağı",
         "jordan": "Ürdün",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "New South Wales ve Sydney"
+        "new-south-wales-sydney": "New South Wales ve Sydney",
+        "quebec": "Québec",
+        "atlantic-canada-acadia": "Atlantik Eyaletleri ve Akadya",
+        "newfoundland-labrador": "Newfoundland ve Labrador",
+        "canadian-prairies": "Preri Eyaletleri",
+        "ontario": "Ontario"
       },
       "course": {
         "main": "Ana yemek",
@@ -1182,7 +1188,8 @@
           "algerian": "Cezayir tarifleri",
           "levantine": "Levant mutfağı tarifleri",
           "australian": "Avustralya tarifleri",
-          "danish": "Danimarka tarifleri"
+          "danish": "Danimarka tarifleri",
+          "canadian": "Kanada tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

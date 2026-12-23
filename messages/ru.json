@@ -768,7 +768,8 @@
         "algerian": "Алжирская",
         "levantine": "Левантийская",
         "australian": "Австралийская",
-        "danish": "Датская"
+        "danish": "Датская",
+        "canadian": "Канадская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Палестинская кухня",
         "jordan": "Иордания",
         "queensland": "Квинсленд",
-        "new-south-wales-sydney": "Новый Южный Уэльс и Сидней"
+        "new-south-wales-sydney": "Новый Южный Уэльс и Сидней",
+        "quebec": "Квебек",
+        "atlantic-canada-acadia": "Атлантические провинции и Акадия",
+        "newfoundland-labrador": "Ньюфаундленд и Лабрадор",
+        "canadian-prairies": "Прерийные провинции",
+        "ontario": "Онтарио"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1182,7 +1188,8 @@
           "algerian": "Алжирские рецепты",
           "levantine": "Левантийские рецепты",
           "australian": "Австралийские рецепты",
-          "danish": "Датские рецепты"
+          "danish": "Датские рецепты",
+          "canadian": "Канадские рецепты"
         },
         "course": {
           "main": "Основные блюда",

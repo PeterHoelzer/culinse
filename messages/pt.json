@@ -768,7 +768,8 @@
         "algerian": "Argelina",
         "levantine": "Levantina",
         "australian": "Australiana",
-        "danish": "Dinamarquesa"
+        "danish": "Dinamarquesa",
+        "canadian": "Canadense"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1082,7 +1083,12 @@
         "palestinian-cuisine": "Culinária palestina",
         "jordan": "Jordânia",
         "queensland": "Queensland",
-        "new-south-wales-sydney": "Nova Gales do Sul e Sydney"
+        "new-south-wales-sydney": "Nova Gales do Sul e Sydney",
+        "quebec": "Quebec",
+        "atlantic-canada-acadia": "Províncias Atlânticas e Acádia",
+        "newfoundland-labrador": "Terra Nova e Labrador",
+        "canadian-prairies": "Províncias das Pradarias",
+        "ontario": "Ontário"
       },
       "course": {
         "main": "Prato principal",
@@ -1182,7 +1188,8 @@
           "algerian": "Receitas argelinas",
           "levantine": "Receitas levantinas",
           "australian": "Receitas australianas",
-          "danish": "Receitas dinamarquesas"
+          "danish": "Receitas dinamarquesas",
+          "canadian": "Receitas canadenses"
         },
         "course": {
           "main": "Pratos principais",
