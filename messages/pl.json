@@ -769,7 +769,8 @@
         "levantine": "Lewantyńska",
         "australian": "Australijska",
         "danish": "Duńska",
-        "canadian": "Kanadyjska"
+        "canadian": "Kanadyjska",
+        "israeli": "Izraelska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1189,7 +1190,8 @@
           "levantine": "Kuchnia lewantyńska",
           "australian": "Kuchnia australijska",
           "danish": "Kuchnia duńska",
-          "canadian": "Kuchnia kanadyjska"
+          "canadian": "Kuchnia kanadyjska",
+          "israeli": "Kuchnia izraelska"
         },
         "course": {
           "main": "Dania główne",

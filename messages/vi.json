@@ -769,7 +769,8 @@
         "levantine": "Levant",
         "australian": "Úc",
         "danish": "Đan Mạch",
-        "canadian": "Canada"
+        "canadian": "Canada",
+        "israeli": "Israel"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1189,7 +1190,8 @@
           "levantine": "Công thức món vùng Levant",
           "australian": "Công thức món Úc",
           "danish": "Công thức món Đan Mạch",
-          "canadian": "Công thức món Canada"
+          "canadian": "Công thức món Canada",
+          "israeli": "Công thức món Israel"
         },
         "course": {
           "main": "Món chính",

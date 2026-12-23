@@ -769,7 +769,8 @@
         "levantine": "レヴァント料理",
         "australian": "オーストラリア料理",
         "danish": "デンマーク料理",
-        "canadian": "カナダ料理"
+        "canadian": "カナダ料理",
+        "israeli": "イスラエル料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1189,7 +1190,8 @@
           "levantine": "レヴァント料理レシピ",
           "australian": "オーストラリア料理レシピ",
           "danish": "デンマーク料理レシピ",
-          "canadian": "カナダ料理レシピ"
+          "canadian": "カナダ料理レシピ",
+          "israeli": "イスラエル料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

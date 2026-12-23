@@ -769,7 +769,8 @@
         "levantine": "Levantina",
         "australian": "Australiana",
         "danish": "Dinamarquesa",
-        "canadian": "Canadense"
+        "canadian": "Canadense",
+        "israeli": "Israelense"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1189,7 +1190,8 @@
           "levantine": "Receitas levantinas",
           "australian": "Receitas australianas",
           "danish": "Receitas dinamarquesas",
-          "canadian": "Receitas canadenses"
+          "canadian": "Receitas canadenses",
+          "israeli": "Receitas israelenses"
         },
         "course": {
           "main": "Pratos principais",

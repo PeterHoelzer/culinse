@@ -769,7 +769,8 @@
         "levantine": "Levantine",
         "australian": "Australian",
         "danish": "Danish",
-        "canadian": "Canadian"
+        "canadian": "Canadian",
+        "israeli": "Israeli"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1189,7 +1190,8 @@
           "levantine": "Levantine recipes",
           "australian": "Australian recipes",
           "danish": "Danish recipes",
-          "canadian": "Canadian recipes"
+          "canadian": "Canadian recipes",
+          "israeli": "Israeli recipes"
         },
         "course": {
           "main": "Main courses",

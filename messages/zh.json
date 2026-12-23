@@ -769,7 +769,8 @@
         "levantine": "黎凡特菜",
         "australian": "澳大利亚菜",
         "danish": "丹麦菜",
-        "canadian": "加拿大菜"
+        "canadian": "加拿大菜",
+        "israeli": "以色列菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1189,7 +1190,8 @@
           "levantine": "黎凡特食谱",
           "australian": "澳大利亚食谱",
           "danish": "丹麦食谱",
-          "canadian": "加拿大食谱"
+          "canadian": "加拿大食谱",
+          "israeli": "以色列食谱"
         },
         "course": {
           "main": "主菜食谱",

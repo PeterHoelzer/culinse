@@ -769,7 +769,8 @@
         "levantine": "Levant",
         "australian": "Australia",
         "danish": "Denmark",
-        "canadian": "Kanada"
+        "canadian": "Kanada",
+        "israeli": "Israel"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1189,7 +1190,8 @@
           "levantine": "Resep masakan Levant",
           "australian": "Resep masakan Australia",
           "danish": "Resep masakan Denmark",
-          "canadian": "Resep masakan Kanada"
+          "canadian": "Resep masakan Kanada",
+          "israeli": "Resep masakan Israel"
         },
         "course": {
           "main": "Hidangan utama",

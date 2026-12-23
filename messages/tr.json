@@ -769,7 +769,8 @@
         "levantine": "Levant mutfağı",
         "australian": "Avustralya",
         "danish": "Danimarka",
-        "canadian": "Kanada"
+        "canadian": "Kanada",
+        "israeli": "İsrail mutfağı"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1189,7 +1190,8 @@
           "levantine": "Levant mutfağı tarifleri",
           "australian": "Avustralya tarifleri",
           "danish": "Danimarka tarifleri",
-          "canadian": "Kanada tarifleri"
+          "canadian": "Kanada tarifleri",
+          "israeli": "İsrail mutfağı tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

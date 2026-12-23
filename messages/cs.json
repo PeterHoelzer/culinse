@@ -769,7 +769,8 @@
         "levantine": "Levantská",
         "australian": "Australská",
         "danish": "Dánská",
-        "canadian": "Kanadská"
+        "canadian": "Kanadská",
+        "israeli": "Izraelská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1189,7 +1190,8 @@
           "levantine": "Levantská kuchyně",
           "australian": "Australská kuchyně",
           "danish": "Dánská kuchyně",
-          "canadian": "Kanadská kuchyně"
+          "canadian": "Kanadská kuchyně",
+          "israeli": "Izraelská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

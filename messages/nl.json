@@ -769,7 +769,8 @@
         "levantine": "Levantijns",
         "australian": "Australisch",
         "danish": "Deens",
-        "canadian": "Canadees"
+        "canadian": "Canadees",
+        "israeli": "Israëlisch"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1189,7 +1190,8 @@
           "levantine": "Levantijnse recepten",
           "australian": "Australische recepten",
           "danish": "Deense recepten",
-          "canadian": "Canadese recepten"
+          "canadian": "Canadese recepten",
+          "israeli": "Israëlische recepten"
         },
         "course": {
           "main": "Hoofdgerechten",
