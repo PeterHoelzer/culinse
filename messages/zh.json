@@ -775,7 +775,8 @@
         "georgian": "格鲁吉亚菜",
         "hungarian": "匈牙利菜",
         "norwegian": "挪威菜",
-        "senegalese": "塞内加尔菜"
+        "senegalese": "塞内加尔菜",
+        "saudi-arabian": "沙特阿拉伯菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1106,7 +1107,10 @@
         "great-hungarian-plain": "匈牙利大平原",
         "vestlandet-bergen": "西挪威和卑尔根",
         "dakar-cap-vert": "达喀尔和佛得角半岛",
-        "sine-saloum-petite-cote": "西内-萨卢姆和小海岸"
+        "sine-saloum-petite-cote": "西内-萨卢姆和小海岸",
+        "najd-northern-saudi-arabia": "内志和北部",
+        "hejaz": "汉志",
+        "asir-southwest-saudi-arabia": "阿西尔和西南部"
       },
       "course": {
         "main": "主菜",
@@ -1213,7 +1217,8 @@
           "georgian": "格鲁吉亚食谱",
           "hungarian": "匈牙利食谱",
           "norwegian": "挪威食谱",
-          "senegalese": "塞内加尔食谱"
+          "senegalese": "塞内加尔食谱",
+          "saudi-arabian": "沙特阿拉伯食谱"
         },
         "course": {
           "main": "主菜食谱",

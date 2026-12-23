@@ -775,7 +775,8 @@
         "georgian": "Gruzia",
         "hungarian": "Hungary",
         "norwegian": "Na Uy",
-        "senegalese": "Senegal"
+        "senegalese": "Senegal",
+        "saudi-arabian": "Ả Rập Xê Út"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1106,7 +1107,10 @@
         "great-hungarian-plain": "Đại Bình nguyên Hungary",
         "vestlandet-bergen": "Vestlandet và Bergen",
         "dakar-cap-vert": "Dakar và Cap-Vert",
-        "sine-saloum-petite-cote": "Sine-Saloum và Petite Côte"
+        "sine-saloum-petite-cote": "Sine-Saloum và Petite Côte",
+        "najd-northern-saudi-arabia": "Najd và miền Bắc",
+        "hejaz": "Hejaz",
+        "asir-southwest-saudi-arabia": "Asir và Tây Nam"
       },
       "course": {
         "main": "Món chính",
@@ -1213,7 +1217,8 @@
           "georgian": "Công thức món Gruzia",
           "hungarian": "Công thức món Hungary",
           "norwegian": "Công thức món Na Uy",
-          "senegalese": "Công thức món Senegal"
+          "senegalese": "Công thức món Senegal",
+          "saudi-arabian": "Công thức món Ả Rập Xê Út"
         },
         "course": {
           "main": "Món chính",

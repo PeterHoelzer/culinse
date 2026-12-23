@@ -775,7 +775,8 @@
         "georgian": "Georgiana",
         "hungarian": "Húngara",
         "norwegian": "Noruega",
-        "senegalese": "Senegalesa"
+        "senegalese": "Senegalesa",
+        "saudi-arabian": "Saudí"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1106,7 +1107,10 @@
         "great-hungarian-plain": "Gran Llanura Húngara",
         "vestlandet-bergen": "Vestlandet y Bergen",
         "dakar-cap-vert": "Dakar y Cap-Vert",
-        "sine-saloum-petite-cote": "Sine-Saloum y Petite Côte"
+        "sine-saloum-petite-cote": "Sine-Saloum y Petite Côte",
+        "najd-northern-saudi-arabia": "Néyed y norte",
+        "hejaz": "Hiyaz",
+        "asir-southwest-saudi-arabia": "Asir y suroeste"
       },
       "course": {
         "main": "Plato principal",
@@ -1213,7 +1217,8 @@
           "georgian": "Recetas georgianas",
           "hungarian": "Recetas húngaras",
           "norwegian": "Recetas noruegas",
-          "senegalese": "Recetas senegalesas"
+          "senegalese": "Recetas senegalesas",
+          "saudi-arabian": "Recetas saudíes"
         },
         "course": {
           "main": "Platos principales",

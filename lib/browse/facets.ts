@@ -108,6 +108,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "hungarian", tags: ["ungarn", "ungarisch"], aliases: ["ungarn", "ungarisch", "ungarische", "hungary", "hungarian", "húngara", "húngaro", "húngaras", "hungría", "hongroise", "hongroises", "hongrie", "ungherese", "ungheresi", "ungheria", "hungria", "hongaars", "hongaarse", "hongarije", "węgierska", "węgierskie", "węgry", "maďarská", "maďarské", "maďarsko", "macar", "macaristan", "венгерская", "венгерские", "венгрия", "匈牙利", "ハンガリー", "hungaria", "হাঙ্গেরি", "হাঙ্গেরিয়ান", "pörkölt", "halászlé", "lángos"] },
       { key: "norwegian", tags: ["norwegen", "norwegisch"], aliases: ["norwegen", "norwegisch", "norwegische", "norway", "norwegian", "noruega", "noruego", "noruegas", "noruegos", "norvège", "norvege", "norvégienne", "norvegienne", "norvégiennes", "norvégien", "norvegia", "norvegese", "norvegesi", "norueguesa", "norueguesas", "norueguês", "noorwegen", "noors", "noorse", "norwegia", "norweska", "norweskie", "norsko", "norská", "norské", "norveç", "norvec", "норвегия", "норвежская", "норвежские", "挪威", "ノルウェー", "na uy", "নরওয়ে", "নরওয়েজীয়", "norge", "norsk", "fårikål", "farikal", "brunost", "krumkaker"] },
       { key: "senegalese", tags: ["senegal", "senegalesisch"], aliases: ["senegal", "senegalesisch", "senegalesische", "senegalese", "senegalesa", "senegalesas", "senegalés", "senegalês", "sénégal", "sénégalaise", "sénégalaises", "sénégalais", "senegalesi", "senegalees", "senegalska", "senegalskie", "senegalská", "senegalské", "senegal mutfağı", "сенегал", "сенегальская", "塞内加尔", "セネガル", "সেনেগাল", "সেনেগালি", "thieboudienne", "thiéboudienne", "yassa", "mafé"] },
+      { key: "saudi-arabian", tags: ["saudi-arabien", "saudi-arabisch"], aliases: ["saudi-arabien", "saudi-arabisch", "saudi-arabische", "saudisch", "saudische", "saudi", "saudi arabia", "saudi arabian", "arabia saudí", "arabia saudita", "saudita", "sauditas", "arabie saoudite", "saoudien", "saoudienne", "saoudiennes", "saudite", "arábia saudita", "saoedi-arabië", "saoedi-arabisch", "saoedi-arabische", "saoedisch", "arabia saudyjska", "saudyjska", "saudyjskie", "saúdská arábie", "saúdskoarabská", "saúdská", "suudi arabistan", "suudi", "саудовская аравия", "саудовская", "саудовские", "沙特阿拉伯", "沙特", "サウジアラビア", "arab saudi", "ả rập xê út", "সৌদি আরব", "সৌদি", "hedschas", "hejaz", "nadschd", "najd", "asir", "kabsa", "luqaimat", "harees", "jareesh", "saleeg", "haneeth"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -477,6 +478,9 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("norwegian", "vestlandet-bergen", "vestlandet und bergen"),
       localRegion("senegalese", "dakar-cap-vert", "dakar und cap-vert"),
       localRegion("senegalese", "sine-saloum-petite-cote", "sine-saloum und petite côte"),
+      localRegion("saudi-arabian", "najd-northern-saudi-arabia", "nadschd und norden"),
+      localRegion("saudi-arabian", "hejaz", "hedschas"),
+      localRegion("saudi-arabian", "asir-southwest-saudi-arabia", "asir und südwesten"),
     ],
   },
   {

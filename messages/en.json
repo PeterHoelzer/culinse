@@ -775,7 +775,8 @@
         "georgian": "Georgian",
         "hungarian": "Hungarian",
         "norwegian": "Norwegian",
-        "senegalese": "Senegalese"
+        "senegalese": "Senegalese",
+        "saudi-arabian": "Saudi Arabian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1106,7 +1107,10 @@
         "great-hungarian-plain": "Great Hungarian Plain",
         "vestlandet-bergen": "Western Norway and Bergen",
         "dakar-cap-vert": "Dakar and Cap-Vert",
-        "sine-saloum-petite-cote": "Sine-Saloum and Petite Côte"
+        "sine-saloum-petite-cote": "Sine-Saloum and Petite Côte",
+        "najd-northern-saudi-arabia": "Najd and the North",
+        "hejaz": "Hejaz",
+        "asir-southwest-saudi-arabia": "Asir and the Southwest"
       },
       "course": {
         "main": "Main course",
@@ -1213,7 +1217,8 @@
           "georgian": "Georgian recipes",
           "hungarian": "Hungarian recipes",
           "norwegian": "Norwegian recipes",
-          "senegalese": "Senegalese recipes"
+          "senegalese": "Senegalese recipes",
+          "saudi-arabian": "Saudi Arabian recipes"
         },
         "course": {
           "main": "Main courses",

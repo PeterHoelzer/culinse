@@ -775,7 +775,8 @@
         "georgian": "ジョージア料理",
         "hungarian": "ハンガリー料理",
         "norwegian": "ノルウェー料理",
-        "senegalese": "セネガル料理"
+        "senegalese": "セネガル料理",
+        "saudi-arabian": "サウジアラビア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1106,7 +1107,10 @@
         "great-hungarian-plain": "ハンガリー大平原",
         "vestlandet-bergen": "ヴェストランデとベルゲン",
         "dakar-cap-vert": "ダカールとカップ・ヴェール",
-        "sine-saloum-petite-cote": "シネ・サルームとプティット・コート"
+        "sine-saloum-petite-cote": "シネ・サルームとプティット・コート",
+        "najd-northern-saudi-arabia": "ナジュドと北部",
+        "hejaz": "ヒジャーズ",
+        "asir-southwest-saudi-arabia": "アシールと南西部"
       },
       "course": {
         "main": "メイン",
@@ -1213,7 +1217,8 @@
           "georgian": "ジョージア料理レシピ",
           "hungarian": "ハンガリー料理レシピ",
           "norwegian": "ノルウェー料理レシピ",
-          "senegalese": "セネガル料理レシピ"
+          "senegalese": "セネガル料理レシピ",
+          "saudi-arabian": "サウジアラビア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
