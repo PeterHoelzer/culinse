@@ -774,7 +774,8 @@
         "pakistani": "Pakistańska",
         "georgian": "Gruzińska",
         "hungarian": "Węgierska",
-        "norwegian": "Norweska"
+        "norwegian": "Norweska",
+        "senegalese": "Senegalska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1103,7 +1104,9 @@
         "kakheti": "Kachetia",
         "budapest": "Budapeszt",
         "great-hungarian-plain": "Wielka Nizina Węgierska",
-        "vestlandet-bergen": "Vestlandet i Bergen"
+        "vestlandet-bergen": "Vestlandet i Bergen",
+        "dakar-cap-vert": "Dakar i Cap-Vert",
+        "sine-saloum-petite-cote": "Sine-Saloum i Petite Côte"
       },
       "course": {
         "main": "Danie główne",
@@ -1209,7 +1212,8 @@
           "pakistani": "Kuchnia pakistańska",
           "georgian": "Kuchnia gruzińska",
           "hungarian": "Kuchnia węgierska",
-          "norwegian": "Kuchnia norweska"
+          "norwegian": "Kuchnia norweska",
+          "senegalese": "Kuchnia senegalska"
         },
         "course": {
           "main": "Dania główne",

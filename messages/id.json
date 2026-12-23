@@ -774,7 +774,8 @@
         "pakistani": "Pakistan",
         "georgian": "Georgia (Kaukasus)",
         "hungarian": "Hungaria",
-        "norwegian": "Norwegia"
+        "norwegian": "Norwegia",
+        "senegalese": "Senegal"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1103,7 +1104,9 @@
         "kakheti": "Kakheti",
         "budapest": "Budapest",
         "great-hungarian-plain": "Dataran Rendah Besar Hungaria",
-        "vestlandet-bergen": "Vestlandet dan Bergen"
+        "vestlandet-bergen": "Vestlandet dan Bergen",
+        "dakar-cap-vert": "Dakar dan Cap-Vert",
+        "sine-saloum-petite-cote": "Sine-Saloum dan Petite Côte"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1209,7 +1212,8 @@
           "pakistani": "Resep masakan Pakistan",
           "georgian": "Resep masakan Georgia (Kaukasus)",
           "hungarian": "Resep masakan Hungaria",
-          "norwegian": "Resep masakan Norwegia"
+          "norwegian": "Resep masakan Norwegia",
+          "senegalese": "Resep masakan Senegal"
         },
         "course": {
           "main": "Hidangan utama",

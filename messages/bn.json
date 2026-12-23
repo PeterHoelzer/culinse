@@ -774,7 +774,8 @@
         "pakistani": "পাকিস্তানি",
         "georgian": "জর্জিয়ান",
         "hungarian": "হাঙ্গেরিয়ান",
-        "norwegian": "নরওয়েজীয়"
+        "norwegian": "নরওয়েজীয়",
+        "senegalese": "সেনেগালি"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1103,7 +1104,9 @@
         "kakheti": "কাখেতি",
         "budapest": "বুদাপেস্ট",
         "great-hungarian-plain": "গ্রেট হাঙ্গেরিয়ান প্লেইন",
-        "vestlandet-bergen": "ভেস্টল্যান্ডেট ও বের্গেন"
+        "vestlandet-bergen": "ভেস্টল্যান্ডেট ও বের্গেন",
+        "dakar-cap-vert": "ডাকার ও ক্যাপ-ভের",
+        "sine-saloum-petite-cote": "সিন-সালুম ও পেতিত কোত"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1209,7 +1212,8 @@
           "pakistani": "পাকিস্তানি রেসিপি",
           "georgian": "জর্জিয়ান রেসিপি",
           "hungarian": "হাঙ্গেরিয়ান রেসিপি",
-          "norwegian": "নরওয়েজীয় রেসিপি"
+          "norwegian": "নরওয়েজীয় রেসিপি",
+          "senegalese": "সেনেগালি রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

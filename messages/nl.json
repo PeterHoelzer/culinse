@@ -774,7 +774,8 @@
         "pakistani": "Pakistaans",
         "georgian": "Georgisch",
         "hungarian": "Hongaars",
-        "norwegian": "Noors"
+        "norwegian": "Noors",
+        "senegalese": "Senegalees"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1103,7 +1104,9 @@
         "kakheti": "Kachetië",
         "budapest": "Boedapest",
         "great-hungarian-plain": "Grote Hongaarse Laagvlakte",
-        "vestlandet-bergen": "Vestlandet en Bergen"
+        "vestlandet-bergen": "Vestlandet en Bergen",
+        "dakar-cap-vert": "Dakar en Cap-Vert",
+        "sine-saloum-petite-cote": "Sine-Saloum en Petite Côte"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1209,7 +1212,8 @@
           "pakistani": "Pakistaanse recepten",
           "georgian": "Georgische recepten",
           "hungarian": "Hongaarse recepten",
-          "norwegian": "Noorse recepten"
+          "norwegian": "Noorse recepten",
+          "senegalese": "Senegalese recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

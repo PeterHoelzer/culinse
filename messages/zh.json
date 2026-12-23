@@ -774,7 +774,8 @@
         "pakistani": "巴基斯坦菜",
         "georgian": "格鲁吉亚菜",
         "hungarian": "匈牙利菜",
-        "norwegian": "挪威菜"
+        "norwegian": "挪威菜",
+        "senegalese": "塞内加尔菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1103,7 +1104,9 @@
         "kakheti": "卡赫季",
         "budapest": "布达佩斯",
         "great-hungarian-plain": "匈牙利大平原",
-        "vestlandet-bergen": "西挪威和卑尔根"
+        "vestlandet-bergen": "西挪威和卑尔根",
+        "dakar-cap-vert": "达喀尔和佛得角半岛",
+        "sine-saloum-petite-cote": "西内-萨卢姆和小海岸"
       },
       "course": {
         "main": "主菜",
@@ -1209,7 +1212,8 @@
           "pakistani": "巴基斯坦食谱",
           "georgian": "格鲁吉亚食谱",
           "hungarian": "匈牙利食谱",
-          "norwegian": "挪威食谱"
+          "norwegian": "挪威食谱",
+          "senegalese": "塞内加尔食谱"
         },
         "course": {
           "main": "主菜食谱",

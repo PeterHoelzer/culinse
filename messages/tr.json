@@ -774,7 +774,8 @@
         "pakistani": "Pakistan mutfağı",
         "georgian": "Gürcü mutfağı",
         "hungarian": "Macar",
-        "norwegian": "Norveç"
+        "norwegian": "Norveç",
+        "senegalese": "Senegal"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1103,7 +1104,9 @@
         "kakheti": "Kaheti",
         "budapest": "Budapeşte",
         "great-hungarian-plain": "Büyük Macar Ovası",
-        "vestlandet-bergen": "Vestlandet ve Bergen"
+        "vestlandet-bergen": "Vestlandet ve Bergen",
+        "dakar-cap-vert": "Dakar ve Cap-Vert",
+        "sine-saloum-petite-cote": "Sine-Saloum ve Petite Côte"
       },
       "course": {
         "main": "Ana yemek",
@@ -1209,7 +1212,8 @@
           "pakistani": "Pakistan mutfağı tarifleri",
           "georgian": "Gürcü mutfağı tarifleri",
           "hungarian": "Macar tarifleri",
-          "norwegian": "Norveç tarifleri"
+          "norwegian": "Norveç tarifleri",
+          "senegalese": "Senegal tarifleri"
         },
         "course": {
           "main": "Ana yemekler",
