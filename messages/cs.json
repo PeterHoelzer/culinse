@@ -772,7 +772,8 @@
         "canadian": "Kanadská",
         "israeli": "Izraelská",
         "pakistani": "Pákistánská",
-        "georgian": "Gruzínská"
+        "georgian": "Gruzínská",
+        "hungarian": "Maďarská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1098,7 +1099,9 @@
         "gilgit-hunza": "Gilgit a Hunza",
         "mingrelia": "Megrelie",
         "tbilisi-kartli": "Tbilisi a Kartlie",
-        "kakheti": "Kachetie"
+        "kakheti": "Kachetie",
+        "budapest": "Budapešť",
+        "great-hungarian-plain": "Velká uherská nížina"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1202,7 +1205,8 @@
           "canadian": "Kanadská kuchyně",
           "israeli": "Izraelská kuchyně",
           "pakistani": "Pákistánská kuchyně",
-          "georgian": "Gruzínská kuchyně"
+          "georgian": "Gruzínská kuchyně",
+          "hungarian": "Maďarská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

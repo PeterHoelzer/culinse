@@ -772,7 +772,8 @@
         "canadian": "Kanada",
         "israeli": "İsrail mutfağı",
         "pakistani": "Pakistan mutfağı",
-        "georgian": "Gürcü mutfağı"
+        "georgian": "Gürcü mutfağı",
+        "hungarian": "Macar"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1098,7 +1099,9 @@
         "gilgit-hunza": "Gilgit ve Hunza",
         "mingrelia": "Megrelya",
         "tbilisi-kartli": "Tiflis ve Kartli",
-        "kakheti": "Kaheti"
+        "kakheti": "Kaheti",
+        "budapest": "Budapeşte",
+        "great-hungarian-plain": "Büyük Macar Ovası"
       },
       "course": {
         "main": "Ana yemek",
@@ -1202,7 +1205,8 @@
           "canadian": "Kanada tarifleri",
           "israeli": "İsrail mutfağı tarifleri",
           "pakistani": "Pakistan mutfağı tarifleri",
-          "georgian": "Gürcü mutfağı tarifleri"
+          "georgian": "Gürcü mutfağı tarifleri",
+          "hungarian": "Macar tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

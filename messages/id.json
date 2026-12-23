@@ -772,7 +772,8 @@
         "canadian": "Kanada",
         "israeli": "Israel",
         "pakistani": "Pakistan",
-        "georgian": "Georgia (Kaukasus)"
+        "georgian": "Georgia (Kaukasus)",
+        "hungarian": "Hungaria"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1098,7 +1099,9 @@
         "gilgit-hunza": "Gilgit dan Hunza",
         "mingrelia": "Mingrelia",
         "tbilisi-kartli": "Tbilisi dan Kartli",
-        "kakheti": "Kakheti"
+        "kakheti": "Kakheti",
+        "budapest": "Budapest",
+        "great-hungarian-plain": "Dataran Rendah Besar Hungaria"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1202,7 +1205,8 @@
           "canadian": "Resep masakan Kanada",
           "israeli": "Resep masakan Israel",
           "pakistani": "Resep masakan Pakistan",
-          "georgian": "Resep masakan Georgia (Kaukasus)"
+          "georgian": "Resep masakan Georgia (Kaukasus)",
+          "hungarian": "Resep masakan Hungaria"
         },
         "course": {
           "main": "Hidangan utama",

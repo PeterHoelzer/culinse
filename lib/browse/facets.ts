@@ -105,6 +105,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "israeli", tags: ["israel", "israelisch"], aliases: ["israel", "israelisch", "israelische", "israeli", "israelí", "israelíes", "israël", "israélien", "israélienne", "israéliennes", "israele", "israeliana", "israeliane", "israelense", "israelenses", "israëlisch", "israëlische", "izrael", "izraelska", "izraelskie", "izraelská", "izraelské", "i̇srail", "israil", "israil mutfağı", "израиль", "израильская", "以色列", "イスラエル", "ইসরায়েল", "ইসরায়েলি", "jüdisch", "jüdische", "jewish", "sabich", "challa", "challah", "jachnun", "malawach", "rugelach", "shakshuka", "zhug"] },
       { key: "pakistani", tags: ["pakistan", "pakistanisch"], aliases: ["pakistan", "pakistanisch", "pakistanische", "pakistani", "paquistaní", "paquistani", "pakistaní", "paquistão", "paquistanesa", "pakistanais", "pakistanaise", "pachistano", "pakistano", "pakistana", "pakistaans", "pakistaanse", "pakistańska", "pakistańskie", "pákistán", "pákistánská", "pákistánské", "pakistan mutfağı", "пакистан", "пакистанская", "巴基斯坦", "パキスタン", "পাকিস্তান", "পাকিস্তানি", "lahore", "lahori", "karatschi", "karachi", "sindhi", "peschawar", "peshawari", "hunza", "karahi", "chapli kebab", "halwa puri", "sindhi biryani"] },
       { key: "georgian", tags: ["georgien", "georgisch"], aliases: ["georgien", "georgisch", "georgische", "georgian", "georgiana", "georgianas", "georgiano", "géorgie", "géorgien", "géorgienne", "géorgiennes", "georgiane", "geórgia", "georgië", "gruzja", "gruzińska", "gruzińskie", "gruzie", "gruzínská", "gruzínské", "gürcistan", "gürcü", "gürcü mutfağı", "грузия", "грузинская", "грузинские", "格鲁吉亚", "ジョージア料理", "グルジア", "gruzia", "জর্জিয়ান", "chatschapuri", "khachapuri", "chinkali", "khinkali", "satsiwi", "satsivi", "lobio", "adschika", "adjika", "tkemali", "sulguni"] },
+      { key: "hungarian", tags: ["ungarn", "ungarisch"], aliases: ["ungarn", "ungarisch", "ungarische", "hungary", "hungarian", "húngara", "húngaro", "húngaras", "hungría", "hongroise", "hongroises", "hongrie", "ungherese", "ungheresi", "ungheria", "hungria", "hongaars", "hongaarse", "hongarije", "węgierska", "węgierskie", "węgry", "maďarská", "maďarské", "maďarsko", "macar", "macaristan", "венгерская", "венгерские", "венгрия", "匈牙利", "ハンガリー", "hungaria", "হাঙ্গেরি", "হাঙ্গেরিয়ান", "pörkölt", "halászlé", "lángos"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -469,6 +470,8 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("georgian", "mingrelia", "megrelien"),
       localRegion("georgian", "tbilisi-kartli", "tbilissi und kartlien"),
       localRegion("georgian", "kakheti", "kachetien"),
+      localRegion("hungarian", "budapest", "budapest"),
+      localRegion("hungarian", "great-hungarian-plain", "große tiefebene"),
     ],
   },
   {

@@ -772,7 +772,8 @@
         "canadian": "Canadienne",
         "israeli": "Israélienne",
         "pakistani": "Pakistanaise",
-        "georgian": "Géorgienne"
+        "georgian": "Géorgienne",
+        "hungarian": "Hongroise"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -1098,7 +1099,9 @@
         "gilgit-hunza": "Gilgit et Hunza",
         "mingrelia": "Mingrélie",
         "tbilisi-kartli": "Tbilissi et Kartlie",
-        "kakheti": "Kakhétie"
+        "kakheti": "Kakhétie",
+        "budapest": "Budapest",
+        "great-hungarian-plain": "Grande Plaine hongroise"
       },
       "course": {
         "main": "Plat principal",
@@ -1202,7 +1205,8 @@
           "canadian": "Recettes canadiennes",
           "israeli": "Recettes israéliennes",
           "pakistani": "Recettes pakistanaises",
-          "georgian": "Recettes géorgiennes"
+          "georgian": "Recettes géorgiennes",
+          "hungarian": "Recettes hongroises"
         },
         "course": {
           "main": "Plats principaux",
