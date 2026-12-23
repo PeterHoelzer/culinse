@@ -771,7 +771,8 @@
         "danish": "Danish",
         "canadian": "Canadian",
         "israeli": "Israeli",
-        "pakistani": "Pakistani"
+        "pakistani": "Pakistani",
+        "georgian": "Georgian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Punjab (Pakistan)",
         "sindh-karachi": "Sindh and Karachi",
         "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
-        "gilgit-hunza": "Gilgit and Hunza"
+        "gilgit-hunza": "Gilgit and Hunza",
+        "mingrelia": "Mingrelia",
+        "tbilisi-kartli": "Tbilisi and Kartli",
+        "kakheti": "Kakheti"
       },
       "course": {
         "main": "Main course",
@@ -1197,7 +1201,8 @@
           "danish": "Danish recipes",
           "canadian": "Canadian recipes",
           "israeli": "Israeli recipes",
-          "pakistani": "Pakistani recipes"
+          "pakistani": "Pakistani recipes",
+          "georgian": "Georgian recipes"
         },
         "course": {
           "main": "Main courses",

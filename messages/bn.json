@@ -771,7 +771,8 @@
         "danish": "ডেনিশ",
         "canadian": "কানাডিয়ান",
         "israeli": "ইসরায়েলি",
-        "pakistani": "পাকিস্তানি"
+        "pakistani": "পাকিস্তানি",
+        "georgian": "জর্জিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "পাঞ্জাব (পাকিস্তান)",
         "sindh-karachi": "সিন্ধ ও করাচি",
         "khyber-pakhtunkhwa": "খাইবার পাখতুনখোয়া",
-        "gilgit-hunza": "গিলগিট ও হুনজা"
+        "gilgit-hunza": "গিলগিট ও হুনজা",
+        "mingrelia": "মেগ্রেলিয়া",
+        "tbilisi-kartli": "তিবিলিসি ও কার্তলি",
+        "kakheti": "কাখেতি"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1197,7 +1201,8 @@
           "danish": "ডেনিশ রেসিপি",
           "canadian": "কানাডিয়ান রেসিপি",
           "israeli": "ইসরায়েলি রেসিপি",
-          "pakistani": "পাকিস্তানি রেসিপি"
+          "pakistani": "পাকিস্তানি রেসিপি",
+          "georgian": "জর্জিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

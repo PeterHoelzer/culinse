@@ -771,7 +771,8 @@
         "danish": "Danimarka",
         "canadian": "Kanada",
         "israeli": "İsrail mutfağı",
-        "pakistani": "Pakistan mutfağı"
+        "pakistani": "Pakistan mutfağı",
+        "georgian": "Gürcü mutfağı"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Pencap (Pakistan)",
         "sindh-karachi": "Sind ve Karaçi",
         "khyber-pakhtunkhwa": "Hayber Pahtunhva",
-        "gilgit-hunza": "Gilgit ve Hunza"
+        "gilgit-hunza": "Gilgit ve Hunza",
+        "mingrelia": "Megrelya",
+        "tbilisi-kartli": "Tiflis ve Kartli",
+        "kakheti": "Kaheti"
       },
       "course": {
         "main": "Ana yemek",
@@ -1197,7 +1201,8 @@
           "danish": "Danimarka tarifleri",
           "canadian": "Kanada tarifleri",
           "israeli": "İsrail mutfağı tarifleri",
-          "pakistani": "Pakistan mutfağı tarifleri"
+          "pakistani": "Pakistan mutfağı tarifleri",
+          "georgian": "Gürcü mutfağı tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

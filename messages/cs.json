@@ -771,7 +771,8 @@
         "danish": "Dánská",
         "canadian": "Kanadská",
         "israeli": "Izraelská",
-        "pakistani": "Pákistánská"
+        "pakistani": "Pákistánská",
+        "georgian": "Gruzínská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Paňdžáb (Pákistán)",
         "sindh-karachi": "Sindh a Karáčí",
         "khyber-pakhtunkhwa": "Chajbar Paštúnchwá",
-        "gilgit-hunza": "Gilgit a Hunza"
+        "gilgit-hunza": "Gilgit a Hunza",
+        "mingrelia": "Megrelie",
+        "tbilisi-kartli": "Tbilisi a Kartlie",
+        "kakheti": "Kachetie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1197,7 +1201,8 @@
           "danish": "Dánská kuchyně",
           "canadian": "Kanadská kuchyně",
           "israeli": "Izraelská kuchyně",
-          "pakistani": "Pákistánská kuchyně"
+          "pakistani": "Pákistánská kuchyně",
+          "georgian": "Gruzínská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

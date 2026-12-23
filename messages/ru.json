@@ -771,7 +771,8 @@
         "danish": "Датская",
         "canadian": "Канадская",
         "israeli": "Израильская",
-        "pakistani": "Пакистанская"
+        "pakistani": "Пакистанская",
+        "georgian": "Грузинская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Пенджаб (Пакистан)",
         "sindh-karachi": "Синд и Карачи",
         "khyber-pakhtunkhwa": "Хайбер-Пахтунхва",
-        "gilgit-hunza": "Гилгит и Хунза"
+        "gilgit-hunza": "Гилгит и Хунза",
+        "mingrelia": "Мегрелия",
+        "tbilisi-kartli": "Тбилиси и Картли",
+        "kakheti": "Кахетия"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1197,7 +1201,8 @@
           "danish": "Датские рецепты",
           "canadian": "Канадские рецепты",
           "israeli": "Израильские рецепты",
-          "pakistani": "Пакистанские рецепты"
+          "pakistani": "Пакистанские рецепты",
+          "georgian": "Грузинские рецепты"
         },
         "course": {
           "main": "Основные блюда",

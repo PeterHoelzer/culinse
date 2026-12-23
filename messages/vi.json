@@ -771,7 +771,8 @@
         "danish": "Đan Mạch",
         "canadian": "Canada",
         "israeli": "Israel",
-        "pakistani": "Pakistan"
+        "pakistani": "Pakistan",
+        "georgian": "Gruzia"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Punjab (Pakistan)",
         "sindh-karachi": "Sindh và Karachi",
         "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
-        "gilgit-hunza": "Gilgit và Hunza"
+        "gilgit-hunza": "Gilgit và Hunza",
+        "mingrelia": "Mingrelia",
+        "tbilisi-kartli": "Tbilisi và Kartli",
+        "kakheti": "Kakheti"
       },
       "course": {
         "main": "Món chính",
@@ -1197,7 +1201,8 @@
           "danish": "Công thức món Đan Mạch",
           "canadian": "Công thức món Canada",
           "israeli": "Công thức món Israel",
-          "pakistani": "Công thức món Pakistan"
+          "pakistani": "Công thức món Pakistan",
+          "georgian": "Công thức món Gruzia"
         },
         "course": {
           "main": "Món chính",

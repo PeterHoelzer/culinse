@@ -771,7 +771,8 @@
         "danish": "デンマーク料理",
         "canadian": "カナダ料理",
         "israeli": "イスラエル料理",
-        "pakistani": "パキスタン料理"
+        "pakistani": "パキスタン料理",
+        "georgian": "ジョージア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "パンジャブ（パキスタン）",
         "sindh-karachi": "シンドとカラチ",
         "khyber-pakhtunkhwa": "カイバル・パクトゥンクワ",
-        "gilgit-hunza": "ギルギットとフンザ"
+        "gilgit-hunza": "ギルギットとフンザ",
+        "mingrelia": "ミングレリア",
+        "tbilisi-kartli": "トビリシとカルトリ",
+        "kakheti": "カヘティ"
       },
       "course": {
         "main": "メイン",
@@ -1197,7 +1201,8 @@
           "danish": "デンマーク料理レシピ",
           "canadian": "カナダ料理レシピ",
           "israeli": "イスラエル料理レシピ",
-          "pakistani": "パキスタン料理レシピ"
+          "pakistani": "パキスタン料理レシピ",
+          "georgian": "ジョージア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

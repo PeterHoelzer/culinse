@@ -771,7 +771,8 @@
         "danish": "Denmark",
         "canadian": "Kanada",
         "israeli": "Israel",
-        "pakistani": "Pakistan"
+        "pakistani": "Pakistan",
+        "georgian": "Georgia (Kaukasus)"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1094,7 +1095,10 @@
         "pakistani-punjab": "Punjab (Pakistan)",
         "sindh-karachi": "Sindh dan Karachi",
         "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
-        "gilgit-hunza": "Gilgit dan Hunza"
+        "gilgit-hunza": "Gilgit dan Hunza",
+        "mingrelia": "Mingrelia",
+        "tbilisi-kartli": "Tbilisi dan Kartli",
+        "kakheti": "Kakheti"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1197,7 +1201,8 @@
           "danish": "Resep masakan Denmark",
           "canadian": "Resep masakan Kanada",
           "israeli": "Resep masakan Israel",
-          "pakistani": "Resep masakan Pakistan"
+          "pakistani": "Resep masakan Pakistan",
+          "georgian": "Resep masakan Georgia (Kaukasus)"
         },
         "course": {
           "main": "Hidangan utama",
