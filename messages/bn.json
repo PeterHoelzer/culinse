@@ -761,7 +761,8 @@
         "venezuelan": "ভেনেজুয়েলান",
         "nigerian": "নাইজেরিয়ান",
         "finnish": "ফিনিশ",
-        "south-african": "দক্ষিণ আফ্রিকান"
+        "south-african": "দক্ষিণ আফ্রিকান",
+        "ethiopian": "ইথিওপিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "ল্যাপল্যান্ড",
         "western-cape": "ওয়েস্টার্ন কেপ",
         "kwazulu-natal": "কোয়াজুলু-নাটাল",
-        "eastern-cape": "ইস্টার্ন কেপ"
+        "eastern-cape": "ইস্টার্ন কেপ",
+        "addis-ababa-central-highlands": "আদ্দিস আবাবা ও মধ্য উচ্চভূমি",
+        "gurage-southern-ethiopia": "গুরাগে ও দক্ষিণাঞ্চল"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1148,7 +1151,8 @@
           "venezuelan": "ভেনেজুয়েলান রেসিপি",
           "nigerian": "নাইজেরিয়ান রেসিপি",
           "finnish": "ফিনিশ রেসিপি",
-          "south-african": "দক্ষিণ আফ্রিকান রেসিপি"
+          "south-african": "দক্ষিণ আফ্রিকান রেসিপি",
+          "ethiopian": "ইথিওপিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

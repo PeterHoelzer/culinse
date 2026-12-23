@@ -761,7 +761,8 @@
         "venezuelan": "Venezuelská",
         "nigerian": "Nigerijská",
         "finnish": "Finská",
-        "south-african": "Jihoafrická"
+        "south-african": "Jihoafrická",
+        "ethiopian": "Etiopská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "Laponsko",
         "western-cape": "Západní Kapsko",
         "kwazulu-natal": "KwaZulu-Natal",
-        "eastern-cape": "Východní Kapsko"
+        "eastern-cape": "Východní Kapsko",
+        "addis-ababa-central-highlands": "Addis Abeba a středoetiopská vysočina",
+        "gurage-southern-ethiopia": "Gurage a jih"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1148,7 +1151,8 @@
           "venezuelan": "Venezuelská kuchyně",
           "nigerian": "Nigerijská kuchyně",
           "finnish": "Finská kuchyně",
-          "south-african": "Jihoafrická kuchyně"
+          "south-african": "Jihoafrická kuchyně",
+          "ethiopian": "Etiopská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

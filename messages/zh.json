@@ -761,7 +761,8 @@
         "venezuelan": "委内瑞拉菜",
         "nigerian": "尼日利亚菜",
         "finnish": "芬兰菜",
-        "south-african": "南非菜"
+        "south-african": "南非菜",
+        "ethiopian": "埃塞俄比亚菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "拉普兰",
         "western-cape": "西开普",
         "kwazulu-natal": "夸祖鲁-纳塔尔",
-        "eastern-cape": "东开普"
+        "eastern-cape": "东开普",
+        "addis-ababa-central-highlands": "亚的斯亚贝巴和中部高原",
+        "gurage-southern-ethiopia": "Gurage和南部"
       },
       "course": {
         "main": "主菜",
@@ -1148,7 +1151,8 @@
           "venezuelan": "委内瑞拉食谱",
           "nigerian": "尼日利亚食谱",
           "finnish": "芬兰食谱",
-          "south-african": "南非食谱"
+          "south-african": "南非食谱",
+          "ethiopian": "埃塞俄比亚食谱"
         },
         "course": {
           "main": "主菜食谱",

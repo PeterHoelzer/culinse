@@ -761,7 +761,8 @@
         "venezuelan": "Venezuela",
         "nigerian": "Nijerya",
         "finnish": "Finlandiya",
-        "south-african": "Güney Afrika"
+        "south-african": "Güney Afrika",
+        "ethiopian": "Etiyopya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "Laponya",
         "western-cape": "Batı Kap",
         "kwazulu-natal": "KwaZulu-Natal",
-        "eastern-cape": "Doğu Kap"
+        "eastern-cape": "Doğu Kap",
+        "addis-ababa-central-highlands": "Addis Ababa ve Orta Yaylalar",
+        "gurage-southern-ethiopia": "Gurage ve Güney"
       },
       "course": {
         "main": "Ana yemek",
@@ -1148,7 +1151,8 @@
           "venezuelan": "Venezuela tarifleri",
           "nigerian": "Nijerya tarifleri",
           "finnish": "Finlandiya tarifleri",
-          "south-african": "Güney Afrika tarifleri"
+          "south-african": "Güney Afrika tarifleri",
+          "ethiopian": "Etiyopya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

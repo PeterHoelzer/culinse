@@ -761,7 +761,8 @@
         "venezuelan": "Venezuela",
         "nigerian": "Nigeria",
         "finnish": "Finlandia",
-        "south-african": "Afrika Selatan"
+        "south-african": "Afrika Selatan",
+        "ethiopian": "Etiopia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "Lapland",
         "western-cape": "Western Cape",
         "kwazulu-natal": "KwaZulu-Natal",
-        "eastern-cape": "Eastern Cape"
+        "eastern-cape": "Eastern Cape",
+        "addis-ababa-central-highlands": "Addis Abeba dan Dataran Tinggi Tengah",
+        "gurage-southern-ethiopia": "Gurage dan Selatan"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1148,7 +1151,8 @@
           "venezuelan": "Resep masakan Venezuela",
           "nigerian": "Resep masakan Nigeria",
           "finnish": "Resep masakan Finlandia",
-          "south-african": "Resep masakan Afrika Selatan"
+          "south-african": "Resep masakan Afrika Selatan",
+          "ethiopian": "Resep masakan Etiopia"
         },
         "course": {
           "main": "Hidangan utama",

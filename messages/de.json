@@ -761,7 +761,8 @@
         "venezuelan": "Venezolanisch",
         "nigerian": "Nigerianisch",
         "finnish": "Finnisch",
-        "south-african": "Südafrikanisch"
+        "south-african": "Südafrikanisch",
+        "ethiopian": "Äthiopisch"
       },
       "region": {
         "macedonia": "Makedonien",
@@ -1055,7 +1056,9 @@
         "finnish-lapland": "Lappland",
         "western-cape": "Westkap",
         "kwazulu-natal": "KwaZulu-Natal",
-        "eastern-cape": "Ostkap"
+        "eastern-cape": "Ostkap",
+        "addis-ababa-central-highlands": "Addis Abeba und Zentralhochland",
+        "gurage-southern-ethiopia": "Gurage und Süden"
       },
       "course": {
         "main": "Hauptgericht",
@@ -1148,7 +1151,8 @@
           "venezuelan": "Venezolanische Rezepte",
           "nigerian": "Nigerianische Rezepte",
           "finnish": "Finnische Rezepte",
-          "south-african": "Südafrikanische Rezepte"
+          "south-african": "Südafrikanische Rezepte",
+          "ethiopian": "Äthiopische Rezepte"
         },
         "course": {
           "main": "Hauptgerichte",
