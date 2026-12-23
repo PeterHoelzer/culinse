@@ -119,7 +119,7 @@ async function fetchRecipe(id: string): Promise<LoadedRecipe | "missing" | null>
     // und nach Korrekturen, die ein Skript direkt in die Datenbank schreibt,
     // MUSS diese Versionsnummer hochgezaehlt werden, sonst servieren Rezeptseiten
     // bis zu 30 Tage lang alte Daten.
-    res = await fetch(`${INTERNAL_API_URL}/api/recipe/${id}?v=17`, {
+    res = await fetch(`${INTERNAL_API_URL}/api/recipe/${id}?v=18`, {
       next: { revalidate: RECIPE_TTL, tags: [recipeTag(id)] },
     });
   } catch (cause) {
