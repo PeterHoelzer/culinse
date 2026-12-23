@@ -758,7 +758,8 @@
         "persian": "ইরানি",
         "moroccan": "মরোক্কান",
         "colombian": "কলম্বিয়ান",
-        "venezuelan": "ভেনেজুয়েলান"
+        "venezuelan": "ভেনেজুয়েলান",
+        "nigerian": "নাইজেরিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "কারাকাস ও মধ্যাঞ্চল",
         "zulia-western-venezuela": "সুলিয়া ও পশ্চিমাঞ্চল",
         "venezuelan-andes": "ভেনেজুয়েলার আন্দিজ",
-        "oriente-margarita": "ওরিয়েন্তে ও মার্গারিতা"
+        "oriente-margarita": "ওরিয়েন্তে ও মার্গারিতা",
+        "southwest-nigeria-lagos": "দক্ষিণ-পশ্চিম ও লাগোস",
+        "northern-nigeria-middle-belt": "উত্তরাঞ্চল ও মিডল বেল্ট",
+        "niger-delta-south-south": "দক্ষিণ-দক্ষিণ ও নাইজার বদ্বীপ",
+        "southeast-nigeria": "দক্ষিণ-পূর্ব নাইজেরিয়া"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1131,7 +1136,8 @@
           "persian": "ইরানি রেসিপি",
           "moroccan": "মরোক্কান রেসিপি",
           "colombian": "কলম্বিয়ান রেসিপি",
-          "venezuelan": "ভেনেজুয়েলান রেসিপি"
+          "venezuelan": "ভেনেজুয়েলান রেসিপি",
+          "nigerian": "নাইজেরিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

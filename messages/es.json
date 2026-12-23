@@ -758,7 +758,8 @@
         "persian": "Persa",
         "moroccan": "Marroquí",
         "colombian": "Colombiana",
-        "venezuelan": "Venezolana"
+        "venezuelan": "Venezolana",
+        "nigerian": "Nigeriana"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas y el centro",
         "zulia-western-venezuela": "Zulia y occidente",
         "venezuelan-andes": "Andes venezolanos",
-        "oriente-margarita": "Oriente y Margarita"
+        "oriente-margarita": "Oriente y Margarita",
+        "southwest-nigeria-lagos": "Suroeste y Lagos",
+        "northern-nigeria-middle-belt": "Norte y Middle Belt",
+        "niger-delta-south-south": "Sur-Sur y delta del Níger",
+        "southeast-nigeria": "Sureste de Nigeria"
       },
       "course": {
         "main": "Plato principal",
@@ -1131,7 +1136,8 @@
           "persian": "Recetas persas",
           "moroccan": "Recetas marroquíes",
           "colombian": "Recetas colombianas",
-          "venezuelan": "Recetas venezolanas"
+          "venezuelan": "Recetas venezolanas",
+          "nigerian": "Recetas nigerianas"
         },
         "course": {
           "main": "Platos principales",

@@ -758,7 +758,8 @@
         "persian": "İran",
         "moroccan": "Fas",
         "colombian": "Kolombiya",
-        "venezuelan": "Venezuela"
+        "venezuelan": "Venezuela",
+        "nigerian": "Nijerya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas ve Orta Bölge",
         "zulia-western-venezuela": "Zulia ve Batı",
         "venezuelan-andes": "Venezuela Andları",
-        "oriente-margarita": "Oriente ve Margarita"
+        "oriente-margarita": "Oriente ve Margarita",
+        "southwest-nigeria-lagos": "Güneybatı ve Lagos",
+        "northern-nigeria-middle-belt": "Kuzey ve Middle Belt",
+        "niger-delta-south-south": "Güney-Güney ve Nijer Deltası",
+        "southeast-nigeria": "Güneydoğu Nijerya"
       },
       "course": {
         "main": "Ana yemek",
@@ -1131,7 +1136,8 @@
           "persian": "İran tarifleri",
           "moroccan": "Fas tarifleri",
           "colombian": "Kolombiya tarifleri",
-          "venezuelan": "Venezuela tarifleri"
+          "venezuelan": "Venezuela tarifleri",
+          "nigerian": "Nijerya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

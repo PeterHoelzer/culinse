@@ -758,7 +758,8 @@
         "persian": "ペルシャ料理",
         "moroccan": "モロッコ料理",
         "colombian": "コロンビア料理",
-        "venezuelan": "ベネズエラ料理"
+        "venezuelan": "ベネズエラ料理",
+        "nigerian": "ナイジェリア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "カラカスと中部",
         "zulia-western-venezuela": "スリアと西部",
         "venezuelan-andes": "ベネズエラ・アンデス",
-        "oriente-margarita": "オリエンテとマルガリータ島"
+        "oriente-margarita": "オリエンテとマルガリータ島",
+        "southwest-nigeria-lagos": "南西部とラゴス",
+        "northern-nigeria-middle-belt": "北部とミドルベルト",
+        "niger-delta-south-south": "サウスサウスとニジェール・デルタ",
+        "southeast-nigeria": "ナイジェリア南東部"
       },
       "course": {
         "main": "メイン",
@@ -1131,7 +1136,8 @@
           "persian": "ペルシャ料理レシピ",
           "moroccan": "モロッコ料理レシピ",
           "colombian": "コロンビア料理レシピ",
-          "venezuelan": "ベネズエラ料理レシピ"
+          "venezuelan": "ベネズエラ料理レシピ",
+          "nigerian": "ナイジェリア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

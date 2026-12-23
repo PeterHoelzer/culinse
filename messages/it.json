@@ -758,7 +758,8 @@
         "persian": "Persiana",
         "moroccan": "Marocchina",
         "colombian": "Colombiana",
-        "venezuelan": "Venezuelana"
+        "venezuelan": "Venezuelana",
+        "nigerian": "Nigeriana"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas e il centro",
         "zulia-western-venezuela": "Zulia e l'ovest",
         "venezuelan-andes": "Ande venezuelane",
-        "oriente-margarita": "Oriente e Margarita"
+        "oriente-margarita": "Oriente e Margarita",
+        "southwest-nigeria-lagos": "Sud-ovest e Lagos",
+        "northern-nigeria-middle-belt": "Nord e Middle Belt",
+        "niger-delta-south-south": "Sud-Sud e delta del Niger",
+        "southeast-nigeria": "Sud-est della Nigeria"
       },
       "course": {
         "main": "Piatto principale",
@@ -1131,7 +1136,8 @@
           "persian": "Ricette persiane",
           "moroccan": "Ricette marocchine",
           "colombian": "Ricette colombiane",
-          "venezuelan": "Ricette venezuelane"
+          "venezuelan": "Ricette venezuelane",
+          "nigerian": "Ricette nigeriane"
         },
         "course": {
           "main": "Piatti principali",

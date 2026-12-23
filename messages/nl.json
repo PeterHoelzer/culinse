@@ -758,7 +758,8 @@
         "persian": "Perzisch",
         "moroccan": "Marokkaans",
         "colombian": "Colombiaans",
-        "venezuelan": "Venezolaans"
+        "venezuelan": "Venezolaans",
+        "nigerian": "Nigeriaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas en het midden",
         "zulia-western-venezuela": "Zulia en het westen",
         "venezuelan-andes": "Venezolaanse Andes",
-        "oriente-margarita": "Oriente en Margarita"
+        "oriente-margarita": "Oriente en Margarita",
+        "southwest-nigeria-lagos": "Zuidwesten en Lagos",
+        "northern-nigeria-middle-belt": "Noorden en Middle Belt",
+        "niger-delta-south-south": "Zuid-Zuid en Nigerdelta",
+        "southeast-nigeria": "Zuidoost-Nigeria"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1131,7 +1136,8 @@
           "persian": "Perzische recepten",
           "moroccan": "Marokkaanse recepten",
           "colombian": "Colombiaanse recepten",
-          "venezuelan": "Venezolaanse recepten"
+          "venezuelan": "Venezolaanse recepten",
+          "nigerian": "Nigeriaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -758,7 +758,8 @@
         "persian": "Ba Tư",
         "moroccan": "Ma-rốc",
         "colombian": "Colombia",
-        "venezuelan": "Venezuela"
+        "venezuelan": "Venezuela",
+        "nigerian": "Nigeria"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas và miền Trung",
         "zulia-western-venezuela": "Zulia và miền Tây",
         "venezuelan-andes": "Andes Venezuela",
-        "oriente-margarita": "Oriente và Margarita"
+        "oriente-margarita": "Oriente và Margarita",
+        "southwest-nigeria-lagos": "Tây Nam và Lagos",
+        "northern-nigeria-middle-belt": "Miền Bắc và Middle Belt",
+        "niger-delta-south-south": "Nam-Nam và châu thổ sông Niger",
+        "southeast-nigeria": "Đông Nam Nigeria"
       },
       "course": {
         "main": "Món chính",
@@ -1131,7 +1136,8 @@
           "persian": "Công thức món Ba Tư",
           "moroccan": "Công thức món Ma-rốc",
           "colombian": "Công thức món Colombia",
-          "venezuelan": "Công thức món Venezuela"
+          "venezuelan": "Công thức món Venezuela",
+          "nigerian": "Công thức món Nigeria"
         },
         "course": {
           "main": "Món chính",

@@ -758,7 +758,8 @@
         "persian": "Perska",
         "moroccan": "Marokańska",
         "colombian": "Kolumbijska",
-        "venezuelan": "Wenezuelska"
+        "venezuelan": "Wenezuelska",
+        "nigerian": "Nigeryjska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas i centrum kraju",
         "zulia-western-venezuela": "Zulia i zachód",
         "venezuelan-andes": "Andy Wenezuelskie",
-        "oriente-margarita": "Oriente i Margarita"
+        "oriente-margarita": "Oriente i Margarita",
+        "southwest-nigeria-lagos": "Południowy zachód i Lagos",
+        "northern-nigeria-middle-belt": "Północ i Middle Belt",
+        "niger-delta-south-south": "Południe-Południe i delta Nigru",
+        "southeast-nigeria": "Południowo-wschodnia Nigeria"
       },
       "course": {
         "main": "Danie główne",
@@ -1131,7 +1136,8 @@
           "persian": "Kuchnia perska",
           "moroccan": "Kuchnia marokańska",
           "colombian": "Kuchnia kolumbijska",
-          "venezuelan": "Kuchnia wenezuelska"
+          "venezuelan": "Kuchnia wenezuelska",
+          "nigerian": "Kuchnia nigeryjska"
         },
         "course": {
           "main": "Dania główne",

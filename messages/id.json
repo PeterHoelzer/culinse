@@ -758,7 +758,8 @@
         "persian": "Persia",
         "moroccan": "Maroko",
         "colombian": "Kolombia",
-        "venezuelan": "Venezuela"
+        "venezuelan": "Venezuela",
+        "nigerian": "Nigeria"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas dan wilayah tengah",
         "zulia-western-venezuela": "Zulia dan wilayah barat",
         "venezuelan-andes": "Andes Venezuela",
-        "oriente-margarita": "Oriente dan Margarita"
+        "oriente-margarita": "Oriente dan Margarita",
+        "southwest-nigeria-lagos": "Barat Daya dan Lagos",
+        "northern-nigeria-middle-belt": "Utara dan Middle Belt",
+        "niger-delta-south-south": "Selatan-Selatan dan Delta Niger",
+        "southeast-nigeria": "Nigeria Tenggara"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1131,7 +1136,8 @@
           "persian": "Resep masakan Persia",
           "moroccan": "Resep masakan Maroko",
           "colombian": "Resep masakan Kolombia",
-          "venezuelan": "Resep masakan Venezuela"
+          "venezuelan": "Resep masakan Venezuela",
+          "nigerian": "Resep masakan Nigeria"
         },
         "course": {
           "main": "Hidangan utama",

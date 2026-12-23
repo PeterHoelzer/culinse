@@ -758,7 +758,8 @@
         "persian": "Perská",
         "moroccan": "Marocká",
         "colombian": "Kolumbijská",
-        "venezuelan": "Venezuelská"
+        "venezuelan": "Venezuelská",
+        "nigerian": "Nigerijská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Caracas a střed země",
         "zulia-western-venezuela": "Zulia a západ",
         "venezuelan-andes": "Venezuelské Andy",
-        "oriente-margarita": "Oriente a Margarita"
+        "oriente-margarita": "Oriente a Margarita",
+        "southwest-nigeria-lagos": "Jihozápad a Lagos",
+        "northern-nigeria-middle-belt": "Sever a Middle Belt",
+        "niger-delta-south-south": "Jih-jih a delta Nigeru",
+        "southeast-nigeria": "Jihovýchodní Nigérie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1131,7 +1136,8 @@
           "persian": "Perská kuchyně",
           "moroccan": "Marocká kuchyně",
           "colombian": "Kolumbijská kuchyně",
-          "venezuelan": "Venezuelská kuchyně"
+          "venezuelan": "Venezuelská kuchyně",
+          "nigerian": "Nigerijská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

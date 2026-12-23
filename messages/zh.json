@@ -758,7 +758,8 @@
         "persian": "波斯菜",
         "moroccan": "摩洛哥菜",
         "colombian": "哥伦比亚菜",
-        "venezuelan": "委内瑞拉菜"
+        "venezuelan": "委内瑞拉菜",
+        "nigerian": "尼日利亚菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "加拉加斯和中部",
         "zulia-western-venezuela": "苏利亚和西部",
         "venezuelan-andes": "委内瑞拉安第斯山区",
-        "oriente-margarita": "东部和玛格丽塔岛"
+        "oriente-margarita": "东部和玛格丽塔岛",
+        "southwest-nigeria-lagos": "西南部和拉各斯",
+        "northern-nigeria-middle-belt": "北部和中部地带",
+        "niger-delta-south-south": "南南区和尼日尔河三角洲",
+        "southeast-nigeria": "尼日利亚东南部"
       },
       "course": {
         "main": "主菜",
@@ -1131,7 +1136,8 @@
           "persian": "波斯食谱",
           "moroccan": "摩洛哥食谱",
           "colombian": "哥伦比亚食谱",
-          "venezuelan": "委内瑞拉食谱"
+          "venezuelan": "委内瑞拉食谱",
+          "nigerian": "尼日利亚食谱"
         },
         "course": {
           "main": "主菜食谱",

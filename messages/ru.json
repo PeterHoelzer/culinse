@@ -758,7 +758,8 @@
         "persian": "Персидская",
         "moroccan": "Марокканская",
         "colombian": "Колумбийская",
-        "venezuelan": "Венесуэльская"
+        "venezuelan": "Венесуэльская",
+        "nigerian": "Нигерийская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1041,7 +1042,11 @@
         "caracas-central-venezuela": "Каракас и центр",
         "zulia-western-venezuela": "Сулия и запад",
         "venezuelan-andes": "Венесуэльские Анды",
-        "oriente-margarita": "Ориенте и Маргарита"
+        "oriente-margarita": "Ориенте и Маргарита",
+        "southwest-nigeria-lagos": "Юго-запад и Лагос",
+        "northern-nigeria-middle-belt": "Север и Средний пояс",
+        "niger-delta-south-south": "Юг-Юг и дельта Нигера",
+        "southeast-nigeria": "Юго-восток Нигерии"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1131,7 +1136,8 @@
           "persian": "Персидские рецепты",
           "moroccan": "Марокканские рецепты",
           "colombian": "Колумбийские рецепты",
-          "venezuelan": "Венесуэльские рецепты"
+          "venezuelan": "Венесуэльские рецепты",
+          "nigerian": "Нигерийские рецепты"
         },
         "course": {
           "main": "Основные блюда",
