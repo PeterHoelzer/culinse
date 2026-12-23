@@ -773,7 +773,8 @@
         "israeli": "Israeliana",
         "pakistani": "Pakistana",
         "georgian": "Georgiana",
-        "hungarian": "Ungherese"
+        "hungarian": "Ungherese",
+        "norwegian": "Norvegese"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "Tbilisi e Kartli",
         "kakheti": "Cachezia",
         "budapest": "Budapest",
-        "great-hungarian-plain": "Grande Pianura ungherese"
+        "great-hungarian-plain": "Grande Pianura ungherese",
+        "vestlandet-bergen": "Vestlandet e Bergen"
       },
       "course": {
         "main": "Piatto principale",
@@ -1206,7 +1208,8 @@
           "israeli": "Ricette israeliane",
           "pakistani": "Ricette pakistane",
           "georgian": "Ricette georgiane",
-          "hungarian": "Ricette ungheresi"
+          "hungarian": "Ricette ungheresi",
+          "norwegian": "Ricette norvegesi"
         },
         "course": {
           "main": "Piatti principali",

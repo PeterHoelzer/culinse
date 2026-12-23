@@ -773,7 +773,8 @@
         "israeli": "Israel",
         "pakistani": "Pakistan",
         "georgian": "Gruzia",
-        "hungarian": "Hungary"
+        "hungarian": "Hungary",
+        "norwegian": "Na Uy"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "Tbilisi và Kartli",
         "kakheti": "Kakheti",
         "budapest": "Budapest",
-        "great-hungarian-plain": "Đại Bình nguyên Hungary"
+        "great-hungarian-plain": "Đại Bình nguyên Hungary",
+        "vestlandet-bergen": "Vestlandet và Bergen"
       },
       "course": {
         "main": "Món chính",
@@ -1206,7 +1208,8 @@
           "israeli": "Công thức món Israel",
           "pakistani": "Công thức món Pakistan",
           "georgian": "Công thức món Gruzia",
-          "hungarian": "Công thức món Hungary"
+          "hungarian": "Công thức món Hungary",
+          "norwegian": "Công thức món Na Uy"
         },
         "course": {
           "main": "Món chính",

@@ -773,7 +773,8 @@
         "israeli": "İsrail mutfağı",
         "pakistani": "Pakistan mutfağı",
         "georgian": "Gürcü mutfağı",
-        "hungarian": "Macar"
+        "hungarian": "Macar",
+        "norwegian": "Norveç"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "Tiflis ve Kartli",
         "kakheti": "Kaheti",
         "budapest": "Budapeşte",
-        "great-hungarian-plain": "Büyük Macar Ovası"
+        "great-hungarian-plain": "Büyük Macar Ovası",
+        "vestlandet-bergen": "Vestlandet ve Bergen"
       },
       "course": {
         "main": "Ana yemek",
@@ -1206,7 +1208,8 @@
           "israeli": "İsrail mutfağı tarifleri",
           "pakistani": "Pakistan mutfağı tarifleri",
           "georgian": "Gürcü mutfağı tarifleri",
-          "hungarian": "Macar tarifleri"
+          "hungarian": "Macar tarifleri",
+          "norwegian": "Norveç tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

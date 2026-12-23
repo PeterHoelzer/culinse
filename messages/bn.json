@@ -773,7 +773,8 @@
         "israeli": "ইসরায়েলি",
         "pakistani": "পাকিস্তানি",
         "georgian": "জর্জিয়ান",
-        "hungarian": "হাঙ্গেরিয়ান"
+        "hungarian": "হাঙ্গেরিয়ান",
+        "norwegian": "নরওয়েজীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "তিবিলিসি ও কার্তলি",
         "kakheti": "কাখেতি",
         "budapest": "বুদাপেস্ট",
-        "great-hungarian-plain": "গ্রেট হাঙ্গেরিয়ান প্লেইন"
+        "great-hungarian-plain": "গ্রেট হাঙ্গেরিয়ান প্লেইন",
+        "vestlandet-bergen": "ভেস্টল্যান্ডেট ও বের্গেন"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1206,7 +1208,8 @@
           "israeli": "ইসরায়েলি রেসিপি",
           "pakistani": "পাকিস্তানি রেসিপি",
           "georgian": "জর্জিয়ান রেসিপি",
-          "hungarian": "হাঙ্গেরিয়ান রেসিপি"
+          "hungarian": "হাঙ্গেরিয়ান রেসিপি",
+          "norwegian": "নরওয়েজীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

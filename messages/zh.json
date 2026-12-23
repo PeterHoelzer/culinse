@@ -773,7 +773,8 @@
         "israeli": "以色列菜",
         "pakistani": "巴基斯坦菜",
         "georgian": "格鲁吉亚菜",
-        "hungarian": "匈牙利菜"
+        "hungarian": "匈牙利菜",
+        "norwegian": "挪威菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "第比利斯和卡特利",
         "kakheti": "卡赫季",
         "budapest": "布达佩斯",
-        "great-hungarian-plain": "匈牙利大平原"
+        "great-hungarian-plain": "匈牙利大平原",
+        "vestlandet-bergen": "西挪威和卑尔根"
       },
       "course": {
         "main": "主菜",
@@ -1206,7 +1208,8 @@
           "israeli": "以色列食谱",
           "pakistani": "巴基斯坦食谱",
           "georgian": "格鲁吉亚食谱",
-          "hungarian": "匈牙利食谱"
+          "hungarian": "匈牙利食谱",
+          "norwegian": "挪威食谱"
         },
         "course": {
           "main": "主菜食谱",

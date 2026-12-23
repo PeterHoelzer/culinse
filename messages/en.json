@@ -773,7 +773,8 @@
         "israeli": "Israeli",
         "pakistani": "Pakistani",
         "georgian": "Georgian",
-        "hungarian": "Hungarian"
+        "hungarian": "Hungarian",
+        "norwegian": "Norwegian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1101,7 +1102,8 @@
         "tbilisi-kartli": "Tbilisi and Kartli",
         "kakheti": "Kakheti",
         "budapest": "Budapest",
-        "great-hungarian-plain": "Great Hungarian Plain"
+        "great-hungarian-plain": "Great Hungarian Plain",
+        "vestlandet-bergen": "Western Norway and Bergen"
       },
       "course": {
         "main": "Main course",
@@ -1206,7 +1208,8 @@
           "israeli": "Israeli recipes",
           "pakistani": "Pakistani recipes",
           "georgian": "Georgian recipes",
-          "hungarian": "Hungarian recipes"
+          "hungarian": "Hungarian recipes",
+          "norwegian": "Norwegian recipes"
         },
         "course": {
           "main": "Main courses",
