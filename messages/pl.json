@@ -762,7 +762,8 @@
         "nigerian": "Nigeryjska",
         "finnish": "Fińska",
         "south-african": "Południowoafrykańska",
-        "ethiopian": "Etiopska"
+        "ethiopian": "Etiopska",
+        "tunisian": "Tunezyjska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "KwaZulu-Natal",
         "eastern-cape": "Prowincja Przylądkowa Wschodnia",
         "addis-ababa-central-highlands": "Addis Abeba i centralna wyżyna",
-        "gurage-southern-ethiopia": "Gurage i południe"
+        "gurage-southern-ethiopia": "Gurage i południe",
+        "tunis-cap-bon": "Tunis i Cap Bon",
+        "sfax-kerkennah": "Sfax i Kerkennah",
+        "tunisian-sahel": "Sahel tunezyjski",
+        "djerba-southern-tunisia": "Djerba i południe"
       },
       "course": {
         "main": "Danie główne",
@@ -1152,7 +1157,8 @@
           "nigerian": "Kuchnia nigeryjska",
           "finnish": "Kuchnia fińska",
           "south-african": "Kuchnia południowoafrykańska",
-          "ethiopian": "Kuchnia etiopska"
+          "ethiopian": "Kuchnia etiopska",
+          "tunisian": "Kuchnia tunezyjska"
         },
         "course": {
           "main": "Dania główne",

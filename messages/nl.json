@@ -762,7 +762,8 @@
         "nigerian": "Nigeriaans",
         "finnish": "Fins",
         "south-african": "Zuid-Afrikaans",
-        "ethiopian": "Ethiopisch"
+        "ethiopian": "Ethiopisch",
+        "tunisian": "Tunesisch"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "KwaZulu-Natal",
         "eastern-cape": "Oost-Kaap",
         "addis-ababa-central-highlands": "Addis Abeba en centraal hoogland",
-        "gurage-southern-ethiopia": "Gurage en het zuiden"
+        "gurage-southern-ethiopia": "Gurage en het zuiden",
+        "tunis-cap-bon": "Tunis en Cap Bon",
+        "sfax-kerkennah": "Sfax en Kerkennah",
+        "tunisian-sahel": "Tunesische Sahel",
+        "djerba-southern-tunisia": "Djerba en het zuiden"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1152,7 +1157,8 @@
           "nigerian": "Nigeriaanse recepten",
           "finnish": "Finse recepten",
           "south-african": "Zuid-Afrikaanse recepten",
-          "ethiopian": "Ethiopische recepten"
+          "ethiopian": "Ethiopische recepten",
+          "tunisian": "Tunesische recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

@@ -762,7 +762,8 @@
         "nigerian": "ナイジェリア料理",
         "finnish": "フィンランド料理",
         "south-african": "南アフリカ料理",
-        "ethiopian": "エチオピア料理"
+        "ethiopian": "エチオピア料理",
+        "tunisian": "チュニジア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "クワズール・ナタール",
         "eastern-cape": "東ケープ",
         "addis-ababa-central-highlands": "アディスアベバと中央高地",
-        "gurage-southern-ethiopia": "グラゲと南部"
+        "gurage-southern-ethiopia": "グラゲと南部",
+        "tunis-cap-bon": "チュニスとボン岬",
+        "sfax-kerkennah": "スファックスとカルケナ諸島",
+        "tunisian-sahel": "チュニジアのサヘル地方",
+        "djerba-southern-tunisia": "ジェルバ島と南部"
       },
       "course": {
         "main": "メイン",
@@ -1152,7 +1157,8 @@
           "nigerian": "ナイジェリア料理レシピ",
           "finnish": "フィンランド料理レシピ",
           "south-african": "南アフリカ料理レシピ",
-          "ethiopian": "エチオピア料理レシピ"
+          "ethiopian": "エチオピア料理レシピ",
+          "tunisian": "チュニジア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

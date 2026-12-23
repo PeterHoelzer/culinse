@@ -762,7 +762,8 @@
         "nigerian": "Нигерийская",
         "finnish": "Финская",
         "south-african": "Южноафриканская",
-        "ethiopian": "Эфиопская"
+        "ethiopian": "Эфиопская",
+        "tunisian": "Тунисская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "Квазулу-Натал",
         "eastern-cape": "Восточный Кейп",
         "addis-ababa-central-highlands": "Аддис-Абеба и центральное нагорье",
-        "gurage-southern-ethiopia": "Гураге и юг"
+        "gurage-southern-ethiopia": "Гураге и юг",
+        "tunis-cap-bon": "Город Тунис и Кап-Бон",
+        "sfax-kerkennah": "Сфакс и Керкенна",
+        "tunisian-sahel": "Тунисский Сахель",
+        "djerba-southern-tunisia": "Джерба и юг"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1152,7 +1157,8 @@
           "nigerian": "Нигерийские рецепты",
           "finnish": "Финские рецепты",
           "south-african": "Южноафриканские рецепты",
-          "ethiopian": "Эфиопские рецепты"
+          "ethiopian": "Эфиопские рецепты",
+          "tunisian": "Тунисские рецепты"
         },
         "course": {
           "main": "Основные блюда",

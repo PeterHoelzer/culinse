@@ -762,7 +762,8 @@
         "nigerian": "Nigerijská",
         "finnish": "Finská",
         "south-african": "Jihoafrická",
-        "ethiopian": "Etiopská"
+        "ethiopian": "Etiopská",
+        "tunisian": "Tuniská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "KwaZulu-Natal",
         "eastern-cape": "Východní Kapsko",
         "addis-ababa-central-highlands": "Addis Abeba a středoetiopská vysočina",
-        "gurage-southern-ethiopia": "Gurage a jih"
+        "gurage-southern-ethiopia": "Gurage a jih",
+        "tunis-cap-bon": "Tunis a Cap Bon",
+        "sfax-kerkennah": "Sfax a Kerkennah",
+        "tunisian-sahel": "Tuniský Sahel",
+        "djerba-southern-tunisia": "Djerba a jih"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1152,7 +1157,8 @@
           "nigerian": "Nigerijská kuchyně",
           "finnish": "Finská kuchyně",
           "south-african": "Jihoafrická kuchyně",
-          "ethiopian": "Etiopská kuchyně"
+          "ethiopian": "Etiopská kuchyně",
+          "tunisian": "Tuniská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

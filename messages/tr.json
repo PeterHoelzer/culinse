@@ -762,7 +762,8 @@
         "nigerian": "Nijerya",
         "finnish": "Finlandiya",
         "south-african": "Güney Afrika",
-        "ethiopian": "Etiyopya"
+        "ethiopian": "Etiyopya",
+        "tunisian": "Tunus"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1058,7 +1059,11 @@
         "kwazulu-natal": "KwaZulu-Natal",
         "eastern-cape": "Doğu Kap",
         "addis-ababa-central-highlands": "Addis Ababa ve Orta Yaylalar",
-        "gurage-southern-ethiopia": "Gurage ve Güney"
+        "gurage-southern-ethiopia": "Gurage ve Güney",
+        "tunis-cap-bon": "Tunus şehri ve Cap Bon",
+        "sfax-kerkennah": "Sfax ve Kerkennah",
+        "tunisian-sahel": "Tunus Saheli",
+        "djerba-southern-tunisia": "Djerba ve güney"
       },
       "course": {
         "main": "Ana yemek",
@@ -1152,7 +1157,8 @@
           "nigerian": "Nijerya tarifleri",
           "finnish": "Finlandiya tarifleri",
           "south-african": "Güney Afrika tarifleri",
-          "ethiopian": "Etiyopya tarifleri"
+          "ethiopian": "Etiyopya tarifleri",
+          "tunisian": "Tunus tarifleri"
         },
         "course": {
           "main": "Ana yemekler",
