@@ -760,7 +760,8 @@
         "colombian": "コロンビア料理",
         "venezuelan": "ベネズエラ料理",
         "nigerian": "ナイジェリア料理",
-        "finnish": "フィンランド料理"
+        "finnish": "フィンランド料理",
+        "south-african": "南アフリカ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1051,7 +1052,10 @@
         "savo": "サヴォ地方",
         "western-finland": "フィンランド西部",
         "finnish-karelia": "カレリア",
-        "finnish-lapland": "ラップランド"
+        "finnish-lapland": "ラップランド",
+        "western-cape": "西ケープ",
+        "kwazulu-natal": "クワズール・ナタール",
+        "eastern-cape": "東ケープ"
       },
       "course": {
         "main": "メイン",
@@ -1143,7 +1147,8 @@
           "colombian": "コロンビア料理レシピ",
           "venezuelan": "ベネズエラ料理レシピ",
           "nigerian": "ナイジェリア料理レシピ",
-          "finnish": "フィンランド料理レシピ"
+          "finnish": "フィンランド料理レシピ",
+          "south-african": "南アフリカ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

@@ -760,7 +760,8 @@
         "colombian": "Kolumbijska",
         "venezuelan": "Wenezuelska",
         "nigerian": "Nigeryjska",
-        "finnish": "Fińska"
+        "finnish": "Fińska",
+        "south-african": "Południowoafrykańska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1051,7 +1052,10 @@
         "savo": "Savo",
         "western-finland": "Zachodnia Finlandia",
         "finnish-karelia": "Karelia",
-        "finnish-lapland": "Laponia"
+        "finnish-lapland": "Laponia",
+        "western-cape": "Prowincja Przylądkowa Zachodnia",
+        "kwazulu-natal": "KwaZulu-Natal",
+        "eastern-cape": "Prowincja Przylądkowa Wschodnia"
       },
       "course": {
         "main": "Danie główne",
@@ -1143,7 +1147,8 @@
           "colombian": "Kuchnia kolumbijska",
           "venezuelan": "Kuchnia wenezuelska",
           "nigerian": "Kuchnia nigeryjska",
-          "finnish": "Kuchnia fińska"
+          "finnish": "Kuchnia fińska",
+          "south-african": "Kuchnia południowoafrykańska"
         },
         "course": {
           "main": "Dania główne",

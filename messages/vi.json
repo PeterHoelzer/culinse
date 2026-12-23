@@ -760,7 +760,8 @@
         "colombian": "Colombia",
         "venezuelan": "Venezuela",
         "nigerian": "Nigeria",
-        "finnish": "Phần Lan"
+        "finnish": "Phần Lan",
+        "south-african": "Nam Phi"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1051,7 +1052,10 @@
         "savo": "Savo",
         "western-finland": "Miền Tây Phần Lan",
         "finnish-karelia": "Karelia",
-        "finnish-lapland": "Lapland"
+        "finnish-lapland": "Lapland",
+        "western-cape": "Western Cape",
+        "kwazulu-natal": "KwaZulu-Natal",
+        "eastern-cape": "Eastern Cape"
       },
       "course": {
         "main": "Món chính",
@@ -1143,7 +1147,8 @@
           "colombian": "Công thức món Colombia",
           "venezuelan": "Công thức món Venezuela",
           "nigerian": "Công thức món Nigeria",
-          "finnish": "Công thức món Phần Lan"
+          "finnish": "Công thức món Phần Lan",
+          "south-african": "Công thức món Nam Phi"
         },
         "course": {
           "main": "Món chính",

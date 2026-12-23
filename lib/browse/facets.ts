@@ -93,6 +93,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "venezuelan", tags: ["venezuela", "venezolanisch"], aliases: ["venezuela", "venezolanisch", "venezolanische", "venezuelan", "venezolana", "venezolanas", "vénézuélien", "vénézuélienne", "vénézuéliennes", "venezuelien", "venezuelienne", "venezuelana", "venezuelane", "venezuelanas", "venezolaans", "venezolaanse", "wenezuela", "wenezuelska", "venezuelská", "venezuelska"] },
       { key: "nigerian", tags: ["nigeria", "nigerianisch"], aliases: ["nigeria", "nigerianisch", "nigerianische", "nigerian", "nigeriana", "nigerianas", "nigériane", "nigérianes", "nigerian", "nigeriane", "nigéria", "nigeriaans", "nigeriaanse", "nigeryjska", "nigeryjskie", "nigerijská", "nigérie", "nijerya", "нигерия", "нигерийская", "尼日利亚", "ナイジェリア", "নাইজেরিয়া", "jollof", "suya", "egusi"] },
       { key: "finnish", tags: ["finnland", "finnisch"], aliases: ["finnland", "finnisch", "finnische", "finnish", "finland", "finlandesa", "finlandés", "finlandesas", "finlandia", "finlandaise", "finlandaises", "finlande", "finlandese", "finlandesi", "finlândia", "fins", "finse", "fińska", "fińskie", "finská", "finské", "finsko", "fin", "finlandiya", "финская", "финские", "финляндия", "芬兰", "フィンランド", "phần lan", "ফিনিশ", "ফিনল্যান্ড", "lohikeitto", "korvapuusti", "karjalanpiirakka"] },
+      { key: "south-african", tags: ["südafrika", "südafrikanisch"], aliases: ["südafrika", "suedafrika", "südafrikanisch", "südafrikanische", "south africa", "south african", "sudáfrica", "sudafricana", "sudafricanas", "sudafricano", "afrique du sud", "sud-africaine", "sud-africaines", "sudafrica", "sudafricane", "áfrica do sul", "sul-africana", "sul-africanas", "zuid-afrika", "zuid-afrikaans", "zuid-afrikaanse", "południowoafrykańska", "rpa", "jihoafrická", "jihoafrické", "jižní afrika", "güney afrika", "юар", "южноафриканская", "южная африка", "南非", "南アフリカ", "afrika selatan", "nam phi", "দক্ষিণ আফ্রিকা", "braai", "bobotie", "potjie", "kapmalaiisch", "cape malay", "durban"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -422,6 +423,9 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("finnish", "western-finland", "westfinnland"),
       localRegion("finnish", "finnish-karelia", "finnisches karelien"),
       localRegion("finnish", "finnish-lapland", "finnisches lappland"),
+      localRegion("south-african", "western-cape", "westkap"),
+      localRegion("south-african", "kwazulu-natal", "kwazulu-natal"),
+      localRegion("south-african", "eastern-cape", "ostkap"),
     ],
   },
   {

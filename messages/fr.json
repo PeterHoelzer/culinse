@@ -760,7 +760,8 @@
         "colombian": "Colombienne",
         "venezuelan": "Vénézuélienne",
         "nigerian": "Nigériane",
-        "finnish": "Finlandaise"
+        "finnish": "Finlandaise",
+        "south-african": "Sud-africaine"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -1051,7 +1052,10 @@
         "savo": "Savo",
         "western-finland": "Ouest de la Finlande",
         "finnish-karelia": "Carélie",
-        "finnish-lapland": "Laponie"
+        "finnish-lapland": "Laponie",
+        "western-cape": "Cap-Occidental",
+        "kwazulu-natal": "KwaZulu-Natal",
+        "eastern-cape": "Cap-Oriental"
       },
       "course": {
         "main": "Plat principal",
@@ -1143,7 +1147,8 @@
           "colombian": "Recettes colombiennes",
           "venezuelan": "Recettes vénézuéliennes",
           "nigerian": "Recettes nigérianes",
-          "finnish": "Recettes finlandaises"
+          "finnish": "Recettes finlandaises",
+          "south-african": "Recettes sud-africaines"
         },
         "course": {
           "main": "Plats principaux",
