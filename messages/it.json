@@ -767,7 +767,8 @@
         "egyptian": "Egiziana",
         "algerian": "Algerina",
         "levantine": "Levantina",
-        "australian": "Australiana"
+        "australian": "Australiana",
+        "danish": "Danese"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1180,7 +1181,8 @@
           "egyptian": "Ricette egiziane",
           "algerian": "Ricette algerine",
           "levantine": "Ricette levantine",
-          "australian": "Ricette australiane"
+          "australian": "Ricette australiane",
+          "danish": "Ricette danesi"
         },
         "course": {
           "main": "Piatti principali",

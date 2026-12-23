@@ -767,7 +767,8 @@
         "egyptian": "Egyptská",
         "algerian": "Alžírská",
         "levantine": "Levantská",
-        "australian": "Australská"
+        "australian": "Australská",
+        "danish": "Dánská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1180,7 +1181,8 @@
           "egyptian": "Egyptská kuchyně",
           "algerian": "Alžírská kuchyně",
           "levantine": "Levantská kuchyně",
-          "australian": "Australská kuchyně"
+          "australian": "Australská kuchyně",
+          "danish": "Dánská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

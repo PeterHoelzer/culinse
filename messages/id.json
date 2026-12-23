@@ -767,7 +767,8 @@
         "egyptian": "Mesir",
         "algerian": "Aljazair",
         "levantine": "Levant",
-        "australian": "Australia"
+        "australian": "Australia",
+        "danish": "Denmark"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1180,7 +1181,8 @@
           "egyptian": "Resep masakan Mesir",
           "algerian": "Resep masakan Aljazair",
           "levantine": "Resep masakan Levant",
-          "australian": "Resep masakan Australia"
+          "australian": "Resep masakan Australia",
+          "danish": "Resep masakan Denmark"
         },
         "course": {
           "main": "Hidangan utama",

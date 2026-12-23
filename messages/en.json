@@ -767,7 +767,8 @@
         "egyptian": "Egyptian",
         "algerian": "Algerian",
         "levantine": "Levantine",
-        "australian": "Australian"
+        "australian": "Australian",
+        "danish": "Danish"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1180,7 +1181,8 @@
           "egyptian": "Egyptian recipes",
           "algerian": "Algerian recipes",
           "levantine": "Levantine recipes",
-          "australian": "Australian recipes"
+          "australian": "Australian recipes",
+          "danish": "Danish recipes"
         },
         "course": {
           "main": "Main courses",

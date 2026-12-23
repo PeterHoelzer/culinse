@@ -767,7 +767,8 @@
         "egyptian": "エジプト料理",
         "algerian": "アルジェリア料理",
         "levantine": "レヴァント料理",
-        "australian": "オーストラリア料理"
+        "australian": "オーストラリア料理",
+        "danish": "デンマーク料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1180,7 +1181,8 @@
           "egyptian": "エジプト料理レシピ",
           "algerian": "アルジェリア料理レシピ",
           "levantine": "レヴァント料理レシピ",
-          "australian": "オーストラリア料理レシピ"
+          "australian": "オーストラリア料理レシピ",
+          "danish": "デンマーク料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

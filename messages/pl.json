@@ -767,7 +767,8 @@
         "egyptian": "Egipska",
         "algerian": "Algierska",
         "levantine": "Lewantyńska",
-        "australian": "Australijska"
+        "australian": "Australijska",
+        "danish": "Duńska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1180,7 +1181,8 @@
           "egyptian": "Kuchnia egipska",
           "algerian": "Kuchnia algierska",
           "levantine": "Kuchnia lewantyńska",
-          "australian": "Kuchnia australijska"
+          "australian": "Kuchnia australijska",
+          "danish": "Kuchnia duńska"
         },
         "course": {
           "main": "Dania główne",

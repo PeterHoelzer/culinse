@@ -767,7 +767,8 @@
         "egyptian": "Mısır mutfağı",
         "algerian": "Cezayir",
         "levantine": "Levant mutfağı",
-        "australian": "Avustralya"
+        "australian": "Avustralya",
+        "danish": "Danimarka"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1180,7 +1181,8 @@
           "egyptian": "Mısır mutfağı tarifleri",
           "algerian": "Cezayir tarifleri",
           "levantine": "Levant mutfağı tarifleri",
-          "australian": "Avustralya tarifleri"
+          "australian": "Avustralya tarifleri",
+          "danish": "Danimarka tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -767,7 +767,8 @@
         "egyptian": "Ägyptisch",
         "algerian": "Algerisch",
         "levantine": "Levantinisch",
-        "australian": "Australisch"
+        "australian": "Australisch",
+        "danish": "Dänisch"
       },
       "region": {
         "macedonia": "Makedonien",
@@ -1180,7 +1181,8 @@
           "egyptian": "Ägyptische Rezepte",
           "algerian": "Algerische Rezepte",
           "levantine": "Levantinische Rezepte",
-          "australian": "Australische Rezepte"
+          "australian": "Australische Rezepte",
+          "danish": "Dänische Rezepte"
         },
         "course": {
           "main": "Hauptgerichte",

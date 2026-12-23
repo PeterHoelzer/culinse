@@ -767,7 +767,8 @@
         "egyptian": "Ai Cập",
         "algerian": "Algeria",
         "levantine": "Levant",
-        "australian": "Úc"
+        "australian": "Úc",
+        "danish": "Đan Mạch"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1180,7 +1181,8 @@
           "egyptian": "Công thức món Ai Cập",
           "algerian": "Công thức món Algeria",
           "levantine": "Công thức món vùng Levant",
-          "australian": "Công thức món Úc"
+          "australian": "Công thức món Úc",
+          "danish": "Công thức món Đan Mạch"
         },
         "course": {
           "main": "Món chính",
