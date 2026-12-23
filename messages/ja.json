@@ -763,7 +763,8 @@
         "finnish": "フィンランド料理",
         "south-african": "南アフリカ料理",
         "ethiopian": "エチオピア料理",
-        "tunisian": "チュニジア料理"
+        "tunisian": "チュニジア料理",
+        "egyptian": "エジプト料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "チュニスとボン岬",
         "sfax-kerkennah": "スファックスとカルケナ諸島",
         "tunisian-sahel": "チュニジアのサヘル地方",
-        "djerba-southern-tunisia": "ジェルバ島と南部"
+        "djerba-southern-tunisia": "ジェルバ島と南部",
+        "cairo-nile-delta": "カイロとナイルデルタ",
+        "alexandria-mediterranean-coast": "アレクサンドリアと地中海沿岸",
+        "upper-egypt-nubia": "上エジプトとヌビア"
       },
       "course": {
         "main": "メイン",
@@ -1158,7 +1162,8 @@
           "finnish": "フィンランド料理レシピ",
           "south-african": "南アフリカ料理レシピ",
           "ethiopian": "エチオピア料理レシピ",
-          "tunisian": "チュニジア料理レシピ"
+          "tunisian": "チュニジア料理レシピ",
+          "egyptian": "エジプト料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

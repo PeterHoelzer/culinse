@@ -763,7 +763,8 @@
         "finnish": "Finská",
         "south-african": "Jihoafrická",
         "ethiopian": "Etiopská",
-        "tunisian": "Tuniská"
+        "tunisian": "Tuniská",
+        "egyptian": "Egyptská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "Tunis a Cap Bon",
         "sfax-kerkennah": "Sfax a Kerkennah",
         "tunisian-sahel": "Tuniský Sahel",
-        "djerba-southern-tunisia": "Djerba a jih"
+        "djerba-southern-tunisia": "Djerba a jih",
+        "cairo-nile-delta": "Káhira a delta Nilu",
+        "alexandria-mediterranean-coast": "Alexandrie a středomořské pobřeží",
+        "upper-egypt-nubia": "Horní Egypt a Núbie"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1158,7 +1162,8 @@
           "finnish": "Finská kuchyně",
           "south-african": "Jihoafrická kuchyně",
           "ethiopian": "Etiopská kuchyně",
-          "tunisian": "Tuniská kuchyně"
+          "tunisian": "Tuniská kuchyně",
+          "egyptian": "Egyptská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

@@ -96,6 +96,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "south-african", tags: ["südafrika", "südafrikanisch"], aliases: ["südafrika", "suedafrika", "südafrikanisch", "südafrikanische", "south africa", "south african", "sudáfrica", "sudafricana", "sudafricanas", "sudafricano", "afrique du sud", "sud-africaine", "sud-africaines", "sudafrica", "sudafricane", "áfrica do sul", "sul-africana", "sul-africanas", "zuid-afrika", "zuid-afrikaans", "zuid-afrikaanse", "południowoafrykańska", "rpa", "jihoafrická", "jihoafrické", "jižní afrika", "güney afrika", "юар", "южноафриканская", "южная африка", "南非", "南アフリカ", "afrika selatan", "nam phi", "দক্ষিণ আফ্রিকা", "braai", "bobotie", "potjie", "kapmalaiisch", "cape malay", "durban"] },
       { key: "ethiopian", tags: ["äthiopien", "äthiopisch"], aliases: ["äthiopien", "äthiopisch", "äthiopische", "aethiopien", "aethiopisch", "ethiopia", "ethiopian", "etiopía", "etiopia", "etíope", "etíopes", "etiope", "etiopi", "éthiopie", "éthiopienne", "éthiopiennes", "ethiopie", "ethiopienne", "ethiopië", "ethiopisch", "ethiopische", "etiopska", "etiopskie", "etiopie", "etiopská", "etiyopya", "эфиопия", "эфиопская", "埃塞俄比亚", "エチオピア", "ইথিওপিয়া", "injera", "berbere", "doro wat"] },
       { key: "tunisian", tags: ["tunesien", "tunesisch"], aliases: ["tunesien", "tunesisch", "tunesische", "tunisia", "tunisian", "túnez", "tunecina", "tunecino", "tunecinas", "tunisie", "tunisien", "tunisienne", "tunisiennes", "tunisina", "tunisine", "tunísia", "tunisiana", "tunisianas", "tunesië", "tunesisch", "tunezja", "tunezyjska", "tunezyjskie", "tunisko", "tuniská", "tunus", "tunus mutfağı", "тунис", "тунисская", "突尼斯", "チュニジア", "তিউনিসিয়া", "chakchouka", "brik", "harissa", "lablabi", "makroud"] },
+      { key: "egyptian", tags: ["ägypten", "ägyptisch"], aliases: ["ägypten", "ägyptisch", "ägyptische", "aegypten", "aegyptisch", "aegyptische", "egypt", "egyptian", "egipto", "egipcia", "egipcio", "egipcias", "égypte", "égyptien", "égyptienne", "égyptiennes", "egypte", "egyptienne", "egitto", "egiziana", "egiziano", "egiziane", "egito", "egípcia", "egípcio", "egípcias", "egyptisch", "egyptische", "egipt", "egipska", "egipskie", "egyptská", "egyptské", "mısır mutfağı", "египет", "египетская", "埃及", "エジプト", "mesir", "ai cập", "মিশর", "মিশরীয়", "koshari", "kushari", "molokhia", "ful medames", "taameya", "basbousa"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -434,6 +435,9 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("tunisian", "sfax-kerkennah", "sfax und kerkennah"),
       localRegion("tunisian", "tunisian-sahel", "tunesischer sahel"),
       localRegion("tunisian", "djerba-southern-tunisia", "djerba und süden"),
+      localRegion("egyptian", "cairo-nile-delta", "kairo und nildelta"),
+      localRegion("egyptian", "alexandria-mediterranean-coast", "alexandria und mittelmeerküste"),
+      localRegion("egyptian", "upper-egypt-nubia", "oberägypten und nubien"),
     ],
   },
   {

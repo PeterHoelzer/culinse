@@ -763,7 +763,8 @@
         "finnish": "Fins",
         "south-african": "Zuid-Afrikaans",
         "ethiopian": "Ethiopisch",
-        "tunisian": "Tunesisch"
+        "tunisian": "Tunesisch",
+        "egyptian": "Egyptisch"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "Tunis en Cap Bon",
         "sfax-kerkennah": "Sfax en Kerkennah",
         "tunisian-sahel": "Tunesische Sahel",
-        "djerba-southern-tunisia": "Djerba en het zuiden"
+        "djerba-southern-tunisia": "Djerba en het zuiden",
+        "cairo-nile-delta": "Caïro en Nijldelta",
+        "alexandria-mediterranean-coast": "Alexandrië en Middellandse Zeekust",
+        "upper-egypt-nubia": "Opper-Egypte en Nubië"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1158,7 +1162,8 @@
           "finnish": "Finse recepten",
           "south-african": "Zuid-Afrikaanse recepten",
           "ethiopian": "Ethiopische recepten",
-          "tunisian": "Tunesische recepten"
+          "tunisian": "Tunesische recepten",
+          "egyptian": "Egyptische recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

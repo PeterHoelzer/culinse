@@ -763,7 +763,8 @@
         "finnish": "芬兰菜",
         "south-african": "南非菜",
         "ethiopian": "埃塞俄比亚菜",
-        "tunisian": "突尼斯菜"
+        "tunisian": "突尼斯菜",
+        "egyptian": "埃及菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "突尼斯市和邦角",
         "sfax-kerkennah": "斯法克斯和克肯纳群岛",
         "tunisian-sahel": "突尼斯萨赫勒地区",
-        "djerba-southern-tunisia": "杰尔巴岛和南部"
+        "djerba-southern-tunisia": "杰尔巴岛和南部",
+        "cairo-nile-delta": "开罗和尼罗河三角洲",
+        "alexandria-mediterranean-coast": "亚历山大和地中海沿岸",
+        "upper-egypt-nubia": "上埃及和努比亚"
       },
       "course": {
         "main": "主菜",
@@ -1158,7 +1162,8 @@
           "finnish": "芬兰食谱",
           "south-african": "南非食谱",
           "ethiopian": "埃塞俄比亚食谱",
-          "tunisian": "突尼斯食谱"
+          "tunisian": "突尼斯食谱",
+          "egyptian": "埃及食谱"
         },
         "course": {
           "main": "主菜食谱",

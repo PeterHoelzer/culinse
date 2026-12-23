@@ -763,7 +763,8 @@
         "finnish": "Finlandia",
         "south-african": "Afrika Selatan",
         "ethiopian": "Etiopia",
-        "tunisian": "Tunisia"
+        "tunisian": "Tunisia",
+        "egyptian": "Mesir"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "Tunis dan Cap Bon",
         "sfax-kerkennah": "Sfax dan Kerkennah",
         "tunisian-sahel": "Sahel Tunisia",
-        "djerba-southern-tunisia": "Djerba dan selatan"
+        "djerba-southern-tunisia": "Djerba dan selatan",
+        "cairo-nile-delta": "Kairo dan Delta Nil",
+        "alexandria-mediterranean-coast": "Aleksandria dan pesisir Laut Tengah",
+        "upper-egypt-nubia": "Mesir Hulu dan Nubia"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1158,7 +1162,8 @@
           "finnish": "Resep masakan Finlandia",
           "south-african": "Resep masakan Afrika Selatan",
           "ethiopian": "Resep masakan Etiopia",
-          "tunisian": "Resep masakan Tunisia"
+          "tunisian": "Resep masakan Tunisia",
+          "egyptian": "Resep masakan Mesir"
         },
         "course": {
           "main": "Hidangan utama",

@@ -763,7 +763,8 @@
         "finnish": "Phần Lan",
         "south-african": "Nam Phi",
         "ethiopian": "Ethiopia",
-        "tunisian": "Tunisia"
+        "tunisian": "Tunisia",
+        "egyptian": "Ai Cập"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "Tunis và Cap Bon",
         "sfax-kerkennah": "Sfax và Kerkennah",
         "tunisian-sahel": "Vùng Sahel của Tunisia",
-        "djerba-southern-tunisia": "Djerba và miền Nam"
+        "djerba-southern-tunisia": "Djerba và miền Nam",
+        "cairo-nile-delta": "Cairo và đồng bằng sông Nile",
+        "alexandria-mediterranean-coast": "Alexandria và bờ biển Địa Trung Hải",
+        "upper-egypt-nubia": "Thượng Ai Cập và Nubia"
       },
       "course": {
         "main": "Món chính",
@@ -1158,7 +1162,8 @@
           "finnish": "Công thức món Phần Lan",
           "south-african": "Công thức món Nam Phi",
           "ethiopian": "Công thức món Ethiopia",
-          "tunisian": "Công thức món Tunisia"
+          "tunisian": "Công thức món Tunisia",
+          "egyptian": "Công thức món Ai Cập"
         },
         "course": {
           "main": "Món chính",

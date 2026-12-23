@@ -763,7 +763,8 @@
         "finnish": "ফিনিশ",
         "south-african": "দক্ষিণ আফ্রিকান",
         "ethiopian": "ইথিওপিয়ান",
-        "tunisian": "তিউনিসীয়"
+        "tunisian": "তিউনিসীয়",
+        "egyptian": "মিশরীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "তিউনিস ও কাপ বোঁ",
         "sfax-kerkennah": "স্ফ্যাক্স ও কেরকেন্না",
         "tunisian-sahel": "তিউনিসীয় সাহেল",
-        "djerba-southern-tunisia": "জেরবা ও দক্ষিণাঞ্চল"
+        "djerba-southern-tunisia": "জেরবা ও দক্ষিণাঞ্চল",
+        "cairo-nile-delta": "কায়রো ও নীল ডেল্টা",
+        "alexandria-mediterranean-coast": "আলেকজান্দ্রিয়া ও ভূমধ্যসাগরীয় উপকূল",
+        "upper-egypt-nubia": "উচ্চ মিশর ও নুবিয়া"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1158,7 +1162,8 @@
           "finnish": "ফিনিশ রেসিপি",
           "south-african": "দক্ষিণ আফ্রিকান রেসিপি",
           "ethiopian": "ইথিওপিয়ান রেসিপি",
-          "tunisian": "তিউনিসীয় রেসিপি"
+          "tunisian": "তিউনিসীয় রেসিপি",
+          "egyptian": "মিশরীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

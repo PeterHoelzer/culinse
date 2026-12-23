@@ -763,7 +763,8 @@
         "finnish": "Finlandesa",
         "south-african": "Sudafricana",
         "ethiopian": "Etíope",
-        "tunisian": "Tunecina"
+        "tunisian": "Tunecina",
+        "egyptian": "Egipcia"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1063,7 +1064,10 @@
         "tunis-cap-bon": "Túnez capital y Cap Bon",
         "sfax-kerkennah": "Sfax y Kerkennah",
         "tunisian-sahel": "Sahel tunecino",
-        "djerba-southern-tunisia": "Djerba y el sur"
+        "djerba-southern-tunisia": "Djerba y el sur",
+        "cairo-nile-delta": "El Cairo y delta del Nilo",
+        "alexandria-mediterranean-coast": "Alejandría y costa mediterránea",
+        "upper-egypt-nubia": "Alto Egipto y Nubia"
       },
       "course": {
         "main": "Plato principal",
@@ -1158,7 +1162,8 @@
           "finnish": "Recetas finlandesas",
           "south-african": "Recetas sudafricanas",
           "ethiopian": "Recetas etíopes",
-          "tunisian": "Recetas tunecinas"
+          "tunisian": "Recetas tunecinas",
+          "egyptian": "Recetas egipcias"
         },
         "course": {
           "main": "Platos principales",
