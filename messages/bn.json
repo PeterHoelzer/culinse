@@ -759,7 +759,8 @@
         "moroccan": "মরোক্কান",
         "colombian": "কলম্বিয়ান",
         "venezuelan": "ভেনেজুয়েলান",
-        "nigerian": "নাইজেরিয়ান"
+        "nigerian": "নাইজেরিয়ান",
+        "finnish": "ফিনিশ"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "দক্ষিণ-পশ্চিম ও লাগোস",
         "northern-nigeria-middle-belt": "উত্তরাঞ্চল ও মিডল বেল্ট",
         "niger-delta-south-south": "দক্ষিণ-দক্ষিণ ও নাইজার বদ্বীপ",
-        "southeast-nigeria": "দক্ষিণ-পূর্ব নাইজেরিয়া"
+        "southeast-nigeria": "দক্ষিণ-পূর্ব নাইজেরিয়া",
+        "savo": "সাভো",
+        "western-finland": "পশ্চিম ফিনল্যান্ড",
+        "finnish-karelia": "কারেলিয়া",
+        "finnish-lapland": "ল্যাপল্যান্ড"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1137,7 +1142,8 @@
           "moroccan": "মরোক্কান রেসিপি",
           "colombian": "কলম্বিয়ান রেসিপি",
           "venezuelan": "ভেনেজুয়েলান রেসিপি",
-          "nigerian": "নাইজেরিয়ান রেসিপি"
+          "nigerian": "নাইজেরিয়ান রেসিপি",
+          "finnish": "ফিনিশ রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

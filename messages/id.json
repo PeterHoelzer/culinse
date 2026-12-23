@@ -759,7 +759,8 @@
         "moroccan": "Maroko",
         "colombian": "Kolombia",
         "venezuelan": "Venezuela",
-        "nigerian": "Nigeria"
+        "nigerian": "Nigeria",
+        "finnish": "Finlandia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "Barat Daya dan Lagos",
         "northern-nigeria-middle-belt": "Utara dan Middle Belt",
         "niger-delta-south-south": "Selatan-Selatan dan Delta Niger",
-        "southeast-nigeria": "Nigeria Tenggara"
+        "southeast-nigeria": "Nigeria Tenggara",
+        "savo": "Savo",
+        "western-finland": "Finlandia Barat",
+        "finnish-karelia": "Karelia",
+        "finnish-lapland": "Lapland"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1137,7 +1142,8 @@
           "moroccan": "Resep masakan Maroko",
           "colombian": "Resep masakan Kolombia",
           "venezuelan": "Resep masakan Venezuela",
-          "nigerian": "Resep masakan Nigeria"
+          "nigerian": "Resep masakan Nigeria",
+          "finnish": "Resep masakan Finlandia"
         },
         "course": {
           "main": "Hidangan utama",

@@ -759,7 +759,8 @@
         "moroccan": "Ma-rốc",
         "colombian": "Colombia",
         "venezuelan": "Venezuela",
-        "nigerian": "Nigeria"
+        "nigerian": "Nigeria",
+        "finnish": "Phần Lan"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "Tây Nam và Lagos",
         "northern-nigeria-middle-belt": "Miền Bắc và Middle Belt",
         "niger-delta-south-south": "Nam-Nam và châu thổ sông Niger",
-        "southeast-nigeria": "Đông Nam Nigeria"
+        "southeast-nigeria": "Đông Nam Nigeria",
+        "savo": "Savo",
+        "western-finland": "Miền Tây Phần Lan",
+        "finnish-karelia": "Karelia",
+        "finnish-lapland": "Lapland"
       },
       "course": {
         "main": "Món chính",
@@ -1137,7 +1142,8 @@
           "moroccan": "Công thức món Ma-rốc",
           "colombian": "Công thức món Colombia",
           "venezuelan": "Công thức món Venezuela",
-          "nigerian": "Công thức món Nigeria"
+          "nigerian": "Công thức món Nigeria",
+          "finnish": "Công thức món Phần Lan"
         },
         "course": {
           "main": "Món chính",

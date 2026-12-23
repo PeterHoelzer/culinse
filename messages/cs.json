@@ -759,7 +759,8 @@
         "moroccan": "Marocká",
         "colombian": "Kolumbijská",
         "venezuelan": "Venezuelská",
-        "nigerian": "Nigerijská"
+        "nigerian": "Nigerijská",
+        "finnish": "Finská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "Jihozápad a Lagos",
         "northern-nigeria-middle-belt": "Sever a Middle Belt",
         "niger-delta-south-south": "Jih-jih a delta Nigeru",
-        "southeast-nigeria": "Jihovýchodní Nigérie"
+        "southeast-nigeria": "Jihovýchodní Nigérie",
+        "savo": "Savo",
+        "western-finland": "Západní Finsko",
+        "finnish-karelia": "Karélie",
+        "finnish-lapland": "Laponsko"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1137,7 +1142,8 @@
           "moroccan": "Marocká kuchyně",
           "colombian": "Kolumbijská kuchyně",
           "venezuelan": "Venezuelská kuchyně",
-          "nigerian": "Nigerijská kuchyně"
+          "nigerian": "Nigerijská kuchyně",
+          "finnish": "Finská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

@@ -92,6 +92,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "colombian", tags: ["kolumbien", "kolumbianisch"], aliases: ["kolumbien", "kolumbianisch", "kolumbianische", "colombia", "colombian", "colombiana", "colombianas", "colombie", "colombien", "colombienne", "colombiennes", "colombiane", "colômbia", "colombiaans", "colombiaanse", "kolumbia", "kolumbijska", "kolumbie", "kolumbijská", "kolombiya"] },
       { key: "venezuelan", tags: ["venezuela", "venezolanisch"], aliases: ["venezuela", "venezolanisch", "venezolanische", "venezuelan", "venezolana", "venezolanas", "vénézuélien", "vénézuélienne", "vénézuéliennes", "venezuelien", "venezuelienne", "venezuelana", "venezuelane", "venezuelanas", "venezolaans", "venezolaanse", "wenezuela", "wenezuelska", "venezuelská", "venezuelska"] },
       { key: "nigerian", tags: ["nigeria", "nigerianisch"], aliases: ["nigeria", "nigerianisch", "nigerianische", "nigerian", "nigeriana", "nigerianas", "nigériane", "nigérianes", "nigerian", "nigeriane", "nigéria", "nigeriaans", "nigeriaanse", "nigeryjska", "nigeryjskie", "nigerijská", "nigérie", "nijerya", "нигерия", "нигерийская", "尼日利亚", "ナイジェリア", "নাইজেরিয়া", "jollof", "suya", "egusi"] },
+      { key: "finnish", tags: ["finnland", "finnisch"], aliases: ["finnland", "finnisch", "finnische", "finnish", "finland", "finlandesa", "finlandés", "finlandesas", "finlandia", "finlandaise", "finlandaises", "finlande", "finlandese", "finlandesi", "finlândia", "fins", "finse", "fińska", "fińskie", "finská", "finské", "finsko", "fin", "finlandiya", "финская", "финские", "финляндия", "芬兰", "フィンランド", "phần lan", "ফিনিশ", "ফিনল্যান্ড", "lohikeitto", "korvapuusti", "karjalanpiirakka"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -417,6 +418,10 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("nigerian", "northern-nigeria-middle-belt", "norden und middle belt"),
       localRegion("nigerian", "niger-delta-south-south", "süd-süd und nigerdelta"),
       localRegion("nigerian", "southeast-nigeria", "südostnigeria"),
+      localRegion("finnish", "savo", "savo"),
+      localRegion("finnish", "western-finland", "westfinnland"),
+      localRegion("finnish", "finnish-karelia", "finnisches karelien"),
+      localRegion("finnish", "finnish-lapland", "finnisches lappland"),
     ],
   },
   {

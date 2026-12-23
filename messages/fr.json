@@ -759,7 +759,8 @@
         "moroccan": "Marocaine",
         "colombian": "Colombienne",
         "venezuelan": "Vénézuélienne",
-        "nigerian": "Nigériane"
+        "nigerian": "Nigériane",
+        "finnish": "Finlandaise"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "Sud-Ouest et Lagos",
         "northern-nigeria-middle-belt": "Nord et Middle Belt",
         "niger-delta-south-south": "Sud-Sud et delta du Niger",
-        "southeast-nigeria": "Sud-Est du Nigéria"
+        "southeast-nigeria": "Sud-Est du Nigéria",
+        "savo": "Savo",
+        "western-finland": "Ouest de la Finlande",
+        "finnish-karelia": "Carélie",
+        "finnish-lapland": "Laponie"
       },
       "course": {
         "main": "Plat principal",
@@ -1137,7 +1142,8 @@
           "moroccan": "Recettes marocaines",
           "colombian": "Recettes colombiennes",
           "venezuelan": "Recettes vénézuéliennes",
-          "nigerian": "Recettes nigérianes"
+          "nigerian": "Recettes nigérianes",
+          "finnish": "Recettes finlandaises"
         },
         "course": {
           "main": "Plats principaux",

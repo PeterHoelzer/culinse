@@ -759,7 +759,8 @@
         "moroccan": "Fas",
         "colombian": "Kolombiya",
         "venezuelan": "Venezuela",
-        "nigerian": "Nijerya"
+        "nigerian": "Nijerya",
+        "finnish": "Finlandiya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "Güneybatı ve Lagos",
         "northern-nigeria-middle-belt": "Kuzey ve Middle Belt",
         "niger-delta-south-south": "Güney-Güney ve Nijer Deltası",
-        "southeast-nigeria": "Güneydoğu Nijerya"
+        "southeast-nigeria": "Güneydoğu Nijerya",
+        "savo": "Savo",
+        "western-finland": "Batı Finlandiya",
+        "finnish-karelia": "Karelya",
+        "finnish-lapland": "Laponya"
       },
       "course": {
         "main": "Ana yemek",
@@ -1137,7 +1142,8 @@
           "moroccan": "Fas tarifleri",
           "colombian": "Kolombiya tarifleri",
           "venezuelan": "Venezuela tarifleri",
-          "nigerian": "Nijerya tarifleri"
+          "nigerian": "Nijerya tarifleri",
+          "finnish": "Finlandiya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -759,7 +759,8 @@
         "moroccan": "摩洛哥菜",
         "colombian": "哥伦比亚菜",
         "venezuelan": "委内瑞拉菜",
-        "nigerian": "尼日利亚菜"
+        "nigerian": "尼日利亚菜",
+        "finnish": "芬兰菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "西南部和拉各斯",
         "northern-nigeria-middle-belt": "北部和中部地带",
         "niger-delta-south-south": "南南区和尼日尔河三角洲",
-        "southeast-nigeria": "尼日利亚东南部"
+        "southeast-nigeria": "尼日利亚东南部",
+        "savo": "萨沃",
+        "western-finland": "芬兰西部",
+        "finnish-karelia": "卡累利阿",
+        "finnish-lapland": "拉普兰"
       },
       "course": {
         "main": "主菜",
@@ -1137,7 +1142,8 @@
           "moroccan": "摩洛哥食谱",
           "colombian": "哥伦比亚食谱",
           "venezuelan": "委内瑞拉食谱",
-          "nigerian": "尼日利亚食谱"
+          "nigerian": "尼日利亚食谱",
+          "finnish": "芬兰食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -759,7 +759,8 @@
         "moroccan": "モロッコ料理",
         "colombian": "コロンビア料理",
         "venezuelan": "ベネズエラ料理",
-        "nigerian": "ナイジェリア料理"
+        "nigerian": "ナイジェリア料理",
+        "finnish": "フィンランド料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1046,7 +1047,11 @@
         "southwest-nigeria-lagos": "南西部とラゴス",
         "northern-nigeria-middle-belt": "北部とミドルベルト",
         "niger-delta-south-south": "サウスサウスとニジェール・デルタ",
-        "southeast-nigeria": "ナイジェリア南東部"
+        "southeast-nigeria": "ナイジェリア南東部",
+        "savo": "サヴォ地方",
+        "western-finland": "フィンランド西部",
+        "finnish-karelia": "カレリア",
+        "finnish-lapland": "ラップランド"
       },
       "course": {
         "main": "メイン",
@@ -1137,7 +1142,8 @@
           "moroccan": "モロッコ料理レシピ",
           "colombian": "コロンビア料理レシピ",
           "venezuelan": "ベネズエラ料理レシピ",
-          "nigerian": "ナイジェリア料理レシピ"
+          "nigerian": "ナイジェリア料理レシピ",
+          "finnish": "フィンランド料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
