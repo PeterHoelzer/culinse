@@ -764,7 +764,8 @@
         "south-african": "Afrika Selatan",
         "ethiopian": "Etiopia",
         "tunisian": "Tunisia",
-        "egyptian": "Mesir"
+        "egyptian": "Mesir",
+        "algerian": "Aljazair"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba dan selatan",
         "cairo-nile-delta": "Kairo dan Delta Nil",
         "alexandria-mediterranean-coast": "Aleksandria dan pesisir Laut Tengah",
-        "upper-egypt-nubia": "Mesir Hulu dan Nubia"
+        "upper-egypt-nubia": "Mesir Hulu dan Nubia",
+        "algiers-mitidja": "Aljir dan Mitidja",
+        "constantine-eastern-algeria": "Constantine dan timur",
+        "kabylia": "Kabylia",
+        "high-plateaus-aures": "Dataran tinggi dan Aurès",
+        "oran-tlemcen": "Oran, Tlemcen, dan barat"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1163,7 +1169,8 @@
           "south-african": "Resep masakan Afrika Selatan",
           "ethiopian": "Resep masakan Etiopia",
           "tunisian": "Resep masakan Tunisia",
-          "egyptian": "Resep masakan Mesir"
+          "egyptian": "Resep masakan Mesir",
+          "algerian": "Resep masakan Aljazair"
         },
         "course": {
           "main": "Hidangan utama",

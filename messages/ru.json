@@ -764,7 +764,8 @@
         "south-african": "Южноафриканская",
         "ethiopian": "Эфиопская",
         "tunisian": "Тунисская",
-        "egyptian": "Египетская"
+        "egyptian": "Египетская",
+        "algerian": "Алжирская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Джерба и юг",
         "cairo-nile-delta": "Каир и дельта Нила",
         "alexandria-mediterranean-coast": "Александрия и средиземноморское побережье",
-        "upper-egypt-nubia": "Верхний Египет и Нубия"
+        "upper-egypt-nubia": "Верхний Египет и Нубия",
+        "algiers-mitidja": "Город Алжир и Митиджа",
+        "constantine-eastern-algeria": "Константина и восток",
+        "kabylia": "Кабилия",
+        "high-plateaus-aures": "Высокие плато и Орес",
+        "oran-tlemcen": "Оран, Тлемсен и запад"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1163,7 +1169,8 @@
           "south-african": "Южноафриканские рецепты",
           "ethiopian": "Эфиопские рецепты",
           "tunisian": "Тунисские рецепты",
-          "egyptian": "Египетские рецепты"
+          "egyptian": "Египетские рецепты",
+          "algerian": "Алжирские рецепты"
         },
         "course": {
           "main": "Основные блюда",

@@ -764,7 +764,8 @@
         "south-african": "南アフリカ料理",
         "ethiopian": "エチオピア料理",
         "tunisian": "チュニジア料理",
-        "egyptian": "エジプト料理"
+        "egyptian": "エジプト料理",
+        "algerian": "アルジェリア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "ジェルバ島と南部",
         "cairo-nile-delta": "カイロとナイルデルタ",
         "alexandria-mediterranean-coast": "アレクサンドリアと地中海沿岸",
-        "upper-egypt-nubia": "上エジプトとヌビア"
+        "upper-egypt-nubia": "上エジプトとヌビア",
+        "algiers-mitidja": "アルジェとミティジャ平野",
+        "constantine-eastern-algeria": "コンスタンティーヌと東部",
+        "kabylia": "カビリア",
+        "high-plateaus-aures": "高原地帯とオーレス",
+        "oran-tlemcen": "オラン、トレムセンと西部"
       },
       "course": {
         "main": "メイン",
@@ -1163,7 +1169,8 @@
           "south-african": "南アフリカ料理レシピ",
           "ethiopian": "エチオピア料理レシピ",
           "tunisian": "チュニジア料理レシピ",
-          "egyptian": "エジプト料理レシピ"
+          "egyptian": "エジプト料理レシピ",
+          "algerian": "アルジェリア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

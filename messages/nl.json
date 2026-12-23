@@ -764,7 +764,8 @@
         "south-african": "Zuid-Afrikaans",
         "ethiopian": "Ethiopisch",
         "tunisian": "Tunesisch",
-        "egyptian": "Egyptisch"
+        "egyptian": "Egyptisch",
+        "algerian": "Algerijns"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba en het zuiden",
         "cairo-nile-delta": "Caïro en Nijldelta",
         "alexandria-mediterranean-coast": "Alexandrië en Middellandse Zeekust",
-        "upper-egypt-nubia": "Opper-Egypte en Nubië"
+        "upper-egypt-nubia": "Opper-Egypte en Nubië",
+        "algiers-mitidja": "Algiers en de Mitidja",
+        "constantine-eastern-algeria": "Constantine en het oosten",
+        "kabylia": "Kabylië",
+        "high-plateaus-aures": "Hoogvlakten en Aurès",
+        "oran-tlemcen": "Oran, Tlemcen en het westen"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1163,7 +1169,8 @@
           "south-african": "Zuid-Afrikaanse recepten",
           "ethiopian": "Ethiopische recepten",
           "tunisian": "Tunesische recepten",
-          "egyptian": "Egyptische recepten"
+          "egyptian": "Egyptische recepten",
+          "algerian": "Algerijnse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

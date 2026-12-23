@@ -764,7 +764,8 @@
         "south-african": "Sul-africana",
         "ethiopian": "Etíope",
         "tunisian": "Tunisiana",
-        "egyptian": "Egípcia"
+        "egyptian": "Egípcia",
+        "algerian": "Argelina"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba e o sul",
         "cairo-nile-delta": "Cairo e Delta do Nilo",
         "alexandria-mediterranean-coast": "Alexandria e costa do Mediterrâneo",
-        "upper-egypt-nubia": "Alto Egito e Núbia"
+        "upper-egypt-nubia": "Alto Egito e Núbia",
+        "algiers-mitidja": "Argel e Mitidja",
+        "constantine-eastern-algeria": "Constantine e o leste",
+        "kabylia": "Cabília",
+        "high-plateaus-aures": "Planaltos e Aurès",
+        "oran-tlemcen": "Orã, Tlemcen e o oeste"
       },
       "course": {
         "main": "Prato principal",
@@ -1163,7 +1169,8 @@
           "south-african": "Receitas sul-africanas",
           "ethiopian": "Receitas etíopes",
           "tunisian": "Receitas tunisianas",
-          "egyptian": "Receitas egípcias"
+          "egyptian": "Receitas egípcias",
+          "algerian": "Receitas argelinas"
         },
         "course": {
           "main": "Pratos principais",

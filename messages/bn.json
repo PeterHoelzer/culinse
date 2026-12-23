@@ -764,7 +764,8 @@
         "south-african": "দক্ষিণ আফ্রিকান",
         "ethiopian": "ইথিওপিয়ান",
         "tunisian": "তিউনিসীয়",
-        "egyptian": "মিশরীয়"
+        "egyptian": "মিশরীয়",
+        "algerian": "আলজেরীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "জেরবা ও দক্ষিণাঞ্চল",
         "cairo-nile-delta": "কায়রো ও নীল ডেল্টা",
         "alexandria-mediterranean-coast": "আলেকজান্দ্রিয়া ও ভূমধ্যসাগরীয় উপকূল",
-        "upper-egypt-nubia": "উচ্চ মিশর ও নুবিয়া"
+        "upper-egypt-nubia": "উচ্চ মিশর ও নুবিয়া",
+        "algiers-mitidja": "আলজিয়ার্স ও মিতিজা",
+        "constantine-eastern-algeria": "কনস্টানটাইন ও পূর্বাঞ্চল",
+        "kabylia": "কাবিলিয়া",
+        "high-plateaus-aures": "উচ্চভূমি ও আউরেস",
+        "oran-tlemcen": "ওরান, তলেমসেন ও পশ্চিমাঞ্চল"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1163,7 +1169,8 @@
           "south-african": "দক্ষিণ আফ্রিকান রেসিপি",
           "ethiopian": "ইথিওপিয়ান রেসিপি",
           "tunisian": "তিউনিসীয় রেসিপি",
-          "egyptian": "মিশরীয় রেসিপি"
+          "egyptian": "মিশরীয় রেসিপি",
+          "algerian": "আলজেরীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

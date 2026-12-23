@@ -764,7 +764,8 @@
         "south-african": "Jihoafrická",
         "ethiopian": "Etiopská",
         "tunisian": "Tuniská",
-        "egyptian": "Egyptská"
+        "egyptian": "Egyptská",
+        "algerian": "Alžírská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba a jih",
         "cairo-nile-delta": "Káhira a delta Nilu",
         "alexandria-mediterranean-coast": "Alexandrie a středomořské pobřeží",
-        "upper-egypt-nubia": "Horní Egypt a Núbie"
+        "upper-egypt-nubia": "Horní Egypt a Núbie",
+        "algiers-mitidja": "Alžír a Mitidja",
+        "constantine-eastern-algeria": "Constantine a východ",
+        "kabylia": "Kabylie",
+        "high-plateaus-aures": "Náhorní plošiny a Aurès",
+        "oran-tlemcen": "Oran, Tlemcen a západ"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1163,7 +1169,8 @@
           "south-african": "Jihoafrická kuchyně",
           "ethiopian": "Etiopská kuchyně",
           "tunisian": "Tuniská kuchyně",
-          "egyptian": "Egyptská kuchyně"
+          "egyptian": "Egyptská kuchyně",
+          "algerian": "Alžírská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

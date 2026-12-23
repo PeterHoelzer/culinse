@@ -764,7 +764,8 @@
         "south-african": "Nam Phi",
         "ethiopian": "Ethiopia",
         "tunisian": "Tunisia",
-        "egyptian": "Ai Cập"
+        "egyptian": "Ai Cập",
+        "algerian": "Algeria"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba và miền Nam",
         "cairo-nile-delta": "Cairo và đồng bằng sông Nile",
         "alexandria-mediterranean-coast": "Alexandria và bờ biển Địa Trung Hải",
-        "upper-egypt-nubia": "Thượng Ai Cập và Nubia"
+        "upper-egypt-nubia": "Thượng Ai Cập và Nubia",
+        "algiers-mitidja": "Alger và Mitidja",
+        "constantine-eastern-algeria": "Constantine và miền Đông",
+        "kabylia": "Kabylie",
+        "high-plateaus-aures": "Cao nguyên và Aurès",
+        "oran-tlemcen": "Oran, Tlemcen và miền Tây"
       },
       "course": {
         "main": "Món chính",
@@ -1163,7 +1169,8 @@
           "south-african": "Công thức món Nam Phi",
           "ethiopian": "Công thức món Ethiopia",
           "tunisian": "Công thức món Tunisia",
-          "egyptian": "Công thức món Ai Cập"
+          "egyptian": "Công thức món Ai Cập",
+          "algerian": "Công thức món Algeria"
         },
         "course": {
           "main": "Món chính",

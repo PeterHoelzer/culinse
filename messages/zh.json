@@ -764,7 +764,8 @@
         "south-african": "南非菜",
         "ethiopian": "埃塞俄比亚菜",
         "tunisian": "突尼斯菜",
-        "egyptian": "埃及菜"
+        "egyptian": "埃及菜",
+        "algerian": "阿尔及利亚菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "杰尔巴岛和南部",
         "cairo-nile-delta": "开罗和尼罗河三角洲",
         "alexandria-mediterranean-coast": "亚历山大和地中海沿岸",
-        "upper-egypt-nubia": "上埃及和努比亚"
+        "upper-egypt-nubia": "上埃及和努比亚",
+        "algiers-mitidja": "阿尔及尔和米提贾平原",
+        "constantine-eastern-algeria": "君士坦丁和东部",
+        "kabylia": "卡比利亚",
+        "high-plateaus-aures": "高原和奥雷斯",
+        "oran-tlemcen": "奥兰、特莱姆森和西部"
       },
       "course": {
         "main": "主菜",
@@ -1163,7 +1169,8 @@
           "south-african": "南非食谱",
           "ethiopian": "埃塞俄比亚食谱",
           "tunisian": "突尼斯食谱",
-          "egyptian": "埃及食谱"
+          "egyptian": "埃及食谱",
+          "algerian": "阿尔及利亚食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -764,7 +764,8 @@
         "south-african": "Güney Afrika",
         "ethiopian": "Etiyopya",
         "tunisian": "Tunus",
-        "egyptian": "Mısır mutfağı"
+        "egyptian": "Mısır mutfağı",
+        "algerian": "Cezayir"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba ve güney",
         "cairo-nile-delta": "Kahire ve Nil Deltası",
         "alexandria-mediterranean-coast": "İskenderiye ve Akdeniz kıyısı",
-        "upper-egypt-nubia": "Yukarı Mısır ve Nubya"
+        "upper-egypt-nubia": "Yukarı Mısır ve Nubya",
+        "algiers-mitidja": "Cezayir şehri ve Mitidja",
+        "constantine-eastern-algeria": "Constantine ve doğu",
+        "kabylia": "Kabiliye",
+        "high-plateaus-aures": "Yüksek platolar ve Aurès",
+        "oran-tlemcen": "Oran, Tlemcen ve batı"
       },
       "course": {
         "main": "Ana yemek",
@@ -1163,7 +1169,8 @@
           "south-african": "Güney Afrika tarifleri",
           "ethiopian": "Etiyopya tarifleri",
           "tunisian": "Tunus tarifleri",
-          "egyptian": "Mısır mutfağı tarifleri"
+          "egyptian": "Mısır mutfağı tarifleri",
+          "algerian": "Cezayir tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

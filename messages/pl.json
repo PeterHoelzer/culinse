@@ -764,7 +764,8 @@
         "south-african": "Południowoafrykańska",
         "ethiopian": "Etiopska",
         "tunisian": "Tunezyjska",
-        "egyptian": "Egipska"
+        "egyptian": "Egipska",
+        "algerian": "Algierska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1067,7 +1068,12 @@
         "djerba-southern-tunisia": "Djerba i południe",
         "cairo-nile-delta": "Kair i Delta Nilu",
         "alexandria-mediterranean-coast": "Aleksandria i wybrzeże śródziemnomorskie",
-        "upper-egypt-nubia": "Górny Egipt i Nubia"
+        "upper-egypt-nubia": "Górny Egipt i Nubia",
+        "algiers-mitidja": "Algier i Mitidja",
+        "constantine-eastern-algeria": "Constantine i wschód",
+        "kabylia": "Kabylia",
+        "high-plateaus-aures": "Wyżyny i Aurès",
+        "oran-tlemcen": "Oran, Tlemcen i zachód"
       },
       "course": {
         "main": "Danie główne",
@@ -1163,7 +1169,8 @@
           "south-african": "Kuchnia południowoafrykańska",
           "ethiopian": "Kuchnia etiopska",
           "tunisian": "Kuchnia tunezyjska",
-          "egyptian": "Kuchnia egipska"
+          "egyptian": "Kuchnia egipska",
+          "algerian": "Kuchnia algierska"
         },
         "course": {
           "main": "Dania główne",
