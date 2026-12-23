@@ -770,7 +770,8 @@
         "australian": "Australiana",
         "danish": "Dinamarquesa",
         "canadian": "Canadense",
-        "israeli": "Israelense"
+        "israeli": "Israelense",
+        "pakistani": "Paquistanesa"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Províncias Atlânticas e Acádia",
         "newfoundland-labrador": "Terra Nova e Labrador",
         "canadian-prairies": "Províncias das Pradarias",
-        "ontario": "Ontário"
+        "ontario": "Ontário",
+        "pakistani-punjab": "Punjab (Paquistão)",
+        "sindh-karachi": "Sindh e Karachi",
+        "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
+        "gilgit-hunza": "Gilgit e Hunza"
       },
       "course": {
         "main": "Prato principal",
@@ -1191,7 +1196,8 @@
           "australian": "Receitas australianas",
           "danish": "Receitas dinamarquesas",
           "canadian": "Receitas canadenses",
-          "israeli": "Receitas israelenses"
+          "israeli": "Receitas israelenses",
+          "pakistani": "Receitas paquistanesas"
         },
         "course": {
           "main": "Pratos principais",

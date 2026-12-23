@@ -103,6 +103,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "danish", tags: ["dänemark", "dänisch"], aliases: ["dänemark", "dänisch", "dänische", "daenemark", "daenisch", "daenische", "denmark", "danish", "dinamarca", "danesa", "danés", "danesas", "danemark", "danoise", "danoises", "danois", "danimarca", "danese", "danesi", "dinamarquesa", "dinamarquesas", "denemarken", "deens", "deense", "dania", "duńska", "duńskie", "dánsko", "dánská", "dánské", "danimarka", "дания", "датская", "датские", "丹麦", "デンマーク", "đan mạch", "ডেনমার্ক", "ডেনিশ", "dansk", "smørrebrød", "smorrebrod", "æbleskiver", "aebleskiver"] },
       { key: "canadian", tags: ["kanada", "kanadisch"], aliases: ["kanada", "kanadisch", "kanadische", "canada", "canadian", "canadá", "canadiense", "canadienses", "canadien", "canadienne", "canadiennes", "canadese", "canadesi", "canadense", "canadenses", "canadees", "kanadyjska", "kanadyjskie", "kanadská", "kanadské", "kanada mutfağı", "канада", "канадская", "加拿大", "カナダ", "কানাডা", "quebec", "québec", "akadisch", "poutine", "tourtière", "tourtiere", "ahornsirup", "nanaimo"] },
       { key: "israeli", tags: ["israel", "israelisch"], aliases: ["israel", "israelisch", "israelische", "israeli", "israelí", "israelíes", "israël", "israélien", "israélienne", "israéliennes", "israele", "israeliana", "israeliane", "israelense", "israelenses", "israëlisch", "israëlische", "izrael", "izraelska", "izraelskie", "izraelská", "izraelské", "i̇srail", "israil", "israil mutfağı", "израиль", "израильская", "以色列", "イスラエル", "ইসরায়েল", "ইসরায়েলি", "jüdisch", "jüdische", "jewish", "sabich", "challa", "challah", "jachnun", "malawach", "rugelach", "shakshuka", "zhug"] },
+      { key: "pakistani", tags: ["pakistan", "pakistanisch"], aliases: ["pakistan", "pakistanisch", "pakistanische", "pakistani", "paquistaní", "paquistani", "pakistaní", "paquistão", "paquistanesa", "pakistanais", "pakistanaise", "pachistano", "pakistano", "pakistana", "pakistaans", "pakistaanse", "pakistańska", "pakistańskie", "pákistán", "pákistánská", "pákistánské", "pakistan mutfağı", "пакистан", "пакистанская", "巴基斯坦", "パキスタン", "পাকিস্তান", "পাকিস্তানি", "lahore", "lahori", "karatschi", "karachi", "sindhi", "peschawar", "peshawari", "hunza", "karahi", "chapli kebab", "halwa puri", "sindhi biryani"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -460,6 +461,10 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("canadian", "newfoundland-labrador", "neufundland und labrador"),
       localRegion("canadian", "canadian-prairies", "prärieprovinzen"),
       localRegion("canadian", "ontario", "ontario"),
+      localRegion("pakistani", "pakistani-punjab", "pakistanischer punjab"),
+      localRegion("pakistani", "sindh-karachi", "sindh und karatschi"),
+      localRegion("pakistani", "khyber-pakhtunkhwa", "khyber pakhtunkhwa"),
+      localRegion("pakistani", "gilgit-hunza", "pakistanisches hochgebirge"),
     ],
   },
   {

@@ -770,7 +770,8 @@
         "australian": "Australia",
         "danish": "Denmark",
         "canadian": "Kanada",
-        "israeli": "Israel"
+        "israeli": "Israel",
+        "pakistani": "Pakistan"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Provinsi Atlantik dan Acadia",
         "newfoundland-labrador": "Newfoundland dan Labrador",
         "canadian-prairies": "Provinsi Prairie",
-        "ontario": "Ontario"
+        "ontario": "Ontario",
+        "pakistani-punjab": "Punjab (Pakistan)",
+        "sindh-karachi": "Sindh dan Karachi",
+        "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
+        "gilgit-hunza": "Gilgit dan Hunza"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1191,7 +1196,8 @@
           "australian": "Resep masakan Australia",
           "danish": "Resep masakan Denmark",
           "canadian": "Resep masakan Kanada",
-          "israeli": "Resep masakan Israel"
+          "israeli": "Resep masakan Israel",
+          "pakistani": "Resep masakan Pakistan"
         },
         "course": {
           "main": "Hidangan utama",

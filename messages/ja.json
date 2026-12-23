@@ -770,7 +770,8 @@
         "australian": "オーストラリア料理",
         "danish": "デンマーク料理",
         "canadian": "カナダ料理",
-        "israeli": "イスラエル料理"
+        "israeli": "イスラエル料理",
+        "pakistani": "パキスタン料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "大西洋沿岸諸州とアカディア",
         "newfoundland-labrador": "ニューファンドランド・ラブラドール州",
         "canadian-prairies": "プレーリー諸州",
-        "ontario": "オンタリオ州"
+        "ontario": "オンタリオ州",
+        "pakistani-punjab": "パンジャブ（パキスタン）",
+        "sindh-karachi": "シンドとカラチ",
+        "khyber-pakhtunkhwa": "カイバル・パクトゥンクワ",
+        "gilgit-hunza": "ギルギットとフンザ"
       },
       "course": {
         "main": "メイン",
@@ -1191,7 +1196,8 @@
           "australian": "オーストラリア料理レシピ",
           "danish": "デンマーク料理レシピ",
           "canadian": "カナダ料理レシピ",
-          "israeli": "イスラエル料理レシピ"
+          "israeli": "イスラエル料理レシピ",
+          "pakistani": "パキスタン料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

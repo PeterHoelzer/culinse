@@ -770,7 +770,8 @@
         "australian": "Avustralya",
         "danish": "Danimarka",
         "canadian": "Kanada",
-        "israeli": "İsrail mutfağı"
+        "israeli": "İsrail mutfağı",
+        "pakistani": "Pakistan mutfağı"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Atlantik Eyaletleri ve Akadya",
         "newfoundland-labrador": "Newfoundland ve Labrador",
         "canadian-prairies": "Preri Eyaletleri",
-        "ontario": "Ontario"
+        "ontario": "Ontario",
+        "pakistani-punjab": "Pencap (Pakistan)",
+        "sindh-karachi": "Sind ve Karaçi",
+        "khyber-pakhtunkhwa": "Hayber Pahtunhva",
+        "gilgit-hunza": "Gilgit ve Hunza"
       },
       "course": {
         "main": "Ana yemek",
@@ -1191,7 +1196,8 @@
           "australian": "Avustralya tarifleri",
           "danish": "Danimarka tarifleri",
           "canadian": "Kanada tarifleri",
-          "israeli": "İsrail mutfağı tarifleri"
+          "israeli": "İsrail mutfağı tarifleri",
+          "pakistani": "Pakistan mutfağı tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

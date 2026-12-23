@@ -770,7 +770,8 @@
         "australian": "অস্ট্রেলিয়ান",
         "danish": "ডেনিশ",
         "canadian": "কানাডিয়ান",
-        "israeli": "ইসরায়েলি"
+        "israeli": "ইসরায়েলি",
+        "pakistani": "পাকিস্তানি"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "আটলান্টিক প্রদেশ ও আকাদিয়া",
         "newfoundland-labrador": "নিউফাউন্ডল্যান্ড ও ল্যাব্রাডর",
         "canadian-prairies": "প্রেইরি প্রদেশ",
-        "ontario": "অন্টারিও"
+        "ontario": "অন্টারিও",
+        "pakistani-punjab": "পাঞ্জাব (পাকিস্তান)",
+        "sindh-karachi": "সিন্ধ ও করাচি",
+        "khyber-pakhtunkhwa": "খাইবার পাখতুনখোয়া",
+        "gilgit-hunza": "গিলগিট ও হুনজা"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1191,7 +1196,8 @@
           "australian": "অস্ট্রেলিয়ান রেসিপি",
           "danish": "ডেনিশ রেসিপি",
           "canadian": "কানাডিয়ান রেসিপি",
-          "israeli": "ইসরায়েলি রেসিপি"
+          "israeli": "ইসরায়েলি রেসিপি",
+          "pakistani": "পাকিস্তানি রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

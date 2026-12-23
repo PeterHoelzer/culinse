@@ -770,7 +770,8 @@
         "australian": "Úc",
         "danish": "Đan Mạch",
         "canadian": "Canada",
-        "israeli": "Israel"
+        "israeli": "Israel",
+        "pakistani": "Pakistan"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Các tỉnh Đại Tây Dương và Acadia",
         "newfoundland-labrador": "Newfoundland và Labrador",
         "canadian-prairies": "Các tỉnh Prairie",
-        "ontario": "Ontario"
+        "ontario": "Ontario",
+        "pakistani-punjab": "Punjab (Pakistan)",
+        "sindh-karachi": "Sindh và Karachi",
+        "khyber-pakhtunkhwa": "Khyber Pakhtunkhwa",
+        "gilgit-hunza": "Gilgit và Hunza"
       },
       "course": {
         "main": "Món chính",
@@ -1191,7 +1196,8 @@
           "australian": "Công thức món Úc",
           "danish": "Công thức món Đan Mạch",
           "canadian": "Công thức món Canada",
-          "israeli": "Công thức món Israel"
+          "israeli": "Công thức món Israel",
+          "pakistani": "Công thức món Pakistan"
         },
         "course": {
           "main": "Món chính",

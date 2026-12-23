@@ -770,7 +770,8 @@
         "australian": "Australská",
         "danish": "Dánská",
         "canadian": "Kanadská",
-        "israeli": "Izraelská"
+        "israeli": "Izraelská",
+        "pakistani": "Pákistánská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Atlantské provincie a Akadie",
         "newfoundland-labrador": "Newfoundland a Labrador",
         "canadian-prairies": "Prérijní provincie",
-        "ontario": "Ontario"
+        "ontario": "Ontario",
+        "pakistani-punjab": "Paňdžáb (Pákistán)",
+        "sindh-karachi": "Sindh a Karáčí",
+        "khyber-pakhtunkhwa": "Chajbar Paštúnchwá",
+        "gilgit-hunza": "Gilgit a Hunza"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1191,7 +1196,8 @@
           "australian": "Australská kuchyně",
           "danish": "Dánská kuchyně",
           "canadian": "Kanadská kuchyně",
-          "israeli": "Izraelská kuchyně"
+          "israeli": "Izraelská kuchyně",
+          "pakistani": "Pákistánská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

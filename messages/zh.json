@@ -770,7 +770,8 @@
         "australian": "澳大利亚菜",
         "danish": "丹麦菜",
         "canadian": "加拿大菜",
-        "israeli": "以色列菜"
+        "israeli": "以色列菜",
+        "pakistani": "巴基斯坦菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "大西洋省份和阿卡迪亚",
         "newfoundland-labrador": "纽芬兰和拉布拉多",
         "canadian-prairies": "草原省份",
-        "ontario": "安大略省"
+        "ontario": "安大略省",
+        "pakistani-punjab": "旁遮普（巴基斯坦）",
+        "sindh-karachi": "信德与卡拉奇",
+        "khyber-pakhtunkhwa": "开伯尔-普赫图赫瓦",
+        "gilgit-hunza": "吉尔吉特与罕萨"
       },
       "course": {
         "main": "主菜",
@@ -1191,7 +1196,8 @@
           "australian": "澳大利亚食谱",
           "danish": "丹麦食谱",
           "canadian": "加拿大食谱",
-          "israeli": "以色列食谱"
+          "israeli": "以色列食谱",
+          "pakistani": "巴基斯坦食谱"
         },
         "course": {
           "main": "主菜食谱",

@@ -770,7 +770,8 @@
         "australian": "Австралийская",
         "danish": "Датская",
         "canadian": "Канадская",
-        "israeli": "Израильская"
+        "israeli": "Израильская",
+        "pakistani": "Пакистанская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1089,7 +1090,11 @@
         "atlantic-canada-acadia": "Атлантические провинции и Акадия",
         "newfoundland-labrador": "Ньюфаундленд и Лабрадор",
         "canadian-prairies": "Прерийные провинции",
-        "ontario": "Онтарио"
+        "ontario": "Онтарио",
+        "pakistani-punjab": "Пенджаб (Пакистан)",
+        "sindh-karachi": "Синд и Карачи",
+        "khyber-pakhtunkhwa": "Хайбер-Пахтунхва",
+        "gilgit-hunza": "Гилгит и Хунза"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1191,7 +1196,8 @@
           "australian": "Австралийские рецепты",
           "danish": "Датские рецепты",
           "canadian": "Канадские рецепты",
-          "israeli": "Израильские рецепты"
+          "israeli": "Израильские рецепты",
+          "pakistani": "Пакистанские рецепты"
         },
         "course": {
           "main": "Основные блюда",
