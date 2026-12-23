@@ -765,7 +765,8 @@
         "ethiopian": "Эфиопская",
         "tunisian": "Тунисская",
         "egyptian": "Египетская",
-        "algerian": "Алжирская"
+        "algerian": "Алжирская",
+        "levantine": "Левантийская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Константина и восток",
         "kabylia": "Кабилия",
         "high-plateaus-aures": "Высокие плато и Орес",
-        "oran-tlemcen": "Оран, Тлемсен и запад"
+        "oran-tlemcen": "Оран, Тлемсен и запад",
+        "lebanon": "Ливан",
+        "syria": "Сирия",
+        "palestinian-cuisine": "Палестинская кухня",
+        "jordan": "Иордания"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Эфиопские рецепты",
           "tunisian": "Тунисские рецепты",
           "egyptian": "Египетские рецепты",
-          "algerian": "Алжирские рецепты"
+          "algerian": "Алжирские рецепты",
+          "levantine": "Левантийские рецепты"
         },
         "course": {
           "main": "Основные блюда",

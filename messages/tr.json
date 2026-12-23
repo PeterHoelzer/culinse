@@ -765,7 +765,8 @@
         "ethiopian": "Etiyopya",
         "tunisian": "Tunus",
         "egyptian": "Mısır mutfağı",
-        "algerian": "Cezayir"
+        "algerian": "Cezayir",
+        "levantine": "Levant mutfağı"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Constantine ve doğu",
         "kabylia": "Kabiliye",
         "high-plateaus-aures": "Yüksek platolar ve Aurès",
-        "oran-tlemcen": "Oran, Tlemcen ve batı"
+        "oran-tlemcen": "Oran, Tlemcen ve batı",
+        "lebanon": "Lübnan",
+        "syria": "Suriye",
+        "palestinian-cuisine": "Filistin mutfağı",
+        "jordan": "Ürdün"
       },
       "course": {
         "main": "Ana yemek",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Etiyopya tarifleri",
           "tunisian": "Tunus tarifleri",
           "egyptian": "Mısır mutfağı tarifleri",
-          "algerian": "Cezayir tarifleri"
+          "algerian": "Cezayir tarifleri",
+          "levantine": "Levant mutfağı tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

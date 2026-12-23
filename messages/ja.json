@@ -765,7 +765,8 @@
         "ethiopian": "エチオピア料理",
         "tunisian": "チュニジア料理",
         "egyptian": "エジプト料理",
-        "algerian": "アルジェリア料理"
+        "algerian": "アルジェリア料理",
+        "levantine": "レヴァント料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "コンスタンティーヌと東部",
         "kabylia": "カビリア",
         "high-plateaus-aures": "高原地帯とオーレス",
-        "oran-tlemcen": "オラン、トレムセンと西部"
+        "oran-tlemcen": "オラン、トレムセンと西部",
+        "lebanon": "レバノン",
+        "syria": "シリア",
+        "palestinian-cuisine": "パレスチナ料理",
+        "jordan": "ヨルダン"
       },
       "course": {
         "main": "メイン",
@@ -1170,7 +1175,8 @@
           "ethiopian": "エチオピア料理レシピ",
           "tunisian": "チュニジア料理レシピ",
           "egyptian": "エジプト料理レシピ",
-          "algerian": "アルジェリア料理レシピ"
+          "algerian": "アルジェリア料理レシピ",
+          "levantine": "レヴァント料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

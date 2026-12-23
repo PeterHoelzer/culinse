@@ -765,7 +765,8 @@
         "ethiopian": "Etiopská",
         "tunisian": "Tuniská",
         "egyptian": "Egyptská",
-        "algerian": "Alžírská"
+        "algerian": "Alžírská",
+        "levantine": "Levantská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Constantine a východ",
         "kabylia": "Kabylie",
         "high-plateaus-aures": "Náhorní plošiny a Aurès",
-        "oran-tlemcen": "Oran, Tlemcen a západ"
+        "oran-tlemcen": "Oran, Tlemcen a západ",
+        "lebanon": "Libanon",
+        "syria": "Sýrie",
+        "palestinian-cuisine": "Palestinská kuchyně",
+        "jordan": "Jordánsko"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Etiopská kuchyně",
           "tunisian": "Tuniská kuchyně",
           "egyptian": "Egyptská kuchyně",
-          "algerian": "Alžírská kuchyně"
+          "algerian": "Alžírská kuchyně",
+          "levantine": "Levantská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

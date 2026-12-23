@@ -765,7 +765,8 @@
         "ethiopian": "埃塞俄比亚菜",
         "tunisian": "突尼斯菜",
         "egyptian": "埃及菜",
-        "algerian": "阿尔及利亚菜"
+        "algerian": "阿尔及利亚菜",
+        "levantine": "黎凡特菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "君士坦丁和东部",
         "kabylia": "卡比利亚",
         "high-plateaus-aures": "高原和奥雷斯",
-        "oran-tlemcen": "奥兰、特莱姆森和西部"
+        "oran-tlemcen": "奥兰、特莱姆森和西部",
+        "lebanon": "黎巴嫩",
+        "syria": "叙利亚",
+        "palestinian-cuisine": "巴勒斯坦菜",
+        "jordan": "约旦"
       },
       "course": {
         "main": "主菜",
@@ -1170,7 +1175,8 @@
           "ethiopian": "埃塞俄比亚食谱",
           "tunisian": "突尼斯食谱",
           "egyptian": "埃及食谱",
-          "algerian": "阿尔及利亚食谱"
+          "algerian": "阿尔及利亚食谱",
+          "levantine": "黎凡特食谱"
         },
         "course": {
           "main": "主菜食谱",

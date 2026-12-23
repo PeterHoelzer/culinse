@@ -765,7 +765,8 @@
         "ethiopian": "Etiopia",
         "tunisian": "Tunisia",
         "egyptian": "Mesir",
-        "algerian": "Aljazair"
+        "algerian": "Aljazair",
+        "levantine": "Levant"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Constantine dan timur",
         "kabylia": "Kabylia",
         "high-plateaus-aures": "Dataran tinggi dan Aurès",
-        "oran-tlemcen": "Oran, Tlemcen, dan barat"
+        "oran-tlemcen": "Oran, Tlemcen, dan barat",
+        "lebanon": "Lebanon",
+        "syria": "Suriah",
+        "palestinian-cuisine": "Masakan Palestina",
+        "jordan": "Yordania"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Resep masakan Etiopia",
           "tunisian": "Resep masakan Tunisia",
           "egyptian": "Resep masakan Mesir",
-          "algerian": "Resep masakan Aljazair"
+          "algerian": "Resep masakan Aljazair",
+          "levantine": "Resep masakan Levant"
         },
         "course": {
           "main": "Hidangan utama",

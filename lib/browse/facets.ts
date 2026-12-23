@@ -98,6 +98,7 @@ export const FACET_GROUPS: FacetGroup[] = [
       { key: "tunisian", tags: ["tunesien", "tunesisch"], aliases: ["tunesien", "tunesisch", "tunesische", "tunisia", "tunisian", "túnez", "tunecina", "tunecino", "tunecinas", "tunisie", "tunisien", "tunisienne", "tunisiennes", "tunisina", "tunisine", "tunísia", "tunisiana", "tunisianas", "tunesië", "tunesisch", "tunezja", "tunezyjska", "tunezyjskie", "tunisko", "tuniská", "tunus", "tunus mutfağı", "тунис", "тунисская", "突尼斯", "チュニジア", "তিউনিসিয়া", "chakchouka", "brik", "harissa", "lablabi", "makroud"] },
       { key: "egyptian", tags: ["ägypten", "ägyptisch"], aliases: ["ägypten", "ägyptisch", "ägyptische", "aegypten", "aegyptisch", "aegyptische", "egypt", "egyptian", "egipto", "egipcia", "egipcio", "egipcias", "égypte", "égyptien", "égyptienne", "égyptiennes", "egypte", "egyptienne", "egitto", "egiziana", "egiziano", "egiziane", "egito", "egípcia", "egípcio", "egípcias", "egyptisch", "egyptische", "egipt", "egipska", "egipskie", "egyptská", "egyptské", "mısır mutfağı", "египет", "египетская", "埃及", "エジプト", "mesir", "ai cập", "মিশর", "মিশরীয়", "koshari", "kushari", "molokhia", "ful medames", "taameya", "basbousa"] },
       { key: "algerian", tags: ["algerien", "algerisch"], aliases: ["algerien", "algerisch", "algerische", "algeria", "algerian", "argelia", "argelina", "argelino", "argelinas", "algérie", "algérien", "algérienne", "algériennes", "algerina", "algerine", "algerino", "argélia", "argelinas", "algerije", "algerijns", "algerijnse", "algieria", "algierska", "algierskie", "alžírsko", "alžírská", "cezayir", "cezayir mutfağı", "алжир", "алжирская", "阿尔及利亚", "アルジェリア", "aljazair", "আলজেরিয়া", "kabylei", "chakhchoukha", "rechta", "bourek", "chorba frik", "garantita"] },
+      { key: "levantine", tags: ["levante", "levantinisch"], aliases: ["levante", "levantinisch", "levantinische", "levant", "levantine", "levantina", "levantino", "levantinas", "levantin", "levantines", "levantijns", "levantijnse", "lewant", "lewantyńska", "lewantyńskie", "levanta", "levantská", "levantské", "levant mutfağı", "левант", "левантийская", "黎凡特", "レヴァント", "লেভান্ত", "libanon", "libanesisch", "libanesische", "lebanon", "lebanese", "líbano", "libanesa", "liban", "libanaise", "libanese", "libanees", "libańska", "libanonská", "lübnan", "ливан", "ливанская", "黎巴嫩", "レバノン", "li-băng", "লেবানন", "syrien", "syrisch", "syrische", "syria", "syrian", "siria", "syrie", "syrienne", "suriye", "сирия", "叙利亚", "シリア", "suriah", "সিরিয়া", "jordanien", "jordanisch", "jordan", "jordania", "jordanie", "ürdün", "иордания", "约旦", "ヨルダン", "yordania", "জর্ডান", "palästinensisch", "palestinian", "palestina", "palestinienne", "filistin", "палестинская", "巴勒斯坦", "パレスチナ", "ফিলিস্তিনি", "arabisch", "falafel", "tabbouleh", "fattoush", "kibbeh", "manakish", "mansaf", "zaatar"] },
       { key: "greek", tags: ["griechenland", "griechisch", "greek"], aliases: ["griechenland", "greece", "greek", "hellas"] },
       { key: "japanese", tags: ["japan", "japanisch"], aliases: ["japan", "japanese"] },
       { key: "irish", tags: ["irland", "irisch"], aliases: ["irland", "ireland", "irish"] },
@@ -444,6 +445,10 @@ export const FACET_GROUPS: FacetGroup[] = [
       localRegion("algerian", "kabylia", "kabylei"),
       localRegion("algerian", "high-plateaus-aures", "hochebenen und aurès"),
       localRegion("algerian", "oran-tlemcen", "oran, tlemcen und der westen"),
+      localRegion("levantine", "lebanon", "libanon"),
+      localRegion("levantine", "syria", "syrien"),
+      localRegion("levantine", "palestinian-cuisine", "palästinensische küche"),
+      localRegion("levantine", "jordan", "jordanien"),
     ],
   },
   {

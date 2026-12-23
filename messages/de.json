@@ -765,7 +765,8 @@
         "ethiopian": "Äthiopisch",
         "tunisian": "Tunesisch",
         "egyptian": "Ägyptisch",
-        "algerian": "Algerisch"
+        "algerian": "Algerisch",
+        "levantine": "Levantinisch"
       },
       "region": {
         "macedonia": "Makedonien",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Constantine und der Osten",
         "kabylia": "Kabylei",
         "high-plateaus-aures": "Hochebenen und Aurès",
-        "oran-tlemcen": "Oran, Tlemcen und der Westen"
+        "oran-tlemcen": "Oran, Tlemcen und der Westen",
+        "lebanon": "Libanon",
+        "syria": "Syrien",
+        "palestinian-cuisine": "Palästinensische Küche",
+        "jordan": "Jordanien"
       },
       "course": {
         "main": "Hauptgericht",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Äthiopische Rezepte",
           "tunisian": "Tunesische Rezepte",
           "egyptian": "Ägyptische Rezepte",
-          "algerian": "Algerische Rezepte"
+          "algerian": "Algerische Rezepte",
+          "levantine": "Levantinische Rezepte"
         },
         "course": {
           "main": "Hauptgerichte",

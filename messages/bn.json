@@ -765,7 +765,8 @@
         "ethiopian": "ইথিওপিয়ান",
         "tunisian": "তিউনিসীয়",
         "egyptian": "মিশরীয়",
-        "algerian": "আলজেরীয়"
+        "algerian": "আলজেরীয়",
+        "levantine": "লেভান্তীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "কনস্টানটাইন ও পূর্বাঞ্চল",
         "kabylia": "কাবিলিয়া",
         "high-plateaus-aures": "উচ্চভূমি ও আউরেস",
-        "oran-tlemcen": "ওরান, তলেমসেন ও পশ্চিমাঞ্চল"
+        "oran-tlemcen": "ওরান, তলেমসেন ও পশ্চিমাঞ্চল",
+        "lebanon": "লেবানন",
+        "syria": "সিরিয়া",
+        "palestinian-cuisine": "ফিলিস্তিনি রান্না",
+        "jordan": "জর্ডান"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1170,7 +1175,8 @@
           "ethiopian": "ইথিওপিয়ান রেসিপি",
           "tunisian": "তিউনিসীয় রেসিপি",
           "egyptian": "মিশরীয় রেসিপি",
-          "algerian": "আলজেরীয় রেসিপি"
+          "algerian": "আলজেরীয় রেসিপি",
+          "levantine": "লেভান্তীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

@@ -765,7 +765,8 @@
         "ethiopian": "Ethiopia",
         "tunisian": "Tunisia",
         "egyptian": "Ai Cập",
-        "algerian": "Algeria"
+        "algerian": "Algeria",
+        "levantine": "Levant"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1073,7 +1074,11 @@
         "constantine-eastern-algeria": "Constantine và miền Đông",
         "kabylia": "Kabylie",
         "high-plateaus-aures": "Cao nguyên và Aurès",
-        "oran-tlemcen": "Oran, Tlemcen và miền Tây"
+        "oran-tlemcen": "Oran, Tlemcen và miền Tây",
+        "lebanon": "Li-băng",
+        "syria": "Syria",
+        "palestinian-cuisine": "Ẩm thực Palestine",
+        "jordan": "Jordan"
       },
       "course": {
         "main": "Món chính",
@@ -1170,7 +1175,8 @@
           "ethiopian": "Công thức món Ethiopia",
           "tunisian": "Công thức món Tunisia",
           "egyptian": "Công thức món Ai Cập",
-          "algerian": "Công thức món Algeria"
+          "algerian": "Công thức món Algeria",
+          "levantine": "Công thức món vùng Levant"
         },
         "course": {
           "main": "Món chính",
