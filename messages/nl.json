@@ -776,7 +776,8 @@
         "hungarian": "Hongaars",
         "norwegian": "Noors",
         "senegalese": "Senegalees",
-        "saudi-arabian": "Saoedi-Arabisch"
+        "saudi-arabian": "Saoedi-Arabisch",
+        "ukrainian": "Oekraïens"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1218,7 +1219,8 @@
           "hungarian": "Hongaarse recepten",
           "norwegian": "Noorse recepten",
           "senegalese": "Senegalese recepten",
-          "saudi-arabian": "Saoedi-Arabische recepten"
+          "saudi-arabian": "Saoedi-Arabische recepten",
+          "ukrainian": "Oekraïense recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

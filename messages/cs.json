@@ -776,7 +776,8 @@
         "hungarian": "Maďarská",
         "norwegian": "Norská",
         "senegalese": "Senegalská",
-        "saudi-arabian": "Saúdskoarabská"
+        "saudi-arabian": "Saúdskoarabská",
+        "ukrainian": "Ukrajinská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1218,7 +1219,8 @@
           "hungarian": "Maďarská kuchyně",
           "norwegian": "Norská kuchyně",
           "senegalese": "Senegalská kuchyně",
-          "saudi-arabian": "Saúdskoarabská kuchyně"
+          "saudi-arabian": "Saúdskoarabská kuchyně",
+          "ukrainian": "Ukrajinská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

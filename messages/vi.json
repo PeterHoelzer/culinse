@@ -776,7 +776,8 @@
         "hungarian": "Hungary",
         "norwegian": "Na Uy",
         "senegalese": "Senegal",
-        "saudi-arabian": "Ả Rập Xê Út"
+        "saudi-arabian": "Ả Rập Xê Út",
+        "ukrainian": "Ukraina"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1218,7 +1219,8 @@
           "hungarian": "Công thức món Hungary",
           "norwegian": "Công thức món Na Uy",
           "senegalese": "Công thức món Senegal",
-          "saudi-arabian": "Công thức món Ả Rập Xê Út"
+          "saudi-arabian": "Công thức món Ả Rập Xê Út",
+          "ukrainian": "Công thức món Ukraina"
         },
         "course": {
           "main": "Món chính",

@@ -776,7 +776,8 @@
         "hungarian": "হাঙ্গেরিয়ান",
         "norwegian": "নরওয়েজীয়",
         "senegalese": "সেনেগালি",
-        "saudi-arabian": "সৌদি আরবীয়"
+        "saudi-arabian": "সৌদি আরবীয়",
+        "ukrainian": "ইউক্রেনীয়"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1218,7 +1219,8 @@
           "hungarian": "হাঙ্গেরিয়ান রেসিপি",
           "norwegian": "নরওয়েজীয় রেসিপি",
           "senegalese": "সেনেগালি রেসিপি",
-          "saudi-arabian": "সৌদি আরবীয় রেসিপি"
+          "saudi-arabian": "সৌদি আরবীয় রেসিপি",
+          "ukrainian": "ইউক্রেনীয় রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

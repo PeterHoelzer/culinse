@@ -776,7 +776,8 @@
         "hungarian": "Hungarian",
         "norwegian": "Norwegian",
         "senegalese": "Senegalese",
-        "saudi-arabian": "Saudi Arabian"
+        "saudi-arabian": "Saudi Arabian",
+        "ukrainian": "Ukrainian"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1218,7 +1219,8 @@
           "hungarian": "Hungarian recipes",
           "norwegian": "Norwegian recipes",
           "senegalese": "Senegalese recipes",
-          "saudi-arabian": "Saudi Arabian recipes"
+          "saudi-arabian": "Saudi Arabian recipes",
+          "ukrainian": "Ukrainian recipes"
         },
         "course": {
           "main": "Main courses",

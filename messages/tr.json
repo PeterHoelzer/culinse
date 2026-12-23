@@ -776,7 +776,8 @@
         "hungarian": "Macar",
         "norwegian": "Norveç",
         "senegalese": "Senegal",
-        "saudi-arabian": "Suudi Arabistan"
+        "saudi-arabian": "Suudi Arabistan",
+        "ukrainian": "Ukrayna mutfağı"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1218,7 +1219,8 @@
           "hungarian": "Macar tarifleri",
           "norwegian": "Norveç tarifleri",
           "senegalese": "Senegal tarifleri",
-          "saudi-arabian": "Suudi Arabistan tarifleri"
+          "saudi-arabian": "Suudi Arabistan tarifleri",
+          "ukrainian": "Ukrayna mutfağı tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

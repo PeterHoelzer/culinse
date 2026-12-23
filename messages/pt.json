@@ -776,7 +776,8 @@
         "hungarian": "Húngara",
         "norwegian": "Norueguesa",
         "senegalese": "Senegalesa",
-        "saudi-arabian": "Saudita"
+        "saudi-arabian": "Saudita",
+        "ukrainian": "Ucraniana"
       },
       "region": {
         "macedonia": "Macedônia",
@@ -1218,7 +1219,8 @@
           "hungarian": "Receitas húngaras",
           "norwegian": "Receitas norueguesas",
           "senegalese": "Receitas senegalesas",
-          "saudi-arabian": "Receitas sauditas"
+          "saudi-arabian": "Receitas sauditas",
+          "ukrainian": "Receitas ucranianas"
         },
         "course": {
           "main": "Pratos principais",

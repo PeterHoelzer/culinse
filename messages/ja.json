@@ -776,7 +776,8 @@
         "hungarian": "ハンガリー料理",
         "norwegian": "ノルウェー料理",
         "senegalese": "セネガル料理",
-        "saudi-arabian": "サウジアラビア料理"
+        "saudi-arabian": "サウジアラビア料理",
+        "ukrainian": "ウクライナ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1218,7 +1219,8 @@
           "hungarian": "ハンガリー料理レシピ",
           "norwegian": "ノルウェー料理レシピ",
           "senegalese": "セネガル料理レシピ",
-          "saudi-arabian": "サウジアラビア料理レシピ"
+          "saudi-arabian": "サウジアラビア料理レシピ",
+          "ukrainian": "ウクライナ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
