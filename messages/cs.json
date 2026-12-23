@@ -766,7 +766,8 @@
         "tunisian": "Tuniská",
         "egyptian": "Egyptská",
         "algerian": "Alžírská",
-        "levantine": "Levantská"
+        "levantine": "Levantská",
+        "australian": "Australská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1078,7 +1079,9 @@
         "lebanon": "Libanon",
         "syria": "Sýrie",
         "palestinian-cuisine": "Palestinská kuchyně",
-        "jordan": "Jordánsko"
+        "jordan": "Jordánsko",
+        "queensland": "Queensland",
+        "new-south-wales-sydney": "New South Wales a Sydney"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1176,7 +1179,8 @@
           "tunisian": "Tuniská kuchyně",
           "egyptian": "Egyptská kuchyně",
           "algerian": "Alžírská kuchyně",
-          "levantine": "Levantská kuchyně"
+          "levantine": "Levantská kuchyně",
+          "australian": "Australská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",

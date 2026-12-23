@@ -766,7 +766,8 @@
         "tunisian": "Tunisienne",
         "egyptian": "Égyptienne",
         "algerian": "Algérienne",
-        "levantine": "Levantine"
+        "levantine": "Levantine",
+        "australian": "Australienne"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -1078,7 +1079,9 @@
         "lebanon": "Liban",
         "syria": "Syrie",
         "palestinian-cuisine": "Cuisine palestinienne",
-        "jordan": "Jordanie"
+        "jordan": "Jordanie",
+        "queensland": "Queensland",
+        "new-south-wales-sydney": "Nouvelle-Galles du Sud et Sydney"
       },
       "course": {
         "main": "Plat principal",
@@ -1176,7 +1179,8 @@
           "tunisian": "Recettes tunisiennes",
           "egyptian": "Recettes égyptiennes",
           "algerian": "Recettes algériennes",
-          "levantine": "Recettes levantines"
+          "levantine": "Recettes levantines",
+          "australian": "Recettes australiennes"
         },
         "course": {
           "main": "Plats principaux",

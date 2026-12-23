@@ -766,7 +766,8 @@
         "tunisian": "Tunesisch",
         "egyptian": "Egyptisch",
         "algerian": "Algerijns",
-        "levantine": "Levantijns"
+        "levantine": "Levantijns",
+        "australian": "Australisch"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1078,7 +1079,9 @@
         "lebanon": "Libanon",
         "syria": "Syrië",
         "palestinian-cuisine": "Palestijnse keuken",
-        "jordan": "Jordanië"
+        "jordan": "Jordanië",
+        "queensland": "Queensland",
+        "new-south-wales-sydney": "New South Wales en Sydney"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1176,7 +1179,8 @@
           "tunisian": "Tunesische recepten",
           "egyptian": "Egyptische recepten",
           "algerian": "Algerijnse recepten",
-          "levantine": "Levantijnse recepten"
+          "levantine": "Levantijnse recepten",
+          "australian": "Australische recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

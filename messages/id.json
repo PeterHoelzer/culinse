@@ -766,7 +766,8 @@
         "tunisian": "Tunisia",
         "egyptian": "Mesir",
         "algerian": "Aljazair",
-        "levantine": "Levant"
+        "levantine": "Levant",
+        "australian": "Australia"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1078,7 +1079,9 @@
         "lebanon": "Lebanon",
         "syria": "Suriah",
         "palestinian-cuisine": "Masakan Palestina",
-        "jordan": "Yordania"
+        "jordan": "Yordania",
+        "queensland": "Queensland",
+        "new-south-wales-sydney": "New South Wales dan Sydney"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1176,7 +1179,8 @@
           "tunisian": "Resep masakan Tunisia",
           "egyptian": "Resep masakan Mesir",
           "algerian": "Resep masakan Aljazair",
-          "levantine": "Resep masakan Levant"
+          "levantine": "Resep masakan Levant",
+          "australian": "Resep masakan Australia"
         },
         "course": {
           "main": "Hidangan utama",

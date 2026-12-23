@@ -766,7 +766,8 @@
         "tunisian": "তিউনিসীয়",
         "egyptian": "মিশরীয়",
         "algerian": "আলজেরীয়",
-        "levantine": "লেভান্তীয়"
+        "levantine": "লেভান্তীয়",
+        "australian": "অস্ট্রেলিয়ান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1078,7 +1079,9 @@
         "lebanon": "লেবানন",
         "syria": "সিরিয়া",
         "palestinian-cuisine": "ফিলিস্তিনি রান্না",
-        "jordan": "জর্ডান"
+        "jordan": "জর্ডান",
+        "queensland": "কুইন্সল্যান্ড",
+        "new-south-wales-sydney": "নিউ সাউথ ওয়েলস ও সিডনি"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1176,7 +1179,8 @@
           "tunisian": "তিউনিসীয় রেসিপি",
           "egyptian": "মিশরীয় রেসিপি",
           "algerian": "আলজেরীয় রেসিপি",
-          "levantine": "লেভান্তীয় রেসিপি"
+          "levantine": "লেভান্তীয় রেসিপি",
+          "australian": "অস্ট্রেলিয়ান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

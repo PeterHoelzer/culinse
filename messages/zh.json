@@ -766,7 +766,8 @@
         "tunisian": "突尼斯菜",
         "egyptian": "埃及菜",
         "algerian": "阿尔及利亚菜",
-        "levantine": "黎凡特菜"
+        "levantine": "黎凡特菜",
+        "australian": "澳大利亚菜"
       },
       "region": {
         "macedonia": "马其顿",
@@ -1078,7 +1079,9 @@
         "lebanon": "黎巴嫩",
         "syria": "叙利亚",
         "palestinian-cuisine": "巴勒斯坦菜",
-        "jordan": "约旦"
+        "jordan": "约旦",
+        "queensland": "昆士兰",
+        "new-south-wales-sydney": "新南威尔士和悉尼"
       },
       "course": {
         "main": "主菜",
@@ -1176,7 +1179,8 @@
           "tunisian": "突尼斯食谱",
           "egyptian": "埃及食谱",
           "algerian": "阿尔及利亚食谱",
-          "levantine": "黎凡特食谱"
+          "levantine": "黎凡特食谱",
+          "australian": "澳大利亚食谱"
         },
         "course": {
           "main": "主菜食谱",

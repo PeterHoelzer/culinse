@@ -766,7 +766,8 @@
         "tunisian": "Tunus",
         "egyptian": "Mısır mutfağı",
         "algerian": "Cezayir",
-        "levantine": "Levant mutfağı"
+        "levantine": "Levant mutfağı",
+        "australian": "Avustralya"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1078,7 +1079,9 @@
         "lebanon": "Lübnan",
         "syria": "Suriye",
         "palestinian-cuisine": "Filistin mutfağı",
-        "jordan": "Ürdün"
+        "jordan": "Ürdün",
+        "queensland": "Queensland",
+        "new-south-wales-sydney": "New South Wales ve Sydney"
       },
       "course": {
         "main": "Ana yemek",
@@ -1176,7 +1179,8 @@
           "tunisian": "Tunus tarifleri",
           "egyptian": "Mısır mutfağı tarifleri",
           "algerian": "Cezayir tarifleri",
-          "levantine": "Levant mutfağı tarifleri"
+          "levantine": "Levant mutfağı tarifleri",
+          "australian": "Avustralya tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

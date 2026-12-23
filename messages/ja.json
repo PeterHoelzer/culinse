@@ -766,7 +766,8 @@
         "tunisian": "チュニジア料理",
         "egyptian": "エジプト料理",
         "algerian": "アルジェリア料理",
-        "levantine": "レヴァント料理"
+        "levantine": "レヴァント料理",
+        "australian": "オーストラリア料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1078,7 +1079,9 @@
         "lebanon": "レバノン",
         "syria": "シリア",
         "palestinian-cuisine": "パレスチナ料理",
-        "jordan": "ヨルダン"
+        "jordan": "ヨルダン",
+        "queensland": "クイーンズランド州",
+        "new-south-wales-sydney": "ニューサウスウェールズ州とシドニー"
       },
       "course": {
         "main": "メイン",
@@ -1176,7 +1179,8 @@
           "tunisian": "チュニジア料理レシピ",
           "egyptian": "エジプト料理レシピ",
           "algerian": "アルジェリア料理レシピ",
-          "levantine": "レヴァント料理レシピ"
+          "levantine": "レヴァント料理レシピ",
+          "australian": "オーストラリア料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",
