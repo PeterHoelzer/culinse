@@ -756,7 +756,9 @@
         "korean": "Kore",
         "swedish": "İsveç",
         "persian": "İran",
-        "moroccan": "Fas"
+        "moroccan": "Fas",
+        "colombian": "Kolombiya",
+        "venezuelan": "Venezuela"
       },
       "region": {
         "macedonia": "Makedonya",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tanca, Tétouan ve Rif",
         "souss-anti-atlas": "Souss ve Anti-Atlas",
         "middle-high-atlas": "Orta ve Yüksek Atlas",
-        "moroccan-oases": "Güneydoğu vahaları"
+        "moroccan-oases": "Güneydoğu vahaları",
+        "bogota-boyaca-santander": "Bogotá, Boyacá ve Santander",
+        "colombian-caribbean-coast": "Karayip kıyısı",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca ve Pasifik",
+        "antioquia-coffee-region": "Antioquia ve Kahve Bölgesi",
+        "tolima-huila": "Tolima ve Huila",
+        "caracas-central-venezuela": "Caracas ve Orta Bölge",
+        "zulia-western-venezuela": "Zulia ve Batı",
+        "venezuelan-andes": "Venezuela Andları",
+        "oriente-margarita": "Oriente ve Margarita"
       },
       "course": {
         "main": "Ana yemek",
@@ -1118,7 +1129,9 @@
           "korean": "Kore tarifleri",
           "swedish": "İsveç tarifleri",
           "persian": "İran tarifleri",
-          "moroccan": "Fas tarifleri"
+          "moroccan": "Fas tarifleri",
+          "colombian": "Kolombiya tarifleri",
+          "venezuelan": "Venezuela tarifleri"
         },
         "course": {
           "main": "Ana yemekler",

@@ -756,7 +756,9 @@
         "korean": "Hàn Quốc",
         "swedish": "Thụy Điển",
         "persian": "Ba Tư",
-        "moroccan": "Ma-rốc"
+        "moroccan": "Ma-rốc",
+        "colombian": "Colombia",
+        "venezuelan": "Venezuela"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tangier, Tétouan và Rif",
         "souss-anti-atlas": "Souss và Anti-Atlas",
         "middle-high-atlas": "Atlas Trung và Atlas Cao",
-        "moroccan-oases": "Các ốc đảo miền Đông Nam"
+        "moroccan-oases": "Các ốc đảo miền Đông Nam",
+        "bogota-boyaca-santander": "Bogotá, Boyacá và Santander",
+        "colombian-caribbean-coast": "Bờ biển Caribe",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca và Thái Bình Dương",
+        "antioquia-coffee-region": "Antioquia và vùng cà phê",
+        "tolima-huila": "Tolima và Huila",
+        "caracas-central-venezuela": "Caracas và miền Trung",
+        "zulia-western-venezuela": "Zulia và miền Tây",
+        "venezuelan-andes": "Andes Venezuela",
+        "oriente-margarita": "Oriente và Margarita"
       },
       "course": {
         "main": "Món chính",
@@ -1118,7 +1129,9 @@
           "korean": "Công thức món Hàn Quốc",
           "swedish": "Công thức món Thụy Điển",
           "persian": "Công thức món Ba Tư",
-          "moroccan": "Công thức món Ma-rốc"
+          "moroccan": "Công thức món Ma-rốc",
+          "colombian": "Công thức món Colombia",
+          "venezuelan": "Công thức món Venezuela"
         },
         "course": {
           "main": "Món chính",

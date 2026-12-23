@@ -756,7 +756,9 @@
         "korean": "Korean",
         "swedish": "Swedish",
         "persian": "Persian",
-        "moroccan": "Moroccan"
+        "moroccan": "Moroccan",
+        "colombian": "Colombian",
+        "venezuelan": "Venezuelan"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tangier, Tétouan and the Rif",
         "souss-anti-atlas": "Souss and Anti-Atlas",
         "middle-high-atlas": "Middle and High Atlas",
-        "moroccan-oases": "Oases of the Southeast"
+        "moroccan-oases": "Oases of the Southeast",
+        "bogota-boyaca-santander": "Bogotá, Boyacá and Santander",
+        "colombian-caribbean-coast": "Caribbean Coast",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca and the Pacific",
+        "antioquia-coffee-region": "Antioquia and the Coffee Region",
+        "tolima-huila": "Tolima and Huila",
+        "caracas-central-venezuela": "Caracas and the Central Region",
+        "zulia-western-venezuela": "Zulia and the West",
+        "venezuelan-andes": "Venezuelan Andes",
+        "oriente-margarita": "Oriente and Margarita"
       },
       "course": {
         "main": "Main course",
@@ -1118,7 +1129,9 @@
           "korean": "Korean recipes",
           "swedish": "Swedish recipes",
           "persian": "Persian recipes",
-          "moroccan": "Moroccan recipes"
+          "moroccan": "Moroccan recipes",
+          "colombian": "Colombian recipes",
+          "venezuelan": "Venezuelan recipes"
         },
         "course": {
           "main": "Main courses",

@@ -756,7 +756,9 @@
         "korean": "Koreańska",
         "swedish": "Szwedzka",
         "persian": "Perska",
-        "moroccan": "Marokańska"
+        "moroccan": "Marokańska",
+        "colombian": "Kolumbijska",
+        "venezuelan": "Wenezuelska"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tanger, Tétouan i Rif",
         "souss-anti-atlas": "Souss i Antyatlas",
         "middle-high-atlas": "Atlas Średni i Wysoki",
-        "moroccan-oases": "Oazy południowego wschodu"
+        "moroccan-oases": "Oazy południowego wschodu",
+        "bogota-boyaca-santander": "Bogotá, Boyacá i Santander",
+        "colombian-caribbean-coast": "Wybrzeże Karaibskie",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca i Pacyfik",
+        "antioquia-coffee-region": "Antioquia i region kawowy",
+        "tolima-huila": "Tolima i Huila",
+        "caracas-central-venezuela": "Caracas i centrum kraju",
+        "zulia-western-venezuela": "Zulia i zachód",
+        "venezuelan-andes": "Andy Wenezuelskie",
+        "oriente-margarita": "Oriente i Margarita"
       },
       "course": {
         "main": "Danie główne",
@@ -1118,7 +1129,9 @@
           "korean": "Kuchnia koreańska",
           "swedish": "Kuchnia szwedzka",
           "persian": "Kuchnia perska",
-          "moroccan": "Kuchnia marokańska"
+          "moroccan": "Kuchnia marokańska",
+          "colombian": "Kuchnia kolumbijska",
+          "venezuelan": "Kuchnia wenezuelska"
         },
         "course": {
           "main": "Dania główne",

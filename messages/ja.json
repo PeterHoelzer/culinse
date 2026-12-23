@@ -756,7 +756,9 @@
         "korean": "韓国料理",
         "swedish": "スウェーデン料理",
         "persian": "ペルシャ料理",
-        "moroccan": "モロッコ料理"
+        "moroccan": "モロッコ料理",
+        "colombian": "コロンビア料理",
+        "venezuelan": "ベネズエラ料理"
       },
       "region": {
         "macedonia": "マケドニア",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "タンジェ、テトゥアンとリーフ",
         "souss-anti-atlas": "スースとアンティアトラス",
         "middle-high-atlas": "中アトラスと高アトラス",
-        "moroccan-oases": "南東部のオアシス"
+        "moroccan-oases": "南東部のオアシス",
+        "bogota-boyaca-santander": "ボゴタ、ボヤカ、サンタンデール",
+        "colombian-caribbean-coast": "カリブ海沿岸",
+        "valle-cauca-pacific": "バジェ・デル・カウカ、カウカ、太平洋岸",
+        "antioquia-coffee-region": "アンティオキアとコーヒー地帯",
+        "tolima-huila": "トリマとウイラ",
+        "caracas-central-venezuela": "カラカスと中部",
+        "zulia-western-venezuela": "スリアと西部",
+        "venezuelan-andes": "ベネズエラ・アンデス",
+        "oriente-margarita": "オリエンテとマルガリータ島"
       },
       "course": {
         "main": "メイン",
@@ -1118,7 +1129,9 @@
           "korean": "韓国料理レシピ",
           "swedish": "スウェーデン料理レシピ",
           "persian": "ペルシャ料理レシピ",
-          "moroccan": "モロッコ料理レシピ"
+          "moroccan": "モロッコ料理レシピ",
+          "colombian": "コロンビア料理レシピ",
+          "venezuelan": "ベネズエラ料理レシピ"
         },
         "course": {
           "main": "メイン料理レシピ",

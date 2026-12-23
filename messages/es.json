@@ -756,7 +756,9 @@
         "korean": "Coreana",
         "swedish": "Sueca",
         "persian": "Persa",
-        "moroccan": "Marroquí"
+        "moroccan": "Marroquí",
+        "colombian": "Colombiana",
+        "venezuelan": "Venezolana"
       },
       "region": {
         "macedonia": "Macedonia",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tánger, Tetuán y el Rif",
         "souss-anti-atlas": "Souss y Anti-Atlas",
         "middle-high-atlas": "Atlas Medio y Alto Atlas",
-        "moroccan-oases": "Oasis del sureste"
+        "moroccan-oases": "Oasis del sureste",
+        "bogota-boyaca-santander": "Bogotá, Boyacá y Santander",
+        "colombian-caribbean-coast": "Costa Caribe",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca y Pacífico",
+        "antioquia-coffee-region": "Antioquia y Eje Cafetero",
+        "tolima-huila": "Tolima y Huila",
+        "caracas-central-venezuela": "Caracas y el centro",
+        "zulia-western-venezuela": "Zulia y occidente",
+        "venezuelan-andes": "Andes venezolanos",
+        "oriente-margarita": "Oriente y Margarita"
       },
       "course": {
         "main": "Plato principal",
@@ -1118,7 +1129,9 @@
           "korean": "Recetas coreanas",
           "swedish": "Recetas suecas",
           "persian": "Recetas persas",
-          "moroccan": "Recetas marroquíes"
+          "moroccan": "Recetas marroquíes",
+          "colombian": "Recetas colombianas",
+          "venezuelan": "Recetas venezolanas"
         },
         "course": {
           "main": "Platos principales",

@@ -756,7 +756,9 @@
         "korean": "Coréenne",
         "swedish": "Suédoise",
         "persian": "Persane",
-        "moroccan": "Marocaine"
+        "moroccan": "Marocaine",
+        "colombian": "Colombienne",
+        "venezuelan": "Vénézuélienne"
       },
       "region": {
         "macedonia": "Macédoine",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tanger, Tétouan et Rif",
         "souss-anti-atlas": "Souss et Anti-Atlas",
         "middle-high-atlas": "Moyen et Haut Atlas",
-        "moroccan-oases": "Oasis du Sud-Est"
+        "moroccan-oases": "Oasis du Sud-Est",
+        "bogota-boyaca-santander": "Bogotá, Boyacá et Santander",
+        "colombian-caribbean-coast": "Côte caraïbe",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca et Pacifique",
+        "antioquia-coffee-region": "Antioquia et région du café",
+        "tolima-huila": "Tolima et Huila",
+        "caracas-central-venezuela": "Caracas et le centre",
+        "zulia-western-venezuela": "Zulia et l'ouest",
+        "venezuelan-andes": "Andes vénézuéliennes",
+        "oriente-margarita": "Oriente et Margarita"
       },
       "course": {
         "main": "Plat principal",
@@ -1118,7 +1129,9 @@
           "korean": "Recettes coréennes",
           "swedish": "Recettes suédoises",
           "persian": "Recettes persanes",
-          "moroccan": "Recettes marocaines"
+          "moroccan": "Recettes marocaines",
+          "colombian": "Recettes colombiennes",
+          "venezuelan": "Recettes vénézuéliennes"
         },
         "course": {
           "main": "Plats principaux",

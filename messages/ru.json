@@ -756,7 +756,9 @@
         "korean": "Корейская",
         "swedish": "Шведская",
         "persian": "Персидская",
-        "moroccan": "Марокканская"
+        "moroccan": "Марокканская",
+        "colombian": "Колумбийская",
+        "venezuelan": "Венесуэльская"
       },
       "region": {
         "macedonia": "Македония",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Танжер, Тетуан и Риф",
         "souss-anti-atlas": "Сус и Антиатлас",
         "middle-high-atlas": "Средний и Высокий Атлас",
-        "moroccan-oases": "Оазисы юго-востока"
+        "moroccan-oases": "Оазисы юго-востока",
+        "bogota-boyaca-santander": "Богота, Бояка и Сантандер",
+        "colombian-caribbean-coast": "Карибское побережье",
+        "valle-cauca-pacific": "Валье-дель-Каука, Каука и Тихоокеанское побережье",
+        "antioquia-coffee-region": "Антиокия и кофейный регион",
+        "tolima-huila": "Толима и Уила",
+        "caracas-central-venezuela": "Каракас и центр",
+        "zulia-western-venezuela": "Сулия и запад",
+        "venezuelan-andes": "Венесуэльские Анды",
+        "oriente-margarita": "Ориенте и Маргарита"
       },
       "course": {
         "main": "Основное блюдо",
@@ -1118,7 +1129,9 @@
           "korean": "Корейские рецепты",
           "swedish": "Шведские рецепты",
           "persian": "Персидские рецепты",
-          "moroccan": "Марокканские рецепты"
+          "moroccan": "Марокканские рецепты",
+          "colombian": "Колумбийские рецепты",
+          "venezuelan": "Венесуэльские рецепты"
         },
         "course": {
           "main": "Основные блюда",

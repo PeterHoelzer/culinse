@@ -756,7 +756,9 @@
         "korean": "Korea",
         "swedish": "Swedia",
         "persian": "Persia",
-        "moroccan": "Maroko"
+        "moroccan": "Maroko",
+        "colombian": "Kolombia",
+        "venezuelan": "Venezuela"
       },
       "region": {
         "macedonia": "Makedonia",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tangier, Tétouan, dan Rif",
         "souss-anti-atlas": "Souss dan Anti-Atlas",
         "middle-high-atlas": "Atlas Tengah dan Atlas Tinggi",
-        "moroccan-oases": "Oasis di tenggara"
+        "moroccan-oases": "Oasis di tenggara",
+        "bogota-boyaca-santander": "Bogotá, Boyacá, dan Santander",
+        "colombian-caribbean-coast": "Pesisir Karibia",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca, dan Pasifik",
+        "antioquia-coffee-region": "Antioquia dan Kawasan Kopi",
+        "tolima-huila": "Tolima dan Huila",
+        "caracas-central-venezuela": "Caracas dan wilayah tengah",
+        "zulia-western-venezuela": "Zulia dan wilayah barat",
+        "venezuelan-andes": "Andes Venezuela",
+        "oriente-margarita": "Oriente dan Margarita"
       },
       "course": {
         "main": "Hidangan utama",
@@ -1118,7 +1129,9 @@
           "korean": "Resep masakan Korea",
           "swedish": "Resep masakan Swedia",
           "persian": "Resep masakan Persia",
-          "moroccan": "Resep masakan Maroko"
+          "moroccan": "Resep masakan Maroko",
+          "colombian": "Resep masakan Kolombia",
+          "venezuelan": "Resep masakan Venezuela"
         },
         "course": {
           "main": "Hidangan utama",

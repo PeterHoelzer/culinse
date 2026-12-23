@@ -756,7 +756,9 @@
         "korean": "Koreaans",
         "swedish": "Zweeds",
         "persian": "Perzisch",
-        "moroccan": "Marokkaans"
+        "moroccan": "Marokkaans",
+        "colombian": "Colombiaans",
+        "venezuelan": "Venezolaans"
       },
       "region": {
         "macedonia": "Macedonië",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tanger, Tétouan en de Rif",
         "souss-anti-atlas": "Souss en Anti-Atlas",
         "middle-high-atlas": "Midden- en Hoge Atlas",
-        "moroccan-oases": "Oases van het zuidoosten"
+        "moroccan-oases": "Oases van het zuidoosten",
+        "bogota-boyaca-santander": "Bogotá, Boyacá en Santander",
+        "colombian-caribbean-coast": "Caribische kust",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca en de Pacifische kust",
+        "antioquia-coffee-region": "Antioquia en de koffieregio",
+        "tolima-huila": "Tolima en Huila",
+        "caracas-central-venezuela": "Caracas en het midden",
+        "zulia-western-venezuela": "Zulia en het westen",
+        "venezuelan-andes": "Venezolaanse Andes",
+        "oriente-margarita": "Oriente en Margarita"
       },
       "course": {
         "main": "Hoofdgerecht",
@@ -1118,7 +1129,9 @@
           "korean": "Koreaanse recepten",
           "swedish": "Zweedse recepten",
           "persian": "Perzische recepten",
-          "moroccan": "Marokkaanse recepten"
+          "moroccan": "Marokkaanse recepten",
+          "colombian": "Colombiaanse recepten",
+          "venezuelan": "Venezolaanse recepten"
         },
         "course": {
           "main": "Hoofdgerechten",

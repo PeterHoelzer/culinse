@@ -756,7 +756,9 @@
         "korean": "কোরীয়",
         "swedish": "সুইডিশ",
         "persian": "ইরানি",
-        "moroccan": "মরোক্কান"
+        "moroccan": "মরোক্কান",
+        "colombian": "কলম্বিয়ান",
+        "venezuelan": "ভেনেজুয়েলান"
       },
       "region": {
         "macedonia": "মেসিডোনিয়া",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "তানজিয়ার, তেতুয়ান ও রিফ",
         "souss-anti-atlas": "সুস ও অ্যান্টি-অ্যাটলাস",
         "middle-high-atlas": "মধ্য ও উচ্চ অ্যাটলাস",
-        "moroccan-oases": "দক্ষিণ-পূর্বের মরূদ্যান"
+        "moroccan-oases": "দক্ষিণ-পূর্বের মরূদ্যান",
+        "bogota-boyaca-santander": "বোগোতা, বোয়াকা ও সান্তান্দের",
+        "colombian-caribbean-coast": "ক্যারিবীয় উপকূল",
+        "valle-cauca-pacific": "ভায়ে দেল কাউকা, কাউকা ও প্রশান্ত উপকূল",
+        "antioquia-coffee-region": "আন্তিওকিয়া ও কফি অঞ্চল",
+        "tolima-huila": "তোলিমা ও উইলা",
+        "caracas-central-venezuela": "কারাকাস ও মধ্যাঞ্চল",
+        "zulia-western-venezuela": "সুলিয়া ও পশ্চিমাঞ্চল",
+        "venezuelan-andes": "ভেনেজুয়েলার আন্দিজ",
+        "oriente-margarita": "ওরিয়েন্তে ও মার্গারিতা"
       },
       "course": {
         "main": "মূল খাবার",
@@ -1118,7 +1129,9 @@
           "korean": "কোরীয় রেসিপি",
           "swedish": "সুইডিশ রেসিপি",
           "persian": "ইরানি রেসিপি",
-          "moroccan": "মরোক্কান রেসিপি"
+          "moroccan": "মরোক্কান রেসিপি",
+          "colombian": "কলম্বিয়ান রেসিপি",
+          "venezuelan": "ভেনেজুয়েলান রেসিপি"
         },
         "course": {
           "main": "মূল খাবারের রেসিপি",

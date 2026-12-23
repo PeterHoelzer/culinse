@@ -756,7 +756,9 @@
         "korean": "Korejská",
         "swedish": "Švédská",
         "persian": "Perská",
-        "moroccan": "Marocká"
+        "moroccan": "Marocká",
+        "colombian": "Kolumbijská",
+        "venezuelan": "Venezuelská"
       },
       "region": {
         "macedonia": "Makedonie",
@@ -1030,7 +1032,16 @@
         "tangier-tetouan-rif": "Tanger, Tétouan a Ríf",
         "souss-anti-atlas": "Souss a Antiatlas",
         "middle-high-atlas": "Střední a Vysoký Atlas",
-        "moroccan-oases": "Oázy jihovýchodu"
+        "moroccan-oases": "Oázy jihovýchodu",
+        "bogota-boyaca-santander": "Bogotá, Boyacá a Santander",
+        "colombian-caribbean-coast": "Karibské pobřeží",
+        "valle-cauca-pacific": "Valle del Cauca, Cauca a Pacifik",
+        "antioquia-coffee-region": "Antioquia a kávová oblast",
+        "tolima-huila": "Tolima a Huila",
+        "caracas-central-venezuela": "Caracas a střed země",
+        "zulia-western-venezuela": "Zulia a západ",
+        "venezuelan-andes": "Venezuelské Andy",
+        "oriente-margarita": "Oriente a Margarita"
       },
       "course": {
         "main": "Hlavní chod",
@@ -1118,7 +1129,9 @@
           "korean": "Korejská kuchyně",
           "swedish": "Švédská kuchyně",
           "persian": "Perská kuchyně",
-          "moroccan": "Marocká kuchyně"
+          "moroccan": "Marocká kuchyně",
+          "colombian": "Kolumbijská kuchyně",
+          "venezuelan": "Venezuelská kuchyně"
         },
         "course": {
           "main": "Hlavní jídla",
